@@ -13,8 +13,8 @@ using ZaohuaEditor.Core.Models;
 namespace ZaohuaEditor.Core.Services;
 
 /// <summary>
-/// Service for reading and writing .sav save files (gzip-compressed JSON).
-/// Uses original JSON merge strategy to preserve unknown game fields.
+/// 用于读取和写入 .sav 存档文件（GZip 压缩的 JSON）的服务。
+/// 使用原始 JSON 合并策略以保留未知的游戏字段。
 /// </summary>
 public class SaveFileService
 {
@@ -40,16 +40,16 @@ public class SaveFileService
     private bool _packsModified;                 // set when inventory edits are applied
     private bool _npcsModified;                  // set when character edits are applied
 
-    /// <summary>Fired when a save is loaded or reloaded.</summary>
+    /// <summary>当存档被加载或重新加载时触发。</summary>
     public event Action? SaveDataChanged;
 
-    /// <summary>Mark that inventory items have been modified and need saving.</summary>
+    /// <summary>标记背包道具已被修改并需要保存。</summary>
     public void MarkPacksModified() => _packsModified = true;
-    /// <summary>Mark that NPC/character attributes have been modified and need saving.</summary>
+    /// <summary>标记 NPC/角色属性已被修改并需要保存。</summary>
     public void MarkNpcsModified() => _npcsModified = true;
 
     /// <summary>
-    /// Load a .sav file: decompress gzip → parse JSON.
+    /// 加载 .sav 文件：解压 gzip → 解析 JSON。
     /// </summary>
     public SaveData Load(string filePath)
     {
@@ -95,8 +95,8 @@ public class SaveFileService
 
     /// <summary>
     /// <summary>
-    /// Save: patch specific fields in the original JSON tree, preserving unknown fields.
-    /// Only dicAttrib.dic (per NPC) and packStoList are replaced; everything else is untouched.
+    /// 保存：修补原始 JSON 树中的特定字段，保留未知字段。
+    /// 仅替换 dicAttrib.dic（每个 NPC）和 packStoList；其余部分保持不变。
     /// </summary>
     public void Save(string? filePath = null)
     {
@@ -216,7 +216,7 @@ public class SaveFileService
     }
 
     /// <summary>
-    /// Find available save files in the default save directory.
+    /// 在默认存档目录中查找可用的存档文件。
     /// </summary>
     public List<string> FindSaveFiles(string? baseDir = null)
     {

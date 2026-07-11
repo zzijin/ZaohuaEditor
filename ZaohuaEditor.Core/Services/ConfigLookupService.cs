@@ -5,7 +5,7 @@ using ZaohuaEditor.Core.Models;
 namespace ZaohuaEditor.Core.Services;
 
 /// <summary>
-/// Loads game config tables (Gem, Talent, EndReward) from embedded XML resources.
+/// 从嵌入的 XML 资源加载游戏配置表（灵根、天赋、轮回商店、成就）。
 /// </summary>
 public class ConfigLookupService
 {
@@ -26,6 +26,7 @@ public class ConfigLookupService
         _talents = LoadTalentCfg(assembly);
         _endRewards = LoadEndRewardCfg(assembly);
         _achieves = LoadAchieveCfg(assembly);
+        GenerateAttribDescriptions(assembly);
     }
 
     private static Dictionary<int, GemConfig> LoadGemCfg(Assembly assembly)
@@ -118,6 +119,38 @@ public class ConfigLookupService
             result[id] = chinese;
         }
         return result;
+    }
+
+    private static readonly Dictionary<string, string> ElementLabels = new() {
+        ["gold"]="金",["water"]="水",["wood"]="木",["fire"]="火",["soil"]="土",["ice"]="冰",["wind"]="风",["thunder"]="雷"
+    };
+
+    private void GenerateAttribDescriptions(Assembly assembly)
+    {
+        var attrXml = LoadXml(assembly, "TbAttribCfg.xml");
+        if (attrXml == null) return;
+        var attribs = new Dictionary<int, string>();
+        foreach (var el in attrXml.Descendants("TbAttribCfg"))
+        {
+            var id = (int?)el.Element("id") ?? 0;
+            var parts = new List<string>();
+            foreach (var kv in ElementLabels)
+            {
+                var v = (string?)el.Element(kv.Key);
+                if (!string.IsNullOrEmpty(v) && v != "0")
+                    parts.Add($"{kv.Value}{v}");
+            }
+            if (parts.Count > 0) attribs[id] = "初始灵根属性: " + string.Join(" ", parts);
+        }
+        foreach (var er in _endRewards.Values)
+        {
+            if (string.IsNullOrEmpty(er.Description) && er.Effect.StartsWith("attribId,"))
+            {
+                var parts = er.Effect.Split(',');
+                if (parts.Length >= 2 && int.TryParse(parts[1], out var aid) && attribs.TryGetValue(aid, out var desc))
+                    _endRewards[er.Id] = er with { Description = desc };
+            }
+        }
     }
 
     private static XElement? LoadXml(Assembly assembly, string resourceName)

@@ -28,7 +28,7 @@
                        HorizontalAlignment="Center" Margin="0,0,0,24"/>
 
             <!-- Theme switcher -->
-            <Border Padding="16" CornerRadius="8" Margin="0,0,0,24"
+            <Border Padding="16" CornerRadius="8" Margin="0,0,0,16"
                     Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
                 <StackPanel>
                     <TextBlock Text="主题切换" FontSize="13" FontWeight="Bold"
@@ -42,6 +42,18 @@
                                    Padding="16,6"
                                    Click="OnLightThemeClick"/>
                     </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- Logging toggle -->
+            <Border Padding="16" CornerRadius="8" Margin="0,0,0,24"
+                    Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
+                <StackPanel>
+                    <TextBlock Text="应用配置" FontSize="13" FontWeight="Bold"
+                               Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                               HorizontalAlignment="Center" Margin="0,0,0,12"/>
+                    <CheckBox Content="启用文件日志（需重启生效）" IsChecked="{Binding IsLoggingEnabled}"
+                              HorizontalAlignment="Center" Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
                 </StackPanel>
             </Border>
 

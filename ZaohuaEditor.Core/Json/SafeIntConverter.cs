@@ -4,8 +4,7 @@ using System.Text.Json.Serialization;
 namespace ZaohuaEditor.Core.Json;
 
 /// <summary>
-/// JSON converter for int that gracefully handles empty strings,
-/// null tokens, and non-numeric values by returning 0.
+/// 用于 int 类型的 JSON 转换器，通过返回 0 来优雅处理空字符串、null 标记和非数字值。
 /// </summary>
 public class SafeIntConverter : JsonConverter<int>
 {

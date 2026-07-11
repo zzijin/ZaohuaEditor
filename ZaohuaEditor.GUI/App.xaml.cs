@@ -18,22 +18,30 @@ public partial class App : Application
     private static readonly IHost _host = Host.CreateDefaultBuilder()
         .ConfigureLogging(logging =>
         {
-            logging.ClearProviders();
-            logging.SetMinimumLevel(LogLevel.Information);
-
-            var logDir = Path.Combine(
+            var logSettingFile = Path.Combine(
                 Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "ZaohuaEditor", "Logs");
-            Directory.CreateDirectory(logDir);
+                "ZaohuaEditor", "logging_enabled.txt");
 
-            logging.AddZLoggerRollingFile(options =>
+            logging.ClearProviders();
+            if (File.Exists(logSettingFile))
             {
-                options.FilePathSelector = (timestamp, seq) =>
-                    $"{logDir}/ZaohuaEditor-{timestamp.ToLocalTime():yyyyMMdd}-{seq:000}.log";
-                options.RollingSizeKB = 1024; // 1 MB per file
-            });
-
-            logging.AddZLoggerConsole();
+                logging.SetMinimumLevel(LogLevel.Information);
+                var logDir = Path.Combine(
+                    Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                    "ZaohuaEditor", "Logs");
+                Directory.CreateDirectory(logDir);
+                logging.AddZLoggerRollingFile(options =>
+                {
+                    options.FilePathSelector = (timestamp, seq) =>
+                        $"{logDir}/ZaohuaEditor-{timestamp.ToLocalTime():yyyyMMdd}-{seq:000}.log";
+                    options.RollingSizeKB = 1024;
+                });
+                logging.AddZLoggerConsole();
+            }
+            else
+            {
+                logging.SetMinimumLevel(LogLevel.None);
+            }
         })
         .ConfigureServices((context, services) =>
         {

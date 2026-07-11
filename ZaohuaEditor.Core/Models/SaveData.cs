@@ -5,8 +5,8 @@ using System.Text.Json.Serialization;
 namespace ZaohuaEditor.Core.Models;
 
 /// <summary>
-/// Represents the complete save file data structure.
-/// Unknown JSON properties are preserved via ExtensionData.
+/// 表示完整的存档数据结构。
+/// 未知的 JSON 属性通过 ExtensionData 保留。
 /// </summary>
 public class SaveData
 {
@@ -24,12 +24,12 @@ public class SaveData
     public List<PackSto>? PackStoList { get; set; }
 
     /// <summary>
-    /// Gets the player's NPC entry from npcStoList (id=10000).
+    /// 从 npcStoList 获取玩家 NPC 条目 (id=10000)。
     /// </summary>
     public NpcSto? GetPlayerNpc() => NpcStoList?.FirstOrDefault(n => n.Id == 10000);
 
     /// <summary>
-    /// Gets the player's inventory items from packStoList.
+    /// 从 packStoList 获取玩家的背包物品。
     /// </summary>
     public List<PackSto> GetPlayerItems() => PackStoList?.Where(p => p.NpcStoId == 10000).ToList() ?? [];
 }
@@ -134,7 +134,7 @@ public class DantianUpSto
 }
 
 /// <summary>
-/// NPC data including the player (id=10000) and all other characters/enemies.
+/// NPC 数据，包括玩家 (id=10000) 和所有其他角色/敌人。
 /// </summary>
 public class NpcSto
 {
@@ -175,7 +175,7 @@ public class BlendId
 }
 
 /// <summary>
-/// Item/Pack storage entry.
+/// 物品/背包存储条目。
 /// </summary>
 public class PackSto
 {

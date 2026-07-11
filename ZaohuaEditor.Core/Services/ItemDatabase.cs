@@ -6,8 +6,8 @@ using ZaohuaEditor.Core.Models;
 namespace ZaohuaEditor.Core.Services;
 
 /// <summary>
-/// In-memory item database loaded from the embedded CSV resource.
-/// Provides name lookup by sedId and search by name/sedId.
+/// 从嵌入的 CSV 资源加载的内存道具数据库。
+/// 提供按 sedId 查找名称和按名称/sedId 搜索的功能。
 /// </summary>
 public class ItemDatabase
 {
@@ -15,14 +15,14 @@ public class ItemDatabase
     private readonly ILogger<ItemDatabase> _logger;
 
     /// <summary>
-    /// Parameterless constructor using NullLogger.
+    /// 使用 NullLogger 的无参构造函数。
     /// </summary>
     public ItemDatabase() : this(NullLogger<ItemDatabase>.Instance)
     {
     }
 
     /// <summary>
-    /// DI-friendly constructor. Loads data from the embedded CSV resource.
+    /// 支持依赖注入的构造函数。从嵌入的 CSV 资源加载数据。
     /// </summary>
     public ItemDatabase(ILogger<ItemDatabase> logger)
     {
@@ -49,7 +49,7 @@ public class ItemDatabase
     }
 
     /// <summary>
-    /// Load the item database from the embedded CSV resource in the Core assembly.
+    /// 从 Core 程序集中的嵌入 CSV 资源加载道具数据库。
     /// </summary>
     public static ItemDatabase LoadEmbedded(ILogger<ItemDatabase>? logger = null)
     {
@@ -77,8 +77,8 @@ public class ItemDatabase
     }
 
     /// <summary>
-    /// Load the item database from a CSV stream. UTF-8 with optional BOM.
-    /// Expected columns: sedId, name, typeId, gradeId, price, maxCount
+    /// 从 CSV 流加载道具数据库。UTF-8 编码，可选 BOM。
+    /// 预期列：sedId, name, typeId, gradeId, price, maxCount
     /// </summary>
     public static ItemDatabase LoadFromCsv(Stream csvStream, ILogger<ItemDatabase>? logger = null)
     {
@@ -137,21 +137,21 @@ public class ItemDatabase
     }
 
     /// <summary>
-    /// Get the full item entry by sedId, or null if not found.
+    /// 通过 sedId 获取完整的道具条目，如果未找到则返回 null。
     /// </summary>
     public ItemEntry? GetItem(int sedId) =>
         _items.TryGetValue(sedId, out var entry) ? entry : null;
 
     /// <summary>
-    /// Get the Chinese name for an item by sedId.
-    /// Returns "道具#{sedId}" when not found.
+    /// 通过 sedId 获取道具的中文名称。
+    /// 未找到时返回 "道具#{sedId}"。
     /// </summary>
     public string GetName(int sedId) =>
         _items.TryGetValue(sedId, out var entry) ? entry.Name : $"道具#{sedId}";
 
     /// <summary>
-    /// Search items by name substring (case-insensitive) or exact sedId match.
-    /// Returns empty if query is null or whitespace.
+    /// 按名称子串（不区分大小写）或精确 sedId 匹配搜索道具。
+    /// 如果查询为 null 或空白则返回空集合。
     /// </summary>
     public IEnumerable<ItemEntry> Search(string? query)
     {
@@ -169,7 +169,7 @@ public class ItemDatabase
     }
 
     /// <summary>
-    /// All items in the database.
+    /// 数据库中的所有道具。
     /// </summary>
     public IEnumerable<ItemEntry> AllItems => _items.Values;
 }

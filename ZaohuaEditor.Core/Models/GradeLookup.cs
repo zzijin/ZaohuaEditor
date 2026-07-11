@@ -1,8 +1,8 @@
 namespace ZaohuaEditor.Core.Models;
 
 /// <summary>
-/// Maps numeric gradeId to Chinese quality name.
-/// Extracted from the game's TbGradeCfgLocal.xml.
+/// 将数字品阶 ID 映射到中文品质名称。
+/// 从游戏的 TbGradeCfgLocal.xml 提取。
 /// </summary>
 public static class GradeLookup
 {
