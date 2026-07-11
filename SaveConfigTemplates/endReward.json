@@ -1,0 +1,228 @@
+{
+  "unlockItems": [
+    {
+      "blendEnum": 1,
+      "sedId": 2
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 994030
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993353
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 20005
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993872
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 20313
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993133
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30013
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 992382
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30618
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30319
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30920
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30035
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30927
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30930
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993087
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993223
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993357
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993925
+    }
+  ],
+  "unlockEndRewardItemStos": [
+    {
+      "blendEnum": 1,
+      "sedId": 993055
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 992977
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993027
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993075
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993087
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993078
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 637
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993856
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 631
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 339
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993060
+    },
+    {
+      "blendEnum": 1,
+      "sedId": 993883
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993836
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993161
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 20910
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 20607
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 994354
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993223
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993357
+    },
+    {
+      "blendEnum": 2,
+      "sedId": 993925
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30920
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30035
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30930
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30016
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30618
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30319
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30026
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30927
+    },
+    {
+      "blendEnum": 3,
+      "sedId": 30014
+    }
+  ],
+  "unlockEndRewardStos": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "126": 1,
+    "127": 1,
+    "128": 1,
+    "129": 1,
+    "130": 1,
+    "131": 1,
+    "132": 1,
+    "214": 1,
+    "223": 1,
+    "224": 1,
+    "225": 1,
+    "226": 1,
+    "227": 1,
+    "228": 1,
+    "100": 0,
+    "-1": 100
+  }
+}

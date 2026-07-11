@@ -1,0 +1,1208 @@
+{
+  "id": 0,
+  "randomSeed": 146806684,
+  "fileSto": {
+    "version": "0.13.16",
+    "buildTime": 1783774832049,
+    "totalTime": 0,
+    "saveMode": 0,
+    "difficulty": 0,
+    "isTeach": true,
+    "startYear": 0,
+    "year": 1,
+    "month": 1,
+    "day": 1,
+    "yearOld": 1,
+    "monthOld": 1,
+    "dayOld": 1,
+    "weather": 0,
+    "speed": 1,
+    "lastTime": 20260711210032,
+    "saveType": 1,
+    "characterId": 2,
+    "note": null,
+    "emotion": -1,
+    "playBgmCache": null,
+    "dub": 0,
+    "teach": 1,
+    "itemTeach": 0,
+    "treeTeach": 0,
+    "battleTeach": 0,
+    "mapTeach": 0,
+    "createRoleDantianTeach": 0,
+    "dantianTeach": 0,
+    "taskTeach": 0,
+    "practiceTeach": 0,
+    "upgradeTeach": 0,
+    "becomeMortalTeach": 0,
+    "craftingDrugTeach": 0,
+    "shenNongTeach": 0,
+    "yanShuTeach": 0,
+    "wuGongTeach": 0,
+    "xiaoShiJieTeach": 0,
+    "difficultySto": {
+      "allDifficulty": 2,
+      "roleAttrDifficulty": 0,
+      "roleDantianDifficulty": 0,
+      "roleNumberDifficulty": 0,
+      "stealPenaltyDifficulty": 0,
+      "enemyAttrDifficulty": 0,
+      "enemyActionDifficulty": 0,
+      "enemyCombatAIDifficulty": 1,
+      "buyDifficulty": 0,
+      "sellDifficulty": 0
+    },
+    "chapterHistory": [],
+    "gameTagList": [],
+    "countDiction": {},
+    "Global_valDic": {},
+    "talentDic": {}
+  },
+  "playerSto": {
+    "homeSceneId": 0,
+    "id": 10000,
+    "roleId": 1,
+    "gemId": 1,
+    "mapModelId": 0,
+    "chapterId": 1,
+    "surname": "李",
+    "name": "乘风",
+    "mapStoId": "1",
+    "lastPosition": {
+      "x": 0,
+      "y": 0
+    },
+    "cellPosition": {
+      "x": 0,
+      "y": 0
+    },
+    "mapName": "",
+    "mapPath": "",
+    "age": 16,
+    "exp": 0,
+    "hpNow": 44,
+    "mpNow": 0,
+    "exploreLv": 2,
+    "speedFactor": 2,
+    "tmpDay": 0,
+    "tmpJustice": 0,
+    "endId": 0,
+    "expRatio": 1,
+    "battleSpeed": 1.2,
+    "compareMagicFlag": 7,
+    "compareArtFlag": 1,
+    "compareOrnaments": 104,
+    "compareTreas": 19,
+    "compareProp": 1,
+    "isCompareHelmet": false,
+    "isCompareClothes": false,
+    "isCompareShoe": false,
+    "compareCapacity": false,
+    "followItems": [],
+    "teammateStoIds": [],
+    "tempTeammateStoIds": [],
+    "fly": 0,
+    "praticeArtList": [],
+    "praticeDrugList": [],
+    "practiceBoost": 0,
+    "drugFurnaceId": 0,
+    "drugCrafting": null,
+    "treeMoney": 0,
+    "treeAllMoney": 0,
+    "unlockPastureBuildDic": {},
+    "maxFlipScore": 0,
+    "isTradeSelectAll": false
+  },
+  "lastBattleRecordSto": {
+    "battleMode": 0,
+    "battleType": 0,
+    "npcIds": null,
+    "battleResult": 0
+  },
+  "artStoList": [
+    {
+      "id": 1,
+      "npcStoId": 10000,
+      "artId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      },
+      "flag": 1,
+      "getTime": 1783774832056,
+      "isNew": false,
+      "dantianStoId": 16,
+      "rotate": 0,
+      "seq": 1
+    }
+  ],
+  "artLogStoList": [],
+  "magicStoList": [
+    {
+      "id": 3,
+      "npcStoId": 10000,
+      "magicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      },
+      "flag": 7,
+      "epxNow": 0,
+      "getTime": 1783774832056,
+      "isNew": false,
+      "dantianStoId": 6,
+      "rotate": 0,
+      "seq": 3
+    },
+    {
+      "id": 2,
+      "npcStoId": 10000,
+      "magicId": {
+        "blendEnum": 2,
+        "sedId": 993357
+      },
+      "flag": 9,
+      "epxNow": 0,
+      "getTime": 1783774832056,
+      "isNew": false,
+      "dantianStoId": 20,
+      "rotate": 0,
+      "seq": 2
+    },
+    {
+      "id": 1,
+      "npcStoId": 10000,
+      "magicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      },
+      "flag": 8,
+      "epxNow": 0,
+      "getTime": 1783774832056,
+      "isNew": false,
+      "dantianStoId": 30,
+      "rotate": 0,
+      "seq": 1
+    }
+  ],
+  "skillStoList": [],
+  "dantianStoList": [
+    {
+      "id": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 2,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 3,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 4,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 5,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 6,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      }
+    },
+    {
+      "id": 7,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 8,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 9,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 10,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 11,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      }
+    },
+    {
+      "id": 12,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      }
+    },
+    {
+      "id": 13,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 14,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993357
+      }
+    },
+    {
+      "id": 15,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      }
+    },
+    {
+      "id": 16,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      }
+    },
+    {
+      "id": 17,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 18,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      }
+    },
+    {
+      "id": 19,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993357
+      }
+    },
+    {
+      "id": 20,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993357
+      }
+    },
+    {
+      "id": 21,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      }
+    },
+    {
+      "id": 22,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      }
+    },
+    {
+      "id": 23,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 24,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 25,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 26,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 27,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 28,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 29,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      }
+    },
+    {
+      "id": 30,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      }
+    },
+    {
+      "id": 31,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -3,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 32,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -2,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 33,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -1,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 34,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 0,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      }
+    },
+    {
+      "id": 35,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 1,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      }
+    },
+    {
+      "id": 36,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 2,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      }
+    }
+  ],
+  "dantianUpStoList": [],
+  "dantianCombinationSto": [
+    {
+      "id": 1,
+      "group": 1,
+      "name": "组合方案 1",
+      "npcStoId": 10000,
+      "artMagicId": {
+        "blendEnum": 0,
+        "sedId": 0
+      },
+      "dantianStoId": 0,
+      "rotate": 0,
+      "flag": 1,
+      "isCompare": false
+    },
+    {
+      "id": 2,
+      "group": 1,
+      "name": null,
+      "npcStoId": 10000,
+      "artMagicId": {
+        "blendEnum": 1,
+        "sedId": 993087
+      },
+      "dantianStoId": 16,
+      "rotate": 0,
+      "flag": 1,
+      "isCompare": true
+    },
+    {
+      "id": 3,
+      "group": 1,
+      "name": null,
+      "npcStoId": 10000,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993223
+      },
+      "dantianStoId": 6,
+      "rotate": 0,
+      "flag": 7,
+      "isCompare": true
+    },
+    {
+      "id": 4,
+      "group": 1,
+      "name": null,
+      "npcStoId": 10000,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993357
+      },
+      "dantianStoId": 20,
+      "rotate": 0,
+      "flag": 9,
+      "isCompare": false
+    },
+    {
+      "id": 5,
+      "group": 1,
+      "name": null,
+      "npcStoId": 10000,
+      "artMagicId": {
+        "blendEnum": 2,
+        "sedId": 993925
+      },
+      "dantianStoId": 30,
+      "rotate": 0,
+      "flag": 8,
+      "isCompare": false
+    }
+  ],
+  "dantianGridCbStoList": [
+    {
+      "id": 1,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -3
+    },
+    {
+      "id": 2,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -2
+    },
+    {
+      "id": 3,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": -1
+    },
+    {
+      "id": 4,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 0
+    },
+    {
+      "id": 5,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 1
+    },
+    {
+      "id": 6,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -3,
+      "y": 2
+    },
+    {
+      "id": 7,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -3
+    },
+    {
+      "id": 8,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -2
+    },
+    {
+      "id": 9,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": -1
+    },
+    {
+      "id": 10,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 0
+    },
+    {
+      "id": 11,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 1
+    },
+    {
+      "id": 12,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -2,
+      "y": 2
+    },
+    {
+      "id": 13,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -3
+    },
+    {
+      "id": 14,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -2
+    },
+    {
+      "id": 15,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": -1
+    },
+    {
+      "id": 16,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 0
+    },
+    {
+      "id": 17,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 1
+    },
+    {
+      "id": 18,
+      "group": 1,
+      "npcStoId": 0,
+      "x": -1,
+      "y": 2
+    },
+    {
+      "id": 19,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -3
+    },
+    {
+      "id": 20,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -2
+    },
+    {
+      "id": 21,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": -1
+    },
+    {
+      "id": 22,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 23,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 1
+    },
+    {
+      "id": 24,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 0,
+      "y": 2
+    },
+    {
+      "id": 25,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -3
+    },
+    {
+      "id": 26,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -2
+    },
+    {
+      "id": 27,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": -1
+    },
+    {
+      "id": 28,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 0
+    },
+    {
+      "id": 29,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "id": 30,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 1,
+      "y": 2
+    },
+    {
+      "id": 31,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -3
+    },
+    {
+      "id": 32,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -2
+    },
+    {
+      "id": 33,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": -1
+    },
+    {
+      "id": 34,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 0
+    },
+    {
+      "id": 35,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 1
+    },
+    {
+      "id": 36,
+      "group": 1,
+      "npcStoId": 0,
+      "x": 2,
+      "y": 2
+    }
+  ],
+  "equipEffectStoList": [],
+  "equipEffectRecordStoList": [
+    {
+      "fromUpId": "7,10000,1373",
+      "beUpId": "8,10000,0",
+      "fromUpTargetType": 7,
+      "fromNpcStoId": 10000,
+      "fromSedId": 1373,
+      "beUpTargetType": 8,
+      "beNpcStoId": 10000,
+      "beSedId": 0,
+      "equipEffectCfgId": 10002,
+      "multiplier": 1,
+      "stateId": 0,
+      "virtualType": 0
+    },
+    {
+      "fromUpId": "1,10000,993087",
+      "beUpId": "8,10000,0",
+      "fromUpTargetType": 1,
+      "fromNpcStoId": 10000,
+      "fromSedId": 993087,
+      "beUpTargetType": 8,
+      "beNpcStoId": 10000,
+      "beSedId": 0,
+      "equipEffectCfgId": 20822,
+      "multiplier": 1,
+      "stateId": 2055,
+      "virtualType": 0
+    }
+  ],
+  "upgradeStoList": [],
+  "treeStoList": [],
+  "sideStoList": [
+    {
+      "id": 0,
+      "sub": 1,
+      "exp": 0,
+      "sides": [],
+      "watchSides": []
+    },
+    {
+      "id": 0,
+      "sub": 2,
+      "exp": 200000,
+      "sides": [
+        18
+      ],
+      "watchSides": []
+    },
+    {
+      "id": 0,
+      "sub": 3,
+      "exp": 0,
+      "sides": [],
+      "watchSides": []
+    }
+  ],
+  "npcStoList": [
+    {
+      "id": 10000,
+      "npcId": 1,
+      "pracId": 0,
+      "playerType": 0,
+      "dicAttrib": {
+        "dic": {
+          "year": 82,
+          "gold": 1,
+          "water": 1,
+          "wood": 1,
+          "fire": 1,
+          "soil": 1,
+          "ice": 0,
+          "wind": 0,
+          "thunder": 0,
+          "treasCount": 1,
+          "artCount": 1,
+          "upLimit": 10,
+          "hp": 44,
+          "mp": 0,
+          "action": 3,
+          "sorAtt": 14,
+          "sorDef": 21,
+          "phyAtt": 7,
+          "phyDef": 8,
+          "advance": 15,
+          "mind": 8,
+          "armor": 9,
+          "shield": 10,
+          "fate": 12,
+          "justice": 22,
+          "Hp": 44,
+          "Year": 82,
+          "Action": 3,
+          "SorAtt": 14,
+          "SorDef": 21,
+          "PhyAtt": 7,
+          "PhyDef": 8,
+          "Armor": 9,
+          "Shield": 10,
+          "Advance": 15,
+          "Fate": 12,
+          "Mind": 8,
+          "Gold": 1,
+          "Water": 1,
+          "Wood": 1,
+          "Fire": 1,
+          "Soil": 1,
+          "Ice": 0,
+          "Wind": 0,
+          "Thunder": 0,
+          "DantianCount": 9,
+          "dantianCount": 36,
+          "Justice": 22,
+          "pasturePlotCount": 4
+        }
+      },
+      "flag": 0,
+      "name": "李乘风",
+      "Favor": 0,
+      "money": 0,
+      "species": 1,
+      "attribId": 1,
+      "introduce": "本是仙缘城一名籍籍无名的低阶修士，自幼父母双亡，与姑姑相依为命。机缘巧合下获得造化至宝……",
+      "path": "ActorImage/yangdianfeng",
+      "clothesType": 0,
+      "battlePath": null,
+      "sex": 0,
+      "lvId": 11,
+      "artId": "",
+      "magicList": "",
+      "exp": 0,
+      "fly": 0,
+      "wide": 0,
+      "high": 0,
+      "sectId": 0,
+      "deptId": 0,
+      "postId": 40,
+      "ployId": 0,
+      "tradeList": null,
+      "tradeUpdateTime": null,
+      "overAutoPloyId": 0,
+      "favors": [],
+      "NoTradeItemList": [],
+      "TradeList": [],
+      "ItemList": []
+    }
+  ],
+  "npcPlaceStoList": [],
+  "npcPlaceCacheStoList": [],
+  "packStoList": [
+    {
+      "id": 1373,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30013
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 104,
+      "seq": 1414,
+      "getTime": 1783774832049,
+      "getGameTime": "10101",
+      "isNew": false,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1374,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30618
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1415,
+      "getTime": 1783774832049,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1375,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30319
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1416,
+      "getTime": 1783774832052,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1376,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30920
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1417,
+      "getTime": 1783774832053,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1377,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30035
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1418,
+      "getTime": 1783774832053,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1378,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30927
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1419,
+      "getTime": 1783774832054,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    },
+    {
+      "id": 1379,
+      "itemId": {
+        "blendEnum": 3,
+        "sedId": 30930
+      },
+      "npcStoId": 10000,
+      "shoopId": 0,
+      "flag": 0,
+      "seq": 1420,
+      "getTime": 1783774832056,
+      "getGameTime": "10101",
+      "isNew": true,
+      "useCount": 0,
+      "haveCount": 1,
+      "shopCount": 0,
+      "isLock": false,
+      "isWaitSale": false,
+      "isBattleTemporary": false
+    }
+  ],
+  "drugMaxStoList": [],
+  "shopStoList": [],
+  "shopItemStoList": [],
+  "shopFilterList": [],
+  "fusionStoList": [],
+  "craftingLogStoList": [],
+  "craftingTemplateStoList": [],
+  "drugRecipeStoList": [],
+  "mapStoList": [],
+  "mapEventStoList": [],
+  "randomStoList": [],
+  "treasureHuntStoList": [],
+  "playerTaskStoList": [],
+  "deaconTaskStoList": [],
+  "battleStatStoList": [],
+  "readPlayStoList": [],
+  "overPlayStoList": [],
+  "endRewardStoList": [
+    {
+      "id": 223,
+      "effect": "",
+      "effectEnum": 1
+    },
+    {
+      "id": 224,
+      "effect": "",
+      "effectEnum": 1
+    },
+    {
+      "id": 225,
+      "effect": "",
+      "effectEnum": 1
+    }
+  ],
+  "pasturePlotStoList": [],
+  "pastureBuildStoList": [],
+  "mortalStos": [],
+  "mortalEventSto": [],
+  "_syncLock": {},
+  "_drugRecipeStoList": []
+}
