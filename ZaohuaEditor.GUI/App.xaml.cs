@@ -1,0 +1,83 @@
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
+using ZaohuaEditor.Core.Services;
+using ZaohuaEditor.GUI.Services;
+using ZaohuaEditor.GUI.ViewModels;
+using ZaohuaEditor.GUI.Views;
+using System.IO;
+using System.Windows;
+using Wpf.Ui;
+using Wpf.Ui.DependencyInjection;
+using ZLogger;
+
+namespace ZaohuaEditor.GUI;
+
+public partial class App : Application
+{
+    private static readonly IHost _host = Host.CreateDefaultBuilder()
+        .ConfigureLogging(logging =>
+        {
+            logging.ClearProviders();
+            logging.SetMinimumLevel(LogLevel.Information);
+
+            var logDir = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "ZaohuaEditor", "Logs");
+            Directory.CreateDirectory(logDir);
+
+            logging.AddZLoggerRollingFile(options =>
+            {
+                options.FilePathSelector = (timestamp, seq) =>
+                    $"{logDir}/ZaohuaEditor-{timestamp.ToLocalTime():yyyyMMdd}-{seq:000}.log";
+                options.RollingSizeKB = 1024; // 1 MB per file
+            });
+
+            logging.AddZLoggerConsole();
+        })
+        .ConfigureServices((context, services) =>
+        {
+            ConfigureServices(services);
+        })
+        .Build();
+
+    private static void ConfigureServices(IServiceCollection services)
+    {
+        // Hosted service
+        services.AddSingleton<ApplicationHostService>();
+        services.AddHostedService(sp => sp.GetRequiredService<ApplicationHostService>());
+
+        // Navigation
+        services.AddSingleton<INavigationService, NavigationService>();
+        services.AddSingleton<INavigationWindow, MainWindow>();
+        services.AddNavigationViewPageProvider();
+
+        // Window & ViewModels
+        services.AddSingleton<MainWindowViewModel>();
+
+        // Pages & ViewModels
+        services.AddSingleton<HomePage>();
+        services.AddSingleton<HomeViewModel>();
+        services.AddSingleton<CharacterPage>();
+        services.AddSingleton<CharacterViewModel>();
+        services.AddSingleton<InventoryPage>();
+        services.AddSingleton<InventoryViewModel>();
+        services.AddSingleton<AboutPage>();
+
+        // Services
+        services.AddSingleton<SaveFileService>();
+        services.AddSingleton(_ => ItemDatabase.LoadEmbedded());
+    }
+
+    protected override async void OnStartup(StartupEventArgs e)
+    {
+        base.OnStartup(e);
+        await _host.StartAsync();
+    }
+
+    protected override async void OnExit(ExitEventArgs e)
+    {
+        base.OnExit(e);
+        _host.Dispose();
+    }
+}

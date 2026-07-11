@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ZaohuaEditor.Core/ZaohuaEditor.Core.csproj" />
+  <Project Path="ZaohuaEditor.CLI/ZaohuaEditor.CLI.csproj" />
+  <Project Path="ZaohuaEditor.GUI/ZaohuaEditor.GUI.csproj" />
+</Solution>
