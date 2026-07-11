@@ -15,8 +15,7 @@
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
@@ -88,17 +87,17 @@
         </Grid>
 
         <!-- Row 2: Backup list with own scrollbar -->
-        <GroupBox Grid.Row="2" Header="存档备份" Padding="12" Margin="0,0,0,16"
+        <GroupBox Grid.Row="2" Header="存档备份" Padding="12" Margin="0,0,0,16" Width="Auto"
                   Visibility="{Binding SaveData, Converter={StaticResource NullToVisibilityConverter}}">
-            <DataGrid ItemsSource="{Binding Backups}"
+            <DataGrid ItemsSource="{Binding Backups}" VerticalAlignment="Top"
                       AutoGenerateColumns="False" CanUserAddRows="False"
                       CanUserDeleteRows="False" IsReadOnly="True"
                       FontSize="12" MaxHeight="180" VerticalScrollBarVisibility="Auto"
-                      EnableRowVirtualization="True">
+                      EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled">
                 <DataGrid.Columns>
                     <DataGridTextColumn Header="名称" Binding="{Binding FileName}" Width="*"/>
-                    <DataGridTextColumn Header="时间" Binding="{Binding BackupTime, StringFormat='{}{0:yyyy-MM-dd HH:mm:ss}'}" Width="150"/>
-                    <DataGridTemplateColumn Header="操作" Width="120">
+                    <DataGridTextColumn Header="时间" Binding="{Binding BackupTime, StringFormat='{}{0:yyyy-MM-dd HH:mm:ss}'}" Width="Auto"/>
+                    <DataGridTemplateColumn Header="操作" Width="Auto">
                         <DataGridTemplateColumn.CellTemplate>
                             <DataTemplate>
                                 <StackPanel Orientation="Horizontal">

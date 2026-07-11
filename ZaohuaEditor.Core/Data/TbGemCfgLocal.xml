@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>造化混沌珠</Chinese>
+    <TraditionalChinese>造化混沌珠</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>造化神农鼎</Chinese>
+    <TraditionalChinese>造化神農鼎</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>击杀生物后吸收灵力，快速提升修为。
+适合快节奏道友。【建议新手选择】</Chinese>
+    <TraditionalChinese>擊殺生物後吸收靈力，快速提升修為。
+適合快節奏道友。【建議新手選擇】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>内含小世界，可以种植灵草、孕育矿藏。
+适合慢节奏道友。</Chinese>
+    <TraditionalChinese>內含小世界，可以種植靈草、孕育礦藏。
+適合慢節奏道友。</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

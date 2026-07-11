@@ -73,6 +73,7 @@ public partial class InventoryViewModel : ViewModel
         public string Name => _entry.Name;
         public int TypeId => _entry.TypeId;
         public string GradeName => _entry.GradeName;
+        public string Des => _entry.Des;
         public string EffDes => _entry.EffDes;
         public int Price => _entry.Price;
         public int MaxCount => _entry.MaxCount;

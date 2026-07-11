@@ -1,0 +1,309 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>科技树</Chinese>
+    <TraditionalChinese>科技樹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>储灵珠</Chinese>
+    <TraditionalChinese>儲靈珠</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_3</id>
+    <Chinese>混沌之眼</Chinese>
+    <TraditionalChinese>混沌之眼</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_4</id>
+    <Chinese>鲸吸</Chinese>
+    <TraditionalChinese>鯨吸</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_5</id>
+    <Chinese>汲木淬石</Chinese>
+    <TraditionalChinese>汲木淬石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_6</id>
+    <Chinese>威压</Chinese>
+    <TraditionalChinese>威壓</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_7</id>
+    <Chinese>抢先一步</Chinese>
+    <TraditionalChinese>搶先一步</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_8</id>
+    <Chinese>研术</Chinese>
+    <TraditionalChinese>研術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_9</id>
+    <Chinese>夺宝</Chinese>
+    <TraditionalChinese>奪寶</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_10</id>
+    <Chinese>混沌空间</Chinese>
+    <TraditionalChinese>混沌空間</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_11</id>
+    <Chinese>悟功</Chinese>
+    <TraditionalChinese>悟功</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_12</id>
+    <Chinese>全解</Chinese>
+    <TraditionalChinese>全解</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_13</id>
+    <Chinese>寻灵</Chinese>
+    <TraditionalChinese>尋靈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_14</id>
+    <Chinese>定脉</Chinese>
+    <TraditionalChinese>定脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_15</id>
+    <Chinese>妖法</Chinese>
+    <TraditionalChinese>妖法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_16</id>
+    <Chinese>扩灵</Chinese>
+    <TraditionalChinese>擴靈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_17</id>
+    <Chinese>傀儡</Chinese>
+    <TraditionalChinese>傀儡</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>解锁科技树界面</Chinese>
+    <TraditionalChinese>解鎖科技樹介面</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>解锁储灵珠界面,当修为无法提升时获得灵力被保存到储灵珠内</Chinese>
+    <TraditionalChinese>解鎖儲靈珠介面,當修為無法提升時獲得靈力被保存到儲靈珠內</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_3</id>
+    <Chinese>解锁识宝界面,黑市、集市开启【识宝】功能</Chinese>
+    <TraditionalChinese>解鎖識寶介面,黑市、集市開啟【識寶】功能</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_4</id>
+    <Chinese>打坐修炼收灵力+50%</Chinese>
+    <TraditionalChinese>打坐修煉收靈力+50%</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_5</id>
+    <Chinese>解锁汲木淬石界面,可吸收灵草、矿石精华，提升修为</Chinese>
+    <TraditionalChinese>解鎖汲木淬石介面,可吸收靈草、礦石精華，提升修為</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_6</id>
+    <Chinese>境界低于自身的小怪都可以免于战斗</Chinese>
+    <TraditionalChinese>境界低於自身的小怪都可以免於戰鬥</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_7</id>
+    <Chinese>战斗开始获得25%的进度条</Chinese>
+    <TraditionalChinese>戰鬥開始獲得25%的進度條</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_8</id>
+    <Chinese>解锁融合术法界面,融合术法，创立新术法</Chinese>
+    <TraditionalChinese>解鎖融合術法介面,融合術法，創立新術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_9</id>
+    <Chinese>战后可获得额外战利品+1</Chinese>
+    <TraditionalChinese>戰後可獲得額外戰利品+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_10</id>
+    <Chinese>可以升级术法</Chinese>
+    <TraditionalChinese>可以升級術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_11</id>
+    <Chinese>融合功法，创立新功法</Chinese>
+    <TraditionalChinese>融合功法，創立新功法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_12</id>
+    <Chinese>可点亮所有科技树</Chinese>
+    <TraditionalChinese>可點亮所有科技樹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_13</id>
+    <Chinese>可在大地图寻找天地灵脉，找到适合修炼的地方</Chinese>
+    <TraditionalChinese>可在大地圖尋找天地靈脈，找到適合修煉的地方</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_14</id>
+    <Chinese>可以发现大量的灵草、矿石</Chinese>
+    <TraditionalChinese>可以發現大量的靈草、礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_15</id>
+    <Chinese>可修炼妖修功法、术法</Chinese>
+    <TraditionalChinese>可修煉妖修功法、術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_16</id>
+    <Chinese>增加5个灵地</Chinese>
+    <TraditionalChinese>增加5個靈地</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_17</id>
+    <Chinese>可自动收获灵物</Chinese>
+    <TraditionalChinese>可自動收穫靈物</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

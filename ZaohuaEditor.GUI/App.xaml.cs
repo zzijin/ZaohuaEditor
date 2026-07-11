@@ -63,10 +63,21 @@ public partial class App : Application
         services.AddSingleton<InventoryPage>();
         services.AddSingleton<InventoryViewModel>();
         services.AddSingleton<AboutPage>();
+        services.AddSingleton<ReincarnationViewModel>();
+        services.AddSingleton<ReincarnationManagerPage>();
+        services.AddSingleton<ReincarnationAttrPage>();
+        services.AddSingleton<ReincarnationGemPage>();
+        services.AddSingleton<ReincarnationTalentPage>();
+        services.AddSingleton<ReincarnationArtPage>();
+        services.AddSingleton<ReincarnationMagicPage>();
+        services.AddSingleton<ReincarnationPackPage>();
+        services.AddSingleton<AchievementPage>();
+        services.AddSingleton<AchievementViewModel>();
 
         // Services
         services.AddSingleton<SaveFileService>();
         services.AddSingleton(_ => ItemDatabase.LoadEmbedded());
+        services.AddSingleton<ConfigLookupService>();
     }
 
     protected override async void OnStartup(StartupEventArgs e)

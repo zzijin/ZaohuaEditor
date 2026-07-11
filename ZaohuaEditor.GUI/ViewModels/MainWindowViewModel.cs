@@ -46,6 +46,21 @@ public partial class MainWindowViewModel : ViewModel
                 Icon = new SymbolIcon { Symbol = SymbolRegular.Box24 },
                 TargetPageType = typeof(Views.InventoryPage),
             },
+            new NavigationViewItemSeparator(),
+            new NavigationViewItem { Content = "轮回管理", Icon = new SymbolIcon { Symbol = SymbolRegular.ArrowSyncCircle24 }, TargetPageType = typeof(Views.ReincarnationManagerPage) },
+            new NavigationViewItem { Content = "额外属性", Icon = new SymbolIcon { Symbol = SymbolRegular.NumberSymbol24 }, TargetPageType = typeof(Views.ReincarnationAttrPage) },
+            new NavigationViewItem { Content = "初始灵根", Icon = new SymbolIcon { Symbol = SymbolRegular.Sparkle24 }, TargetPageType = typeof(Views.ReincarnationGemPage) },
+            new NavigationViewItem { Content = "初始天赋", Icon = new SymbolIcon { Symbol = SymbolRegular.Star24 }, TargetPageType = typeof(Views.ReincarnationTalentPage) },
+            new NavigationViewItem { Content = "可选功法", Icon = new SymbolIcon { Symbol = SymbolRegular.Book24 }, TargetPageType = typeof(Views.ReincarnationArtPage) },
+            new NavigationViewItem { Content = "可选术法", Icon = new SymbolIcon { Symbol = SymbolRegular.Wand24 }, TargetPageType = typeof(Views.ReincarnationMagicPage) },
+            new NavigationViewItem { Content = "可选道具", Icon = new SymbolIcon { Symbol = SymbolRegular.Gift24 }, TargetPageType = typeof(Views.ReincarnationPackPage) },
+            new NavigationViewItemSeparator(),
+            new NavigationViewItem
+            {
+                Content = "成就编辑",
+                Icon = new SymbolIcon { Symbol = SymbolRegular.Trophy24 },
+                TargetPageType = typeof(Views.AchievementPage),
+            },
         ];
 
         NavigationFooter =

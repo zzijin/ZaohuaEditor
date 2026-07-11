@@ -1,0 +1,1488 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>气血</Chinese>
+    <TraditionalChinese>氣血</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>寿元</Chinese>
+    <TraditionalChinese>壽元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_3</id>
+    <Chinese>神魂</Chinese>
+    <TraditionalChinese>神魂</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_4</id>
+    <Chinese>速度</Chinese>
+    <TraditionalChinese>速度</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_5</id>
+    <Chinese>术攻</Chinese>
+    <TraditionalChinese>術攻</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_6</id>
+    <Chinese>术防</Chinese>
+    <TraditionalChinese>術防</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_7</id>
+    <Chinese>物攻</Chinese>
+    <TraditionalChinese>物攻</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_8</id>
+    <Chinese>物防</Chinese>
+    <TraditionalChinese>物防</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_9</id>
+    <Chinese>护甲</Chinese>
+    <TraditionalChinese>護甲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_10</id>
+    <Chinese>护罩</Chinese>
+    <TraditionalChinese>護罩</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_11</id>
+    <Chinese>威望</Chinese>
+    <TraditionalChinese>威望</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_12</id>
+    <Chinese>气运</Chinese>
+    <TraditionalChinese>氣運</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_100</id>
+    <Chinese>五行杂灵根</Chinese>
+    <TraditionalChinese>五行雜靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_101</id>
+    <Chinese>下品金四灵根</Chinese>
+    <TraditionalChinese>下品金四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_102</id>
+    <Chinese>下品水四灵根</Chinese>
+    <TraditionalChinese>下品水四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_103</id>
+    <Chinese>下品木四灵根</Chinese>
+    <TraditionalChinese>下品木四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_104</id>
+    <Chinese>下品火四灵根</Chinese>
+    <TraditionalChinese>下品火四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_105</id>
+    <Chinese>下品土四灵根</Chinese>
+    <TraditionalChinese>下品土四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_106</id>
+    <Chinese>下品冰四灵根</Chinese>
+    <TraditionalChinese>下品冰四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_107</id>
+    <Chinese>下品风四灵根</Chinese>
+    <TraditionalChinese>下品風四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_108</id>
+    <Chinese>下品雷四灵根</Chinese>
+    <TraditionalChinese>下品雷四靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_109</id>
+    <Chinese>中品金三灵根</Chinese>
+    <TraditionalChinese>中品金三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_110</id>
+    <Chinese>中品水三灵根</Chinese>
+    <TraditionalChinese>中品水三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_111</id>
+    <Chinese>中品木三灵根</Chinese>
+    <TraditionalChinese>中品木三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_112</id>
+    <Chinese>中品火三灵根</Chinese>
+    <TraditionalChinese>中品火三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_113</id>
+    <Chinese>中品土三灵根</Chinese>
+    <TraditionalChinese>中品土三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_114</id>
+    <Chinese>中品冰三灵根</Chinese>
+    <TraditionalChinese>中品冰三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_115</id>
+    <Chinese>中品风三灵根</Chinese>
+    <TraditionalChinese>中品風三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_116</id>
+    <Chinese>中品雷三灵根</Chinese>
+    <TraditionalChinese>中品雷三靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_117</id>
+    <Chinese>上品金单灵根</Chinese>
+    <TraditionalChinese>上品金單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_118</id>
+    <Chinese>上品水单灵根</Chinese>
+    <TraditionalChinese>上品水單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_119</id>
+    <Chinese>上品木单灵根</Chinese>
+    <TraditionalChinese>上品木單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_120</id>
+    <Chinese>上品火单灵根</Chinese>
+    <TraditionalChinese>上品火單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_121</id>
+    <Chinese>上品土单灵根</Chinese>
+    <TraditionalChinese>上品土單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_122</id>
+    <Chinese>上品冰单灵根</Chinese>
+    <TraditionalChinese>上品冰單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_123</id>
+    <Chinese>上品风单灵根</Chinese>
+    <TraditionalChinese>上品風單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_124</id>
+    <Chinese>上品雷单灵根</Chinese>
+    <TraditionalChinese>上品雷單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_125</id>
+    <Chinese>极品金单灵根</Chinese>
+    <TraditionalChinese>極品金單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_126</id>
+    <Chinese>极品水单灵根</Chinese>
+    <TraditionalChinese>極品水單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_127</id>
+    <Chinese>极品木单灵根</Chinese>
+    <TraditionalChinese>極品木單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_128</id>
+    <Chinese>极品火单灵根</Chinese>
+    <TraditionalChinese>極品火單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_129</id>
+    <Chinese>极品土单灵根</Chinese>
+    <TraditionalChinese>極品土單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_130</id>
+    <Chinese>极品冰单灵根</Chinese>
+    <TraditionalChinese>極品冰單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_131</id>
+    <Chinese>极品风单灵根</Chinese>
+    <TraditionalChinese>極品風單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_132</id>
+    <Chinese>极品雷单灵根</Chinese>
+    <TraditionalChinese>極品雷單靈根</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_200</id>
+    <Chinese>偶得机缘</Chinese>
+    <TraditionalChinese>偶得機緣</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_201</id>
+    <Chinese>福缘绵长</Chinese>
+    <TraditionalChinese>福緣綿長</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_202</id>
+    <Chinese>吉星照命</Chinese>
+    <TraditionalChinese>吉星照命</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_203</id>
+    <Chinese>炼丹师</Chinese>
+    <TraditionalChinese>煉丹師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_204</id>
+    <Chinese>炼丹大师</Chinese>
+    <TraditionalChinese>煉丹大師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_205</id>
+    <Chinese>炼丹宗师</Chinese>
+    <TraditionalChinese>煉丹宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_206</id>
+    <Chinese>炼丹大宗师</Chinese>
+    <TraditionalChinese>煉丹大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_207</id>
+    <Chinese>炼器师</Chinese>
+    <TraditionalChinese>煉器師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_208</id>
+    <Chinese>炼器大师</Chinese>
+    <TraditionalChinese>煉器大師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_209</id>
+    <Chinese>炼器宗师</Chinese>
+    <TraditionalChinese>煉器宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_210</id>
+    <Chinese>炼器大宗师</Chinese>
+    <TraditionalChinese>煉器大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_211</id>
+    <Chinese>制符师</Chinese>
+    <TraditionalChinese>制符師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_212</id>
+    <Chinese>制符大师</Chinese>
+    <TraditionalChinese>制符大師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_213</id>
+    <Chinese>制符宗师</Chinese>
+    <TraditionalChinese>制符宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_214</id>
+    <Chinese>制符大宗师</Chinese>
+    <TraditionalChinese>制符大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_215</id>
+    <Chinese>气海初成</Chinese>
+    <TraditionalChinese>氣海初成</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_216</id>
+    <Chinese>鸿蒙丹田</Chinese>
+    <TraditionalChinese>鴻蒙丹田</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_217</id>
+    <Chinese>寿元有亏</Chinese>
+    <TraditionalChinese>壽元有虧</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_218</id>
+    <Chinese>天生道体</Chinese>
+    <TraditionalChinese>天生道體</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_219</id>
+    <Chinese>蛮牛血脉</Chinese>
+    <TraditionalChinese>蠻牛血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_220</id>
+    <Chinese>凤凰血脉</Chinese>
+    <TraditionalChinese>鳳凰血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_221</id>
+    <Chinese>真龙血脉</Chinese>
+    <TraditionalChinese>真龍血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_222</id>
+    <Chinese>玄龟血脉</Chinese>
+    <TraditionalChinese>玄龜血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_223</id>
+    <Chinese>白虎血脉</Chinese>
+    <TraditionalChinese>白虎血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_224</id>
+    <Chinese>玄金血脉</Chinese>
+    <TraditionalChinese>玄金血脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_225</id>
+    <Chinese>血战狂人</Chinese>
+    <TraditionalChinese>血戰狂人</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_226</id>
+    <Chinese>鸿运当头</Chinese>
+    <TraditionalChinese>鴻運當頭</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_227</id>
+    <Chinese>天命所归</Chinese>
+    <TraditionalChinese>天命所歸</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_228</id>
+    <Chinese>造化丹田</Chinese>
+    <TraditionalChinese>造化丹田</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1500</id>
+    <Chinese>玄铁钉</Chinese>
+    <TraditionalChinese>玄鐵釘</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1501</id>
+    <Chinese>黑岩钟</Chinese>
+    <TraditionalChinese>黑岩鐘</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1502</id>
+    <Chinese>铁纹镜</Chinese>
+    <TraditionalChinese>鐵紋鏡</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1503</id>
+    <Chinese>赤银靴</Chinese>
+    <TraditionalChinese>赤銀靴</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1504</id>
+    <Chinese>六甲盔</Chinese>
+    <TraditionalChinese>六甲盔</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1505</id>
+    <Chinese>墨竹佩</Chinese>
+    <TraditionalChinese>墨竹佩</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1506</id>
+    <Chinese>极品凝盾丹</Chinese>
+    <TraditionalChinese>極品凝盾丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1507</id>
+    <Chinese>灵泉剑</Chinese>
+    <TraditionalChinese>靈泉劍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1508</id>
+    <Chinese>青竹剑</Chinese>
+    <TraditionalChinese>青竹劍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1509</id>
+    <Chinese>炽金剑</Chinese>
+    <TraditionalChinese>熾金劍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1510</id>
+    <Chinese>晃金绳</Chinese>
+    <TraditionalChinese>晃金繩</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1511</id>
+    <Chinese>熔岩葫</Chinese>
+    <TraditionalChinese>熔岩葫</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1512</id>
+    <Chinese>碧波盾</Chinese>
+    <TraditionalChinese>碧波盾</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1513</id>
+    <Chinese>铁尖枪</Chinese>
+    <TraditionalChinese>鐵尖槍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1514</id>
+    <Chinese>荆木鞭</Chinese>
+    <TraditionalChinese>荊木鞭</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_3</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_4</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_5</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_6</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_7</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_8</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_9</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_10</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_11</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_12</id>
+    <Chinese>+1</Chinese>
+    <TraditionalChinese>+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_100</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_101</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_102</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_103</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_104</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_105</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_106</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_107</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_108</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_109</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_110</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_111</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_112</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_113</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_114</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_115</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_116</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_117</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_118</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_119</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_120</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_121</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_122</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_123</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_124</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_125</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_126</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_127</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_128</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_129</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_130</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_131</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_132</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_200</id>
+    <Chinese>初始选择点数&lt;+5&gt;</Chinese>
+    <TraditionalChinese>初始選擇點數&lt;+5&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_201</id>
+    <Chinese>初始选择点数&lt;+10&gt;</Chinese>
+    <TraditionalChinese>初始選擇點數&lt;+10&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_202</id>
+    <Chinese>初始选择点数&lt;+20&gt;</Chinese>
+    <TraditionalChinese>初始選擇點數&lt;+20&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_203</id>
+    <Chinese>+200炼丹经验</Chinese>
+    <TraditionalChinese>+200煉丹經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_204</id>
+    <Chinese>+2000炼丹经验</Chinese>
+    <TraditionalChinese>+2000煉丹經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_205</id>
+    <Chinese>+20000炼丹经验</Chinese>
+    <TraditionalChinese>+20000煉丹經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_206</id>
+    <Chinese>+200000炼丹经验</Chinese>
+    <TraditionalChinese>+200000煉丹經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_207</id>
+    <Chinese>+200炼器经验</Chinese>
+    <TraditionalChinese>+200煉器經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_208</id>
+    <Chinese>+2000炼器经验</Chinese>
+    <TraditionalChinese>+2000煉器經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_209</id>
+    <Chinese>+20000炼器经验</Chinese>
+    <TraditionalChinese>+20000煉器經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_210</id>
+    <Chinese>+200000炼器经验</Chinese>
+    <TraditionalChinese>+200000煉器經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_211</id>
+    <Chinese>+200制符经验</Chinese>
+    <TraditionalChinese>+200制符經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_212</id>
+    <Chinese>+2000制符经验</Chinese>
+    <TraditionalChinese>+2000制符經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_213</id>
+    <Chinese>+20000制符经验</Chinese>
+    <TraditionalChinese>+20000制符經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_214</id>
+    <Chinese>+200000制符经验</Chinese>
+    <TraditionalChinese>+200000制符經驗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_215</id>
+    <Chinese>初始丹田&lt;4*4&gt;</Chinese>
+    <TraditionalChinese>初始丹田&lt;4*4&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_216</id>
+    <Chinese>初始丹田&lt;5*5&gt;</Chinese>
+    <TraditionalChinese>初始丹田&lt;5*5&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_217</id>
+    <Chinese>造化币&lt;+10&gt;，寿元&lt;-40&gt;</Chinese>
+    <TraditionalChinese>造化幣&lt;+10&gt;，壽元&lt;-40&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_218</id>
+    <Chinese>修炼基础&lt;+5&gt;</Chinese>
+    <TraditionalChinese>修煉基礎&lt;+5&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_219</id>
+    <Chinese>每次小境界突破，额外获得气血+10</Chinese>
+    <TraditionalChinese>每次小境界突破，額外獲得氣血+10</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_220</id>
+    <Chinese>每场战斗中第一次被击杀，立即50%血量复活</Chinese>
+    <TraditionalChinese>每場戰鬥中第一次被擊殺，立即50%血量復活</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_221</id>
+    <Chinese>每次突破大境界，额外获得总量的两成气血</Chinese>
+    <TraditionalChinese>每次突破大境界，額外獲得總量的兩成氣血</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_222</id>
+    <Chinese>每回合开始，恢复20%气血</Chinese>
+    <TraditionalChinese>每回合開始，恢復20%氣血</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_223</id>
+    <Chinese>每回合开始，移除所有负面效果</Chinese>
+    <TraditionalChinese>每回合開始，移除所有負面效果</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_224</id>
+    <Chinese>金系伤害+25%</Chinese>
+    <TraditionalChinese>金系傷害+25%</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_225</id>
+    <Chinese>越阶战斗，自身不受境界压制</Chinese>
+    <TraditionalChinese>越階戰鬥，自身不受境界壓制</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_226</id>
+    <Chinese>初始选择点数&lt;+40&gt;</Chinese>
+    <TraditionalChinese>初始選擇點數&lt;+40&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_227</id>
+    <Chinese>初始选择点数&lt;+80&gt;</Chinese>
+    <TraditionalChinese>初始選擇點數&lt;+80&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_228</id>
+    <Chinese>初始丹田&lt;6*6&gt;</Chinese>
+    <TraditionalChinese>初始丹田&lt;6*6&gt;</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1500</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1501</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

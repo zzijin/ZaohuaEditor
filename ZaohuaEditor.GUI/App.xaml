@@ -18,6 +18,14 @@
 
 
             <!-- GroupBox header follows theme text color -->
+            <!-- Theme-aware ToolTip -->
+            <Style TargetType="ToolTip">
+                <Setter Property="ToolTipService.InitialShowDelay" Value="200"/>
+                <Setter Property="Background" Value="{DynamicResource SolidBackgroundFillColorBaseBrush}"/>
+                <Setter Property="Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}"/>
+                <Setter Property="BorderBrush" Value="{DynamicResource SurfaceStrokeColorDefaultBrush}"/>
+            </Style>
+
             <Style TargetType="GroupBox">
                 <Setter Property="Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}"/>
                 <Setter Property="TextElement.Foreground" Value="{DynamicResource TextFillColorPrimaryBrush}"/>

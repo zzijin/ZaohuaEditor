@@ -71,8 +71,6 @@ public class SaveFileService
             _packsModified = false;
             _npcsModified = false;
 
-            SaveDataChanged?.Invoke();
-
             var data = JsonSerializer.Deserialize<SaveData>(json, JsonOptions)
                 ?? throw new InvalidOperationException("Failed to deserialize save file.");
 
@@ -81,6 +79,8 @@ public class SaveFileService
 
             CurrentSavePath = filePath;
             CurrentSave = data;
+
+            SaveDataChanged?.Invoke();
 
             var version = data.FileSto?.Version ?? "unknown";
             _logger.LogInformation("Save loaded successfully: {FilePath} (version: {Version})", filePath, version);

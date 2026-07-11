@@ -1,0 +1,1191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>逆伐筑基</Chinese>
+    <TraditionalChinese>逆伐築基</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>逆伐结丹</Chinese>
+    <TraditionalChinese>逆伐結丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_3</id>
+    <Chinese>逆伐元婴</Chinese>
+    <TraditionalChinese>逆伐元嬰</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_4</id>
+    <Chinese>逆伐化神</Chinese>
+    <TraditionalChinese>逆伐化神</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_5</id>
+    <Chinese>逆伐炼虚</Chinese>
+    <TraditionalChinese>逆伐煉虛</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_6</id>
+    <Chinese>声振寰宇</Chinese>
+    <TraditionalChinese>聲振寰宇</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_7</id>
+    <Chinese>举世无双</Chinese>
+    <TraditionalChinese>舉世無雙</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_8</id>
+    <Chinese>孝感动天</Chinese>
+    <TraditionalChinese>孝感動天</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_9</id>
+    <Chinese>造化混沌珠</Chinese>
+    <TraditionalChinese>造化混沌珠</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_10</id>
+    <Chinese>造化神农鼎</Chinese>
+    <TraditionalChinese>造化神農鼎</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_11</id>
+    <Chinese>羽化登仙</Chinese>
+    <TraditionalChinese>羽化登仙</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_12</id>
+    <Chinese>舍仙证道</Chinese>
+    <TraditionalChinese>舍仙證道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_13</id>
+    <Chinese>夺天造化</Chinese>
+    <TraditionalChinese>奪天造化</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_14</id>
+    <Chinese>丹道圣人</Chinese>
+    <TraditionalChinese>丹道聖人</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_15</id>
+    <Chinese>神工造物</Chinese>
+    <TraditionalChinese>神工造物</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_16</id>
+    <Chinese>万符宗师</Chinese>
+    <TraditionalChinese>萬符宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_17</id>
+    <Chinese>长命百岁</Chinese>
+    <TraditionalChinese>長命百歲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_18</id>
+    <Chinese>万寿无疆</Chinese>
+    <TraditionalChinese>萬壽無疆</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_19</id>
+    <Chinese>气血沸腾</Chinese>
+    <TraditionalChinese>氣血沸騰</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_20</id>
+    <Chinese>精力旺盛</Chinese>
+    <TraditionalChinese>精力旺盛</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_21</id>
+    <Chinese>神魂不灭</Chinese>
+    <TraditionalChinese>神魂不滅</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_22</id>
+    <Chinese>唯快不破</Chinese>
+    <TraditionalChinese>唯快不破</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_23</id>
+    <Chinese>法力无边</Chinese>
+    <TraditionalChinese>法力無邊</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_24</id>
+    <Chinese>万法不侵</Chinese>
+    <TraditionalChinese>萬法不侵</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_25</id>
+    <Chinese>无坚不摧</Chinese>
+    <TraditionalChinese>無堅不摧</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_26</id>
+    <Chinese>刀枪不入</Chinese>
+    <TraditionalChinese>刀槍不入</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_27</id>
+    <Chinese>坚不可摧</Chinese>
+    <TraditionalChinese>堅不可摧</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_28</id>
+    <Chinese>坚如磐石</Chinese>
+    <TraditionalChinese>堅如磐石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_29</id>
+    <Chinese>鸿运齐天</Chinese>
+    <TraditionalChinese>鴻運齊天</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_30</id>
+    <Chinese>炼气斩结丹</Chinese>
+    <TraditionalChinese>煉氣斬結丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_31</id>
+    <Chinese>天道筑基</Chinese>
+    <TraditionalChinese>天道築基</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_32</id>
+    <Chinese>上品金丹</Chinese>
+    <TraditionalChinese>上品金丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_33</id>
+    <Chinese>道婴</Chinese>
+    <TraditionalChinese>道嬰</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_34</id>
+    <Chinese>天道化神</Chinese>
+    <TraditionalChinese>天道化神</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_35</id>
+    <Chinese>筑基散人</Chinese>
+    <TraditionalChinese>築基散人</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_36</id>
+    <Chinese>结丹真人</Chinese>
+    <TraditionalChinese>結丹真人</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_37</id>
+    <Chinese>元婴真君</Chinese>
+    <TraditionalChinese>元嬰真君</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_38</id>
+    <Chinese>化神道君</Chinese>
+    <TraditionalChinese>化神道君</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_39</id>
+    <Chinese>百法归宗</Chinese>
+    <TraditionalChinese>百法歸宗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_40</id>
+    <Chinese>双百归宗</Chinese>
+    <TraditionalChinese>雙百歸宗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_41</id>
+    <Chinese>三才归宗</Chinese>
+    <TraditionalChinese>三才歸宗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_42</id>
+    <Chinese>四象归宗</Chinese>
+    <TraditionalChinese>四象歸宗</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_43</id>
+    <Chinese>百术归元</Chinese>
+    <TraditionalChinese>百術歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_44</id>
+    <Chinese>两仪归元</Chinese>
+    <TraditionalChinese>兩儀歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_45</id>
+    <Chinese>三光归元</Chinese>
+    <TraditionalChinese>三光歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_46</id>
+    <Chinese>四极归元</Chinese>
+    <TraditionalChinese>四極歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_47</id>
+    <Chinese>五行归元</Chinese>
+    <TraditionalChinese>五行歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_48</id>
+    <Chinese>六合归元</Chinese>
+    <TraditionalChinese>六合歸元</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_49</id>
+    <Chinese>妙手空空</Chinese>
+    <TraditionalChinese>妙手空空</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_50</id>
+    <Chinese>百魂夺魄</Chinese>
+    <TraditionalChinese>百魂奪魄</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_51</id>
+    <Chinese>百炼恒心</Chinese>
+    <TraditionalChinese>百煉恒心</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_52</id>
+    <Chinese>天地逍遥</Chinese>
+    <TraditionalChinese>天地逍遙</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_53</id>
+    <Chinese>无为证道</Chinese>
+    <TraditionalChinese>無為證道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_54</id>
+    <Chinese>万里江山</Chinese>
+    <TraditionalChinese>萬裏江山</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_55</id>
+    <Chinese>因果大道</Chinese>
+    <TraditionalChinese>因果大道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_56</id>
+    <Chinese>民心如镜</Chinese>
+    <TraditionalChinese>民心如鏡</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_57</id>
+    <Chinese>无敌霸王</Chinese>
+    <TraditionalChinese>無敵霸王</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_58</id>
+    <Chinese>我即阎罗</Chinese>
+    <TraditionalChinese>我即閻羅</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_59</id>
+    <Chinese>道济天下</Chinese>
+    <TraditionalChinese>道濟天下</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_60</id>
+    <Chinese>生生不息</Chinese>
+    <TraditionalChinese>生生不息</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_61</id>
+    <Chinese>寂灭归墟</Chinese>
+    <TraditionalChinese>寂滅歸墟</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_62</id>
+    <Chinese>生死归一</Chinese>
+    <TraditionalChinese>生死歸一</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_63</id>
+    <Chinese>无私仁德</Chinese>
+    <TraditionalChinese>無私仁德</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_64</id>
+    <Chinese>八百破五万</Chinese>
+    <TraditionalChinese>八百破五萬</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_65</id>
+    <Chinese>百载成神</Chinese>
+    <TraditionalChinese>百載成神</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_66</id>
+    <Chinese>万仙来朝</Chinese>
+    <TraditionalChinese>萬仙來朝</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>以弱胜强，击败筑基修士！</Chinese>
+    <TraditionalChinese>以弱勝強，擊敗築基修士！</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>以弱胜强，击败结丹修士！</Chinese>
+    <TraditionalChinese>以弱勝強，擊敗結丹修士！</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_3</id>
+    <Chinese>以弱胜强，击败元婴修士！</Chinese>
+    <TraditionalChinese>以弱勝強，擊敗元嬰修士！</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_4</id>
+    <Chinese>以弱胜强，击败化神修士！</Chinese>
+    <TraditionalChinese>以弱勝強，擊敗化神修士！</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_5</id>
+    <Chinese>以弱胜强，击败炼虚修士！</Chinese>
+    <TraditionalChinese>以弱勝強，擊敗煉虛修士！</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_6</id>
+    <Chinese>威望达到1000点</Chinese>
+    <TraditionalChinese>威望達到1000點</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_7</id>
+    <Chinese>以地狱模块通关游戏</Chinese>
+    <TraditionalChinese>以地獄模組通關遊戲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_8</id>
+    <Chinese>获得气血丹，成功治愈姑姑</Chinese>
+    <TraditionalChinese>獲得氣血丹，成功治癒姑姑</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_9</id>
+    <Chinese>以造化混沌珠为至宝，最终通关</Chinese>
+    <TraditionalChinese>以造化混沌珠為至寶，最終通關</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_10</id>
+    <Chinese>以造化神农鼎为至宝，最终通关</Chinese>
+    <TraditionalChinese>以造化神農鼎為至寶，最終通關</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_11</id>
+    <Chinese>选择飞升上界</Chinese>
+    <TraditionalChinese>選擇飛升上界</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_12</id>
+    <Chinese>放弃飞升上界，守苍云界</Chinese>
+    <TraditionalChinese>放棄飛升上界，守蒼雲界</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_13</id>
+    <Chinese>在余州无名山谷中获得《夺基大法》</Chinese>
+    <TraditionalChinese>在餘州無名山谷中獲得《奪基大法》</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_14</id>
+    <Chinese>炼丹水平达到炼丹大宗师</Chinese>
+    <TraditionalChinese>煉丹水準達到煉丹大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_15</id>
+    <Chinese>炼器水平到达炼器大宗师</Chinese>
+    <TraditionalChinese>煉器水準到達煉器大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_16</id>
+    <Chinese>制符水平达到制符大宗师</Chinese>
+    <TraditionalChinese>制符水準達到制符大宗師</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_17</id>
+    <Chinese>骨龄超过百岁</Chinese>
+    <TraditionalChinese>骨齡超過百歲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_18</id>
+    <Chinese>寿元超过万年</Chinese>
+    <TraditionalChinese>壽元超過萬年</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_19</id>
+    <Chinese>气血达到10000</Chinese>
+    <TraditionalChinese>氣血達到10000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_20</id>
+    <Chinese>精力达到20</Chinese>
+    <TraditionalChinese>精力達到20</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_21</id>
+    <Chinese>神魂达到100</Chinese>
+    <TraditionalChinese>神魂達到100</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_22</id>
+    <Chinese>速度达到5000</Chinese>
+    <TraditionalChinese>速度達到5000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_23</id>
+    <Chinese>术攻达到3000</Chinese>
+    <TraditionalChinese>術攻達到3000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_24</id>
+    <Chinese>术防达到3000</Chinese>
+    <TraditionalChinese>術防達到3000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_25</id>
+    <Chinese>物攻达到3000</Chinese>
+    <TraditionalChinese>物攻達到3000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_26</id>
+    <Chinese>物防达到3000</Chinese>
+    <TraditionalChinese>物防達到3000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_27</id>
+    <Chinese>护甲达到500</Chinese>
+    <TraditionalChinese>護甲達到500</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_28</id>
+    <Chinese>护罩达到1000</Chinese>
+    <TraditionalChinese>護罩達到1000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_29</id>
+    <Chinese>气运达到200</Chinese>
+    <TraditionalChinese>氣運達到200</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_30</id>
+    <Chinese>以炼气期修为，斩杀结丹大修</Chinese>
+    <TraditionalChinese>以煉氣期修為，斬殺結丹大修</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_31</id>
+    <Chinese>铸最强道基，天道筑基</Chinese>
+    <TraditionalChinese>鑄最強道基，天道築基</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_32</id>
+    <Chinese>结最强金丹：上品金丹</Chinese>
+    <TraditionalChinese>結最強金丹：上品金丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_33</id>
+    <Chinese>凝最强元婴：道婴</Chinese>
+    <TraditionalChinese>凝最強元嬰：道嬰</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_34</id>
+    <Chinese>成最强化神：天道化神</Chinese>
+    <TraditionalChinese>成最強化神：天道化神</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_35</id>
+    <Chinese>修为突破到筑基境</Chinese>
+    <TraditionalChinese>修為突破到築基境</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_36</id>
+    <Chinese>修为突破到结丹境</Chinese>
+    <TraditionalChinese>修為突破到結丹境</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_37</id>
+    <Chinese>修为突破到元婴境</Chinese>
+    <TraditionalChinese>修為突破到元嬰境</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_38</id>
+    <Chinese>修为突破到化神境</Chinese>
+    <TraditionalChinese>修為突破到化神境</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_39</id>
+    <Chinese>累计习得功法达到100种</Chinese>
+    <TraditionalChinese>累計習得功法達到100種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_40</id>
+    <Chinese>累计习得功法达到200种</Chinese>
+    <TraditionalChinese>累計習得功法達到200種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_41</id>
+    <Chinese>累计习得功法达到300种</Chinese>
+    <TraditionalChinese>累計習得功法達到300種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_42</id>
+    <Chinese>累计习得功法达到400种</Chinese>
+    <TraditionalChinese>累計習得功法達到400種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_43</id>
+    <Chinese>累计习得术法达到100种</Chinese>
+    <TraditionalChinese>累計習得術法達到100種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_44</id>
+    <Chinese>累计习得术法达到200种</Chinese>
+    <TraditionalChinese>累計習得術法達到200種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_45</id>
+    <Chinese>累计习得术法达到300种</Chinese>
+    <TraditionalChinese>累計習得術法達到300種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_46</id>
+    <Chinese>累计习得术法达到400种</Chinese>
+    <TraditionalChinese>累計習得術法達到400種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_47</id>
+    <Chinese>累计习得术法达到500种</Chinese>
+    <TraditionalChinese>累計習得術法達到500種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_48</id>
+    <Chinese>累计习得术法达到600种</Chinese>
+    <TraditionalChinese>累計習得術法達到600種</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_49</id>
+    <Chinese>使用妙手空空超过100次</Chinese>
+    <TraditionalChinese>使用妙手空空超過100次</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_50</id>
+    <Chinese>使用搜魂超过100次</Chinese>
+    <TraditionalChinese>使用搜魂超過100次</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_51</id>
+    <Chinese>化凡书生过程中感悟的恒心道达到圆满</Chinese>
+    <TraditionalChinese>化凡書生過程中感悟的恒心道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_52</id>
+    <Chinese>化凡书生过程中感悟的逍遥道达到圆满</Chinese>
+    <TraditionalChinese>化凡書生過程中感悟的逍遙道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_53</id>
+    <Chinese>化凡皇帝过程中感悟的无为道达到圆满</Chinese>
+    <TraditionalChinese>化凡皇帝過程中感悟的無為道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_54</id>
+    <Chinese>化凡皇帝过程中感悟到社稷大道</Chinese>
+    <TraditionalChinese>化凡皇帝過程中感悟到社稷大道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_55</id>
+    <Chinese>化凡皇帝过程中感悟的因果道达到圆满</Chinese>
+    <TraditionalChinese>化凡皇帝過程中感悟的因果道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_56</id>
+    <Chinese>化凡将军过程中感悟的王道达到圆满</Chinese>
+    <TraditionalChinese>化凡將軍過程中感悟的王道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_57</id>
+    <Chinese>化凡将军过程中感悟的霸道达到圆满</Chinese>
+    <TraditionalChinese>化凡將軍過程中感悟的霸道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_58</id>
+    <Chinese>化凡杀手过程中感悟的杀戮道达到圆满</Chinese>
+    <TraditionalChinese>化凡殺手過程中感悟的殺戮道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_59</id>
+    <Chinese>化凡杀手过程中感悟的济世道达到圆满</Chinese>
+    <TraditionalChinese>化凡殺手過程中感悟的濟世道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_60</id>
+    <Chinese>化凡大夫过程中感悟的生之道达到圆满</Chinese>
+    <TraditionalChinese>化凡大夫過程中感悟的生之道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_61</id>
+    <Chinese>化凡大夫过程中感悟的死之道达到圆满</Chinese>
+    <TraditionalChinese>化凡大夫過程中感悟的死之道達到圓滿</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_62</id>
+    <Chinese>化凡大夫过程中感悟到生死大道</Chinese>
+    <TraditionalChinese>化凡大夫過程中感悟到生死大道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_63</id>
+    <Chinese>化凡大夫过程中感悟到仁德大道</Chinese>
+    <TraditionalChinese>化凡大夫過程中感悟到仁德大道</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_64</id>
+    <Chinese>在面对七星盟的围剿中，率八百死士奇袭五万大军</Chinese>
+    <TraditionalChinese>在面對七星盟的圍剿中，率八百死士奇襲五萬大軍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_65</id>
+    <Chinese>百年内成就化神</Chinese>
+    <TraditionalChinese>百年內成就化神</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_66</id>
+    <Chinese>一统苍云界，门派成为天下第一大派</Chinese>
+    <TraditionalChinese>一統蒼雲界，門派成為天下第一大派</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

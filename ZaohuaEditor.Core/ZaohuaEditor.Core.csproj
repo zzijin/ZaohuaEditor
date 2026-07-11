@@ -12,6 +12,14 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Data\items_full.csv" />
+    <EmbeddedResource Include="Data\TbGemCfg.xml" />
+    <EmbeddedResource Include="Data\TbGemCfgLocal.xml" />
+    <EmbeddedResource Include="Data\TbTalentCfg.xml" />
+    <EmbeddedResource Include="Data\TbTalentCfgLocal.xml" />
+    <EmbeddedResource Include="Data\TbEndRewardCfg.xml" />
+    <EmbeddedResource Include="Data\TbEndRewardCfgLocal.xml" />
+    <EmbeddedResource Include="Data\TbAchieveCfg.xml" />
+    <EmbeddedResource Include="Data\TbAchieveCfgLocal.xml" />
   </ItemGroup>
 
 </Project>

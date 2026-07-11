@@ -71,8 +71,8 @@
                       FontSize="12"
                       EnableRowVirtualization="True"
                       EnableColumnVirtualization="True"
-                      VirtualizingPanel.ScrollUnit="Pixel">
-                <DataGrid.Resources>
+                      HorizontalScrollBarVisibility="Disabled">
+                <DataGrid.RowStyle>
                     <Style TargetType="DataGridRow">
                         <Setter Property="ToolTip">
                             <Setter.Value>
@@ -82,7 +82,7 @@
                             </Setter.Value>
                         </Setter>
                     </Style>
-                </DataGrid.Resources>
+                </DataGrid.RowStyle>
                 <DataGrid.Columns>
                     <DataGridTextColumn Header="道具名" Binding="{Binding Name}" IsReadOnly="True" Width="Auto" MinWidth="80"/>
                     <DataGridTextColumn Header="sedId" Binding="{Binding SedId}" IsReadOnly="True" Width="Auto"/>
@@ -100,8 +100,12 @@
                         </DataGridTemplateColumn.CellTemplate>
                     </DataGridTemplateColumn>
                     <DataGridTextColumn Header="使用次数" Binding="{Binding UseCount}" IsReadOnly="True" Width="Auto"/>
-                    <DataGridCheckBoxColumn Header="锁定" Binding="{Binding IsLock, UpdateSourceTrigger=PropertyChanged}" Width="Auto"/>
-                    <DataGridCheckBoxColumn Header="待售" Binding="{Binding IsWaitSale, UpdateSourceTrigger=PropertyChanged}" Width="Auto"/>
+                    <DataGridTemplateColumn Header="锁定" Width="Auto"><DataGridTemplateColumn.CellTemplate><DataTemplate>
+                        <CheckBox IsChecked="{Binding IsLock, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center"/>
+                    </DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn>
+                    <DataGridTemplateColumn Header="待售" Width="Auto"><DataGridTemplateColumn.CellTemplate><DataTemplate>
+                        <CheckBox IsChecked="{Binding IsWaitSale, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center"/>
+                    </DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn>
                     <DataGridTemplateColumn Header="操作" Width="Auto">
                         <DataGridTemplateColumn.CellTemplate>
                             <DataTemplate>
@@ -155,7 +159,8 @@
                       HeadersVisibility="Column" FontSize="12"
                       EnableRowVirtualization="True"
                       EnableColumnVirtualization="True"
-                      VirtualizingPanel.ScrollUnit="Pixel">
+                      HorizontalScrollBarVisibility="Disabled">
+                <DataGrid.RowStyle><Style TargetType="DataGridRow"><Setter Property="ToolTip"><Setter.Value><ToolTip MaxWidth="300"><TextBlock Text="{Binding Des}" TextWrapping="Wrap" FontSize="12"/></ToolTip></Setter.Value></Setter></Style></DataGrid.RowStyle>
                 <DataGrid.Resources>
                     <Style TargetType="DataGridRow">
                         <Setter Property="ToolTip">

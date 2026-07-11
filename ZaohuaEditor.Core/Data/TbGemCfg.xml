@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ArrayOfTbGemCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TbGemCfg>
+		<id>1</id>
+		<name>1_1</name>
+		<path>Icon/techTree/ZhiBao</path>
+		<disable_path>Icon/techTree/ZhiBao_disabled</disable_path>
+		<des>2_1</des>
+	</TbGemCfg>
+	<TbGemCfg>
+		<id>2</id>
+		<name>1_2</name>
+		<path>Icon/techTree/shennongdin</path>
+		<disable_path>Icon/techTree/shennongdin_disabled</disable_path>
+		<des>2_2</des>
+	</TbGemCfg>
+</ArrayOfTbGemCfg>
