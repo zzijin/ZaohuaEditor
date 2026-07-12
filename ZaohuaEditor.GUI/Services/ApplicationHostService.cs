@@ -36,7 +36,7 @@ public class ApplicationHostService : IHostedService
                 _logger.LogInformation("Main window shown and navigated to HomePage.");
 
                 // 启动后后台异步检查更新
-                _ = CheckForUpdateAsync();
+                _serviceProvider.GetRequiredService<UpdateManager>().StartBackgroundCheck();
             }
         }
         return Task.CompletedTask;
@@ -45,38 +45,5 @@ public class ApplicationHostService : IHostedService
     public Task StopAsync(CancellationToken cancellationToken)
     {
         return Task.CompletedTask;
-    }
-
-    /// <summary>
-    /// 启动后延迟2秒再发起更新检查，避免与窗口初始化竞争。
-    /// 检查失败静默忽略，不干扰用户正常使用。
-    /// </summary>
-    private async Task CheckForUpdateAsync()
-    {
-        try
-        {
-            await Task.Delay(2000);
-
-            var updateService = _serviceProvider.GetRequiredService<UpdateService>();
-            var result = await updateService.CheckForUpdateAsync();
-
-            if (result.HasUpdate && result.LatestVersion is not null)
-            {
-                await Application.Current.Dispatcher.InvokeAsync(() =>
-                {
-                    var mainVM = _serviceProvider.GetRequiredService<ViewModels.MainWindowViewModel>();
-                    mainVM.SetAboutFooterText("关于（存在版本更新）");
-
-                    var msg = $"当前版本: {updateService.GetCurrentVersionString()}";
-                    if (!string.IsNullOrWhiteSpace(result.ReleaseNotes))
-                        msg += $"\n\n更新说明:\n{result.ReleaseNotes}";
-                    Dialogs.UpdateDialog.ShowOrCreate($"发现新版本 v{result.LatestVersion}", msg, showYesNo: true, assets: result.Assets);
-                });
-            }
-        }
-        catch
-        {
-            // 启动时检查更新失败静默忽略
-        }
     }
 }

@@ -45,7 +45,7 @@ public partial class ReincarnationViewModel : ViewModel
     {
         private readonly ItemEntry _entry = e;
         public int SedId => _entry.SedId; public string Name => _entry.Name; public string GradeName => _entry.GradeName;
-        public string Des => _entry.Des; public string EffDes => _entry.EffDes; public int TypeId => _entry.TypeId;
+        public string Des => _entry.Des; public string EffDes => _entry.EffDes; public string Attribute => _entry.Attribute; public int TypeId => _entry.TypeId;
         public string TypeName => _entry.TypeId switch {
             201=>"心法",202=>"武技",203=>"功法",204=>"功法",205=>"功法",206=>"功法",
             221=>"术法",222=>"术法",223=>"术法",224=>"术法",225=>"术法",226=>"术法",
@@ -57,10 +57,56 @@ public partial class ReincarnationViewModel : ViewModel
     public List<UnlockableItem> FilteredArts { get; set; } = [];
     public List<UnlockableItem> FilteredMagics { get; set; } = [];
     public List<UnlockableItem> FilteredPacks { get; set; } = [];
-    [ObservableProperty] private string _searchText = "";
-    [ObservableProperty] private bool _showAll = true, _showUnlockedOnly, _showEnabledOnly;
+    /// <summary>每页独立的筛选/搜索状态。</summary>
+    public partial class FilterState : ObservableObject
+    {
+        [ObservableProperty] private string _searchText = "";
+        [ObservableProperty] private bool _showUnlockedOnly, _showEnabledOnly;
+
+        public static readonly string[] ElemNames = ["无", "金", "木", "水", "火", "土", "冰", "风", "雷"];
+        public List<ElemItem> ElemFilters { get; } = ElemNames.Select(n => new ElemItem(n)).ToList();
+
+        public List<CatItem> PackCatFilters { get; } = new()
+        {
+            new("装备", [101,102,103,104]), new("法宝", [151,152,161]),
+            new("丹药", [241,242,243,244,245,246]), new("灵草", [342]),
+            new("材料", [361,363,364]), new("符箓", [261,262,263,264]),
+            new("丹炉", [906]), new("其它", []),
+        };
+
+        public FilterState()
+        {
+            foreach (var e in ElemFilters) e.SelectedChanged += () => OnFiltersChanged();
+            foreach (var c in PackCatFilters) c.SelectedChanged += () => OnFiltersChanged();
+        }
+
+        public event Action? FiltersChanged;
+        private void OnFiltersChanged() => FiltersChanged?.Invoke();
+    }
+
+    public class ElemItem(string name) : ObservableObject
+    {
+        public string Name => name;
+        private bool _selected;
+        public bool Selected { get => _selected; set { if (SetProperty(ref _selected, value)) SelectedChanged?.Invoke(); } }
+        public event Action? SelectedChanged;
+    }
+
+    public class CatItem(string name, int[] typeIds) : ObservableObject
+    {
+        public string Name => name;
+        public int[] TypeIds => typeIds;
+        private bool _selected;
+        public bool Selected { get => _selected; set { if (SetProperty(ref _selected, value)) SelectedChanged?.Invoke(); } }
+        public event Action? SelectedChanged;
+    }
 
     [ObservableProperty] private ObservableCollection<BackupInfo> _backups = [];
+
+    // 每页独立筛选状态
+    public FilterState ArtFilter { get; } = new();
+    public FilterState MagicFilter { get; } = new();
+    public FilterState PackFilter { get; } = new();
 
     public ReincarnationViewModel(ConfigLookupService config, ItemDatabase itemDb)
     {
@@ -76,6 +122,9 @@ public partial class ReincarnationViewModel : ViewModel
         _allMagics = itemDb.AllItems.Where(e => e.TypeId is >= 221 and <= 226).OrderBy(e => e.Name).Select(e => new UnlockableItem(e)).ToList();
         _allPacks = itemDb.AllItems.Where(e => e.TypeId > 0 && e.TypeId is not (>=201 and <=206) and not (>=221 and <=226)).OrderBy(e => e.TypeId).ThenBy(e => e.Name).Select(e => new UnlockableItem(e)).ToList();
         FilteredArts = _allArts; FilteredMagics = _allMagics; FilteredPacks = _allPacks;
+        ArtFilter.FiltersChanged += () => ApplySearch();
+        MagicFilter.FiltersChanged += () => ApplySearch();
+        PackFilter.FiltersChanged += () => ApplySearch();
         if (File.Exists(FilePath)) LoadCommand.Execute(null);
     }
 
@@ -110,22 +159,41 @@ public partial class ReincarnationViewModel : ViewModel
 
     [RelayCommand] private void Reload() => Load();
 
-    partial void OnSearchTextChanged(string value) => ApplySearch();
-    partial void OnShowUnlockedOnlyChanged(bool value) => ApplySearch();
-    partial void OnShowEnabledOnlyChanged(bool value) => ApplySearch();
-    partial void OnShowAllChanged(bool value) { if (value) { ShowUnlockedOnly = false; ShowEnabledOnly = false; } ApplySearch(); }
     private void ApplySearch()
     {
-        var s = SearchText?.Trim();
-        FilteredArts = FilterList(_allArts, s); FilteredMagics = FilterList(_allMagics, s); FilteredPacks = FilterList(_allPacks, s);
+        FilteredArts = FilterList(_allArts, ArtFilter);
+        FilteredMagics = FilterList(_allMagics, MagicFilter);
+        FilteredPacks = FilterList(_allPacks, PackFilter);
         OnPropertyChanged(nameof(FilteredArts)); OnPropertyChanged(nameof(FilteredMagics)); OnPropertyChanged(nameof(FilteredPacks));
     }
-    private List<UnlockableItem> FilterList(List<UnlockableItem> src, string? s)
+    private static List<UnlockableItem> FilterList(List<UnlockableItem> src, FilterState f)
     {
         var q = src.AsEnumerable();
+        var s = f.SearchText?.Trim();
         if (!string.IsNullOrEmpty(s)) q = q.Where(i => i.Name.Contains(s, StringComparison.OrdinalIgnoreCase) || i.SedId.ToString() == s);
-        if (ShowUnlockedOnly) q = q.Where(i => i.Unlocked);
-        if (ShowEnabledOnly) q = q.Where(i => i.Enabled);
+        if (f.ShowUnlockedOnly) q = q.Where(i => i.Unlocked);
+        if (f.ShowEnabledOnly) q = q.Where(i => i.Enabled);
+
+        // 二级分类筛选
+        var selCats = f.PackCatFilters.Where(c => c.Selected).ToList();
+        if (selCats.Count > 0 && selCats.Count < f.PackCatFilters.Count)
+        {
+            var typeIds = new HashSet<int>(selCats.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds));
+            var allDefined = new HashSet<int>(f.PackCatFilters.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds));
+            var hasOther = selCats.Any(c => c.TypeIds.Length == 0);
+            q = q.Where(i => typeIds.Contains(i.TypeId) || (hasOther && !allDefined.Contains(i.TypeId)));
+        }
+
+        // 元素属性筛选
+        var active = f.ElemFilters.Where(e => e.Selected).Select(e => e.Name).ToHashSet();
+        if (active.Count > 0 && active.Count < f.ElemFilters.Count)
+            q = q.Where(i =>
+            {
+                var a = i.Attribute;
+                if (string.IsNullOrEmpty(a) || a == "无") return active.Contains("无");
+                return active.Any(x => a.Contains(x));
+            });
+
         return q.ToList();
     }
 

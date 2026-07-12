@@ -22,16 +22,21 @@ public partial class UpdateDialog : Window
     public static event Action<string>? DownloadProgressChanged;
 
     /// <summary>显示或复用弹窗（下载进行中时复用实例避免丢失进度）。</summary>
-    public static void ShowOrCreate(string title, string message, bool showYesNo = false, List<ReleaseAsset>? assets = null)
+    public static void ShowOrCreate(string title, string message, bool showYesNo = false, List<ReleaseAsset>? assets = null, Version? version = null)
     {
         if (_current != null)
         {
+            _current.Title = title;
+            _current.TxtMessage.Text = message;
+            _current._latestVersion = version;
             _current.ApplyButtonMode(showYesNo);
+            _current.Assets.Clear();
+            if (assets != null) foreach (var a in assets) _current.Assets.Add(new AssetItem(a.Name, a.DownloadUrl, a.Size, _current._downloadDir));
             _current.Show();
             _current.Activate();
             return;
         }
-        _current = new UpdateDialog(title, message, showYesNo, assets);
+        _current = new UpdateDialog(title, message, showYesNo, assets, version);
         _current.Closed += (_, _) => _current = null;
         _current.Show();
     }
@@ -46,13 +51,15 @@ public partial class UpdateDialog : Window
     public bool HasAssets => Assets.Count > 0;
 
     private readonly string _downloadDir;
+    private Version? _latestVersion;
 
-    private UpdateDialog(string title, string message, bool showYesNo = false, List<ReleaseAsset>? assets = null)
+    private UpdateDialog(string title, string message, bool showYesNo = false, List<ReleaseAsset>? assets = null, Version? version = null)
     {
         InitializeComponent();
         DataContext = this;
         Title = title;
         TxtMessage.Text = message;
+        _latestVersion = version;
         ApplyButtonMode(showYesNo);
         if (!showYesNo) BtnOk.Focus();
 
@@ -119,6 +126,13 @@ public partial class UpdateDialog : Window
 
     private void OnOkClick(object sender, RoutedEventArgs e) => Hide();
     private void OnCancelClick(object sender, RoutedEventArgs e) => Hide();
+
+    private void OnIgnoreClick(object sender, RoutedEventArgs e)
+    {
+        if (_latestVersion != null)
+            UpdateService.SetIgnoredVersion(_latestVersion);
+        Hide();
+    }
 
     private void OnGoClick(object sender, RoutedEventArgs e)
     {

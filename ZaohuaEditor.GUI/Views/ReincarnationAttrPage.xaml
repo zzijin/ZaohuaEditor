@@ -10,7 +10,7 @@
                     <ui:Button Content="从存档加载" Icon="{ui:SymbolIcon ArrowSync24}" Command="{Binding LoadCommand}" Appearance="Primary"/>
                     <ui:Button Content="应用更改" Icon="{ui:SymbolIcon Checkmark24}" Command="{Binding ApplyCommand}"/>
                 </StackPanel>
-                <TextBlock Grid.Column="1" Text="{Binding StatusText}" FontSize="12" VerticalAlignment="Center" HorizontalAlignment="Right"
+                <TextBlock Grid.Column="1" Text="{Binding StatusText}" FontSize="12" VerticalAlignment="Center" HorizontalAlignment="Left"
                            Foreground="{DynamicResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" Margin="12,0,0,0"/>
             </Grid>
         </Border>

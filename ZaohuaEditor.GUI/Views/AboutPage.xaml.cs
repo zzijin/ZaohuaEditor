@@ -12,10 +12,10 @@ namespace ZaohuaEditor.GUI.Views;
 public partial class AboutPage : Page, INotifyPropertyChanged
 {
     private static readonly string LogSettingFile = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-        "ZaohuaEditor", "logging_enabled.txt");
+        AppDomain.CurrentDomain.BaseDirectory, "Config", "logging_enabled.txt");
 
     private readonly UpdateService _updateService;
+    private readonly UpdateManager _updateManager;
 
     private bool _isLoggingEnabled = File.Exists(LogSettingFile);
     private string _currentVersion = "";
@@ -48,12 +48,13 @@ public partial class AboutPage : Page, INotifyPropertyChanged
         set { _statusText = value; OnPropertyChanged(); }
     }
 
-    public AboutPage(UpdateService updateService)
+    public AboutPage(UpdateService updateService, UpdateManager updateManager)
     {
         _updateService = updateService;
+        _updateManager = updateManager;
         CurrentVersion = _updateService.GetCurrentVersionString();
         StatusText = _updateService.LastCheckStatus;
-        _updateService.CheckCompleted += () => Dispatcher.Invoke(() => StatusText = _updateService.LastCheckStatus);
+        _updateManager.CheckCompleted += msg => Dispatcher.Invoke(() => StatusText = msg);
         Dialogs.UpdateDialog.DownloadProgressChanged += msg => Dispatcher.Invoke(() => StatusText = msg);
         DataContext = this;
         InitializeComponent();
@@ -72,41 +73,10 @@ public partial class AboutPage : Page, INotifyPropertyChanged
     private async void OnCheckUpdateClick(object sender, RoutedEventArgs e)
     {
         var btn = sender as Button;
-        if (btn is not null)
-            btn.IsEnabled = false;
-
+        if (btn is not null) btn.IsEnabled = false;
         StatusText = "正在检查更新...";
-
-        try
-        {
-            var result = await _updateService.CheckForUpdateAsync();
-
-            if (result.HasUpdate && result.LatestVersion is not null)
-            {
-                var msg = $"当前版本: {_updateService.GetCurrentVersionString()}";
-                if (!string.IsNullOrWhiteSpace(result.ReleaseNotes))
-                    msg += $"\n\n更新说明:\n{result.ReleaseNotes}";
-                Dialogs.UpdateDialog.ShowOrCreate($"发现新版本 v{result.LatestVersion}", msg, showYesNo: true, assets: result.Assets);
-                StatusText = $"发现新版本 v{result.LatestVersion}";
-            }
-            else if (!string.IsNullOrEmpty(result.ErrorMessage))
-            {
-                StatusText = result.ErrorMessage;
-            }
-            else
-            {
-                StatusText = $"已是最新版本 ({_updateService.GetCurrentVersionString()})";
-            }
-        }
-        catch (Exception ex)
-        {
-            StatusText = $"检查更新失败: {ex.Message}";
-        }
-        finally
-        {
-            if (btn is not null)
-                btn.IsEnabled = true;
-        }
+        try { await _updateManager.CheckAsync(); }
+        finally { if (btn is not null) btn.IsEnabled = true; }
     }
 
     private void Hyperlink_RequestNavigate(object sender, System.Windows.Navigation.RequestNavigateEventArgs e)

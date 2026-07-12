@@ -23,11 +23,21 @@ public partial class InventoryViewModel : ViewModel
         public int[] TypeIds { get; } = TypeIds;
 
         private bool _isSelected;
-        public bool IsSelected { get => _isSelected; set => SetProperty(ref _isSelected, value); }
+        public bool IsSelected
+        {
+            get => _isSelected;
+            set
+            {
+                if (SetProperty(ref _isSelected, value) && !SuppressEvents)
+                    FilterChanged?.Invoke();
+            }
+        }
+        public static bool SuppressEvents;
+        /// <summary>静态事件，用于通知 InventoryViewModel 筛选条件变化。</summary>
+        public static event Action? FilterChanged;
     }
     public static readonly TypeCategory[] TypeCategories =
     [
-        new(0,  "全部", []),
         new(10, "装备", [101, 102, 103, 104]),
         new(20, "法宝", [151, 152, 161]),
         new(30, "丹药", [241, 242, 243, 244, 245, 246]),
@@ -38,7 +48,7 @@ public partial class InventoryViewModel : ViewModel
         new(80, "符箓", [261, 262, 263, 264]),
         new(90, "货币", [905]),
         new(100,"丹炉", [906]),
-        new(110,"其他", []), // catch-all
+        new(110,"其他", []), // 不匹配任何已定义类型的物品
     ];
 
     [ObservableProperty]
@@ -63,6 +73,18 @@ public partial class InventoryViewModel : ViewModel
 
     private List<ItemEntry> _allEntries = [];
 
+    // 元素属性筛选（默认全选）
+    public static readonly string[] ElementNames = ["无", "金", "木", "水", "火", "土", "冰", "风", "雷"];
+    public class ElemFilter(string name) : ObservableObject
+    {
+        public string Name => name;
+        public static bool SuppressEvents;
+        private bool _selected;
+        public bool Selected { get => _selected; set { if (SetProperty(ref _selected, value) && !SuppressEvents) Changed?.Invoke(); } }
+        public static event Action? Changed;
+    }
+    public static readonly ElemFilter[] ElementFilters = ElementNames.Select(n => new ElemFilter(n)).ToArray();
+
     // Picker wrapper with per-row quantity
     public class PickerItem : ObservableObject
     {
@@ -75,6 +97,7 @@ public partial class InventoryViewModel : ViewModel
         public string GradeName => _entry.GradeName;
         public string Des => _entry.Des;
         public string EffDes => _entry.EffDes;
+        public string Attribute => _entry.Attribute;
         public int Price => _entry.Price;
         public int MaxCount => _entry.MaxCount;
 
@@ -94,6 +117,8 @@ public partial class InventoryViewModel : ViewModel
         _saveFileService = saveFileService;
         _itemDatabase = itemDatabase;
         _logger = logger;
+        TypeCategory.FilterChanged += () => ApplyPickerFilter();
+        ElemFilter.Changed += () => ApplyPickerFilter();
         _saveFileService.SaveDataChanged += () => LoadFromSaveCommand.Execute(null);
         if (_saveFileService.CurrentSave != null)
             LoadFromSaveCommand.Execute(null);
@@ -127,6 +152,7 @@ public partial class InventoryViewModel : ViewModel
                 GradeName = entry?.GradeName ?? "",
                 Des = entry?.Des ?? "",
                 EffDes = entry?.EffDes ?? "",
+                Attribute = entry?.Attribute ?? "无",
                 MaxCount = entry?.MaxCount ?? 1,
                 Flag = item.Flag,
                 HaveCount = item.HaveCount,
@@ -158,11 +184,6 @@ public partial class InventoryViewModel : ViewModel
 
     // ---- Picker filter ----
 
-    partial void OnSelectedCategoryIdChanged(int value)
-    {
-        ApplyPickerFilter();
-    }
-
     partial void OnPickerSearchTextChanged(string value)
     {
         ApplyPickerFilter();
@@ -184,28 +205,42 @@ public partial class InventoryViewModel : ViewModel
             .ThenBy(e => e.Name)
             .ToList();
         PickerSearchText = "";
-        SelectedCategoryId = -1; // force change so OnSelectedCategoryIdChanged fires even for 0
-        SelectCategory(0);
-    }
-
-    [RelayCommand]
-    private void SelectCategory(int categoryId)
-    {
-        SelectedCategoryId = categoryId;
-        foreach (var c in TypeCategories)
-            c.IsSelected = c.Id == categoryId;
+        // 批量重置筛选（抑制逐项事件，最后统一刷新一次）
+        TypeCategory.SuppressEvents = true;
+        ElemFilter.SuppressEvents = true;
+        foreach (var c in TypeCategories) c.IsSelected = false;
+        foreach (var e in ElementFilters) e.Selected = false;
+        TypeCategory.SuppressEvents = false;
+        ElemFilter.SuppressEvents = false;
+        ApplyPickerFilter();
     }
 
     private void ApplyPickerFilter()
     {
-        var cat = TypeCategories.FirstOrDefault(c => c.Id == SelectedCategoryId);
         var query = _allEntries.AsEnumerable();
 
-        // Type filter
-        if (cat != null && cat.TypeIds.Length > 0)
-            query = query.Where(e => cat.TypeIds.Contains(e.TypeId));
-        else if (cat?.Id == 110) // 其他
-            query = query.Where(e => !TypeCategories.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds).Contains(e.TypeId));
+        // 收集所有被勾选的分类的 TypeIds
+        var selectedCats = TypeCategories.Where(c => c.IsSelected).ToList();
+        var allSelected = TypeCategories.All(c => c.IsSelected);
+        var noneSelected = !selectedCats.Any();
+
+        // 若全部勾选或全部未勾选 → 不筛选
+        if (!allSelected && !noneSelected)
+        {
+            var includedTypeIds = new HashSet<int>();
+            var hasOther = false;
+            foreach (var cat in selectedCats)
+            {
+                if (cat.TypeIds.Length > 0)
+                    includedTypeIds.UnionWith(cat.TypeIds);
+                else
+                    hasOther = true; // "其他"分类
+            }
+
+            // 筛选：TypeId 在勾选范围内，或属于"其他"（不匹配任何定义类型）
+            var allDefinedTypeIds = new HashSet<int>(TypeCategories.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds));
+            query = query.Where(e => includedTypeIds.Contains(e.TypeId) || (hasOther && !allDefinedTypeIds.Contains(e.TypeId)));
+        }
 
         // Text filter
         var text = PickerSearchText?.Trim();
@@ -217,7 +252,19 @@ public partial class InventoryViewModel : ViewModel
                 query = query.Where(e => e.Name.Contains(text, StringComparison.OrdinalIgnoreCase));
         }
 
-        FilteredEntries = query.Take(200).Select(e => new PickerItem(e)).ToList();
+        // 元素属性筛选（有勾选时才筛选；均不勾选则显示全部）
+        var activeElems = ElementFilters.Where(f => f.Selected).Select(f => f.Name).ToHashSet();
+        if (activeElems.Count > 0 && activeElems.Count < ElementFilters.Length)
+        {
+            query = query.Where(e =>
+            {
+                var attr = e.Attribute;
+                if (string.IsNullOrEmpty(attr) || attr == "无") return activeElems.Contains("无");
+                return activeElems.Any(a => attr.Contains(a));
+            });
+        }
+
+        FilteredEntries = query.Select(e => new PickerItem(e)).ToList();
     }
 
     // ---- Add / Remove ----
@@ -267,6 +314,7 @@ public partial class InventoryViewModel : ViewModel
             GradeName = entry?.GradeName ?? "",
             Des = entry?.Des ?? "",
             EffDes = entry?.EffDes ?? "",
+            Attribute = entry?.Attribute ?? "无",
             MaxCount = maxCount,
             Flag = 0,
             HaveCount = quantity,
@@ -401,6 +449,7 @@ public partial class InventoryItem : ObservableObject
     public string GradeName { get; set; } = "";
     public string Des { get; set; } = "";
     public string EffDes { get; set; } = "";
+    public string Attribute { get; set; } = "无";
     public int MaxCount { get; set; } = 1;
 
     private int _flag;

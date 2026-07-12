@@ -1,3 +1,4 @@
+using System.IO;
 using System.Net.Http;
 using System.Reflection;
 using System.Text.Json;
@@ -13,6 +14,8 @@ public class UpdateService
     private static readonly HttpClient _httpClient = new();
     private static readonly Version CurrentVersion = GetCurrentVersion();
     private const string GitHubReleasesUrl = "https://api.github.com/repos/zzijin/ZaohuaEditor/releases";
+    private static readonly string IgnoredVersionFile = Path.Combine(
+        AppDomain.CurrentDomain.BaseDirectory, "Config", "ignored_version.txt");
 
     static UpdateService()
     {
@@ -31,6 +34,32 @@ public class UpdateService
     /// <summary>每次检查完成后触发（无论是否有更新），方便 UI 实时更新状态。</summary>
     public event Action? CheckCompleted;
 
+    /// <summary>读取已忽略的版本号。</summary>
+    public static Version? GetIgnoredVersion()
+    {
+        try
+        {
+            if (File.Exists(IgnoredVersionFile))
+            {
+                var text = File.ReadAllText(IgnoredVersionFile).Trim();
+                if (Version.TryParse(text, out var v)) return v;
+            }
+        }
+        catch { }
+        return null;
+    }
+
+    /// <summary>写入被忽略的版本号。</summary>
+    public static void SetIgnoredVersion(Version version)
+    {
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(IgnoredVersionFile)!);
+            File.WriteAllText(IgnoredVersionFile, version.ToString());
+        }
+        catch { }
+    }
+
     /// <summary>
     /// 异步查询 GitHub Releases 检查是否有新版本。
     /// 永远不会抛出异常——所有错误都包含在 <see cref="CheckResult.ErrorMessage"/> 中。
@@ -48,7 +77,7 @@ public class UpdateService
         {
             var json = await _httpClient.GetStringAsync(GitHubReleasesUrl);
             var releases = JsonSerializer.Deserialize<GitHubRelease[]>(json);
-            var latestRelease = releases?.FirstOrDefault();
+            var latestRelease = releases?.FirstOrDefault(r => !r.Draft && !r.Prerelease);
             var latestTag = latestRelease?.TagName;
             var releaseNotes = latestRelease?.Body ?? "";
             var assets = latestRelease?.Assets?.Select(a => new ReleaseAsset(a.Name, a.DownloadUrl, a.Size)).ToList();
@@ -64,6 +93,12 @@ public class UpdateService
 
             if (latestVersion.CompareTo(CurrentVersion) > 0)
             {
+                var ignored = GetIgnoredVersion();
+                if (ignored != null && latestVersion.CompareTo(ignored) <= 0)
+                {
+                    LastCheckStatus = $"已忽略版本 v{latestVersion} (忽略版本: v{ignored})";
+                    return new CheckResult(false, null, null, null, null);
+                }
                 LastCheckStatus = $"发现新版本 v{latestVersion}";
                 return new CheckResult(true, latestVersion, null, releaseNotes, assets);
             }
@@ -125,6 +160,10 @@ public class UpdateService
         public string Body { get; set; } = "";
         [JsonPropertyName("assets")]
         public List<GitHubAsset> Assets { get; set; } = [];
+        [JsonPropertyName("draft")]
+        public bool Draft { get; set; }
+        [JsonPropertyName("prerelease")]
+        public bool Prerelease { get; set; }
     }
 
     private sealed class GitHubAsset

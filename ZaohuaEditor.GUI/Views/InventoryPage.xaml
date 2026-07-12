@@ -33,7 +33,7 @@
                                Command="{Binding ApplyChangesCommand}"/>
                 </StackPanel>
                 <TextBlock Grid.Column="1" Text="{Binding StatusText}" FontSize="12"
-                           VerticalAlignment="Center" HorizontalAlignment="Center"
+                           VerticalAlignment="Center" HorizontalAlignment="Left"
                            Foreground="{DynamicResource TextFillColorSecondaryBrush}" Margin="12,0"
                            TextTrimming="CharacterEllipsis"/>
                 <StackPanel Grid.Column="2" Orientation="Horizontal">
@@ -88,6 +88,7 @@
                     <DataGridTextColumn Header="sedId" Binding="{Binding SedId}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="类型" Binding="{Binding TypeName}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="品阶" Binding="{Binding GradeName}" IsReadOnly="True" Width="Auto"/>
+                    <DataGridTextColumn Header="属性" Binding="{Binding Attribute}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="效果" Binding="{Binding EffDes}" IsReadOnly="True" Width="*"/>
                     <DataGridTextColumn Header="槽位" Binding="{Binding Flag}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="槽位名" Binding="{Binding FlagText}" IsReadOnly="True" Width="Auto"/>
@@ -124,36 +125,49 @@
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
-            <!-- Category filter chips -->
-            <ItemsControl Grid.Row="0" Margin="0,0,0,8"
-                          ItemsSource="{x:Static vm:InventoryViewModel.TypeCategories}">
-                <ItemsControl.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <WrapPanel/>
-                    </ItemsPanelTemplate>
-                </ItemsControl.ItemsPanel>
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <CheckBox Content="{Binding Name}" Margin="0,0,10,4"
-                                  IsChecked="{Binding IsSelected, Mode=TwoWay}"
-                                  Checked="OnCategoryChecked" Unchecked="OnCategoryUnchecked"
-                                  Tag="{Binding Id}"/>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
-
             <!-- Picker search -->
-            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,8">
+            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,8">
                 <TextBlock Text="搜索道具: " VerticalAlignment="Center" Margin="0,0,8,0" FontSize="12"/>
                 <TextBox Text="{Binding PickerSearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                          Width="200" FontSize="12"/>
             </StackPanel>
 
+            <!-- Category filter chips -->
+            <ItemsControl Grid.Row="1" Margin="0,0,0,8"
+                          ItemsSource="{x:Static vm:InventoryViewModel.TypeCategories}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <CheckBox Content="{Binding Name}" Margin="0,0,10,4"
+                                  IsChecked="{Binding IsSelected, Mode=TwoWay}"
+                                  Tag="{Binding Id}"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <!-- Element filter chips -->
+            <ItemsControl Grid.Row="2" Margin="0,0,0,8"
+                          ItemsSource="{x:Static vm:InventoryViewModel.ElementFilters}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <CheckBox Content="{Binding Name}" Margin="0,0,10,4"
+                                  IsChecked="{Binding Selected, Mode=TwoWay}"
+                                  Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
             <!-- Picker DataGrid with own scroll -->
-            <DataGrid Grid.Row="2" ItemsSource="{Binding FilteredEntries}"
+            <DataGrid Grid.Row="3" ItemsSource="{Binding FilteredEntries}"
                       AutoGenerateColumns="False" CanUserAddRows="False"
                       CanUserDeleteRows="False" IsReadOnly="True"
                       HeadersVisibility="Column" FontSize="12"
@@ -177,6 +191,7 @@
                     <DataGridTextColumn Header="sedId" Binding="{Binding SedId}" Width="Auto"/>
                     <DataGridTextColumn Header="类型ID" Binding="{Binding TypeId}" Width="Auto"/>
                     <DataGridTextColumn Header="品阶" Binding="{Binding GradeName}" Width="Auto"/>
+                    <DataGridTextColumn Header="属性" Binding="{Binding Attribute}" Width="Auto"/>
                     <DataGridTextColumn Header="效果" Binding="{Binding EffDes}" Width="*"/>
                     <DataGridTextColumn Header="价格" Binding="{Binding Price}" Width="Auto"/>
                     <DataGridTemplateColumn Header="数量" Width="Auto">

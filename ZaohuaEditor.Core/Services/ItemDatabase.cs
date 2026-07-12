@@ -122,8 +122,9 @@ public class ItemDatabase
                 if (maxCount <= 0) maxCount = int.MaxValue; // no explicit limit means unlimited stack
                 var des = parts.ElementAtOrDefault(6)?.Trim() ?? "";
                 var effDes = parts.ElementAtOrDefault(7)?.Trim() ?? "";
+                var attribute = parts.ElementAtOrDefault(8)?.Trim() ?? "无";
 
-                items[sedId] = new ItemEntry(sedId, name, typeId, gradeId, price, maxCount, des, effDes);
+                items[sedId] = new ItemEntry(sedId, name, typeId, gradeId, price, maxCount, des, effDes, attribute);
             }
             catch (Exception ex)
             {

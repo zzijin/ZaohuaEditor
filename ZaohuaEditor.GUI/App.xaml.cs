@@ -19,8 +19,7 @@ public partial class App : Application
         .ConfigureLogging(logging =>
         {
             var logSettingFile = Path.Combine(
-                Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "ZaohuaEditor", "logging_enabled.txt");
+                AppDomain.CurrentDomain.BaseDirectory, "Config", "logging_enabled.txt");
 
             logging.ClearProviders();
             if (File.Exists(logSettingFile))
@@ -89,6 +88,7 @@ public partial class App : Application
         services.AddSingleton(_ => ItemDatabase.LoadEmbedded());
         services.AddSingleton<ConfigLookupService>();
         services.AddSingleton<UpdateService>();
+        services.AddSingleton<UpdateManager>();
     }
 
     protected override async void OnStartup(StartupEventArgs e)

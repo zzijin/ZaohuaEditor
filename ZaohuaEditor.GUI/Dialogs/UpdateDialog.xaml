@@ -58,11 +58,12 @@
 
             <!-- Buttons -->
             <StackPanel Grid.Row="3" HorizontalAlignment="Right" Orientation="Horizontal">
+                <ui:Button x:Name="BtnIgnore" Content="忽略此版本" Click="OnIgnoreClick" Padding="24,6"/>
                 <ui:Button x:Name="BtnOk" Content="确定" Appearance="Primary"
-                           Click="OnOkClick" Padding="24,6"/>
+                           Click="OnOkClick" Padding="24,6" Margin="8,0,0,0"/>
                 <StackPanel x:Name="PanelYesNo" Orientation="Horizontal">
                     <ui:Button Content="前往手动下载" Appearance="Primary"
-                               Click="OnGoClick" Padding="24,6" Margin="0,0,8,0"/>
+                               Click="OnGoClick" Padding="24,6" Margin="8,0,8,0"/>
                     <ui:Button Content="取消" Click="OnCancelClick" Padding="24,6"/>
                 </StackPanel>
             </StackPanel>
