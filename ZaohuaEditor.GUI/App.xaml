@@ -15,6 +15,7 @@
             <converters:NullToBoolConverter x:Key="NullToBoolConverter"/>
             <converters:IntToVisibilityConverter x:Key="IntToVisibilityConverter"/>
             <converters:IntEqualsConverter x:Key="IntEqualsConverter"/>
+            <converters:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
 
 
             <!-- GroupBox header follows theme text color -->

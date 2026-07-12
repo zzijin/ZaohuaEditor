@@ -39,6 +39,8 @@ public class SaveFileService
     private JsonObject? _originalJson;          // parsed original, preserved for precise patching
     private bool _packsModified;                 // set when inventory edits are applied
     private bool _npcsModified;                  // set when character edits are applied
+    private bool _treeModified;                  // set when treasure tree edits are applied
+    private bool _pastureModified;               // set when pasture edits are applied
 
     /// <summary>当存档被加载或重新加载时触发。</summary>
     public event Action? SaveDataChanged;
@@ -47,6 +49,10 @@ public class SaveFileService
     public void MarkPacksModified() => _packsModified = true;
     /// <summary>标记 NPC/角色属性已被修改并需要保存。</summary>
     public void MarkNpcsModified() => _npcsModified = true;
+    /// <summary>标记至宝技能树已被修改。</summary>
+    public void MarkTreeModified() => _treeModified = true;
+    /// <summary>标记小世界/灵地已被修改。</summary>
+    public void MarkPastureModified() => _pastureModified = true;
 
     /// <summary>
     /// 加载 .sav 文件：解压 gzip → 解析 JSON。
@@ -112,7 +118,8 @@ public class SaveFileService
             return;
         }
 
-        _logger.LogInformation("Saving: {FilePath} (npcMod={NpcMod}, packMod={PackMod})", targetPath, _npcsModified, _packsModified);
+        _logger.LogInformation("Saving: {FilePath} (npcMod={NpcMod}, packMod={PackMod}, treeMod={TreeMod}, pastureMod={PastureMod})",
+            targetPath, _npcsModified, _packsModified, _treeModified, _pastureModified);
 
         try
         {
@@ -175,6 +182,35 @@ public class SaveFileService
                 root["packStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PackStoList, JsonOptions));
             }
 
+            // Patch treeStoList and talentDic if treasure tree edits were applied
+            if (_treeModified)
+            {
+                if (CurrentSave.TreeStoList != null)
+                    root["treeStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.TreeStoList, JsonOptions));
+
+                // Patch talentDic inside fileSto
+                if (CurrentSave.FileSto?.TalentDic != null && root["fileSto"] is JsonObject fileObj)
+                    fileObj["talentDic"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.FileSto.TalentDic, JsonOptions));
+            }
+
+            // Patch pasture data if pasture edits were applied
+            if (_pastureModified)
+            {
+                if (CurrentSave.PasturePlotStoList != null)
+                    root["pasturePlotStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PasturePlotStoList, JsonOptions));
+                if (CurrentSave.PastureBuildStoList != null)
+                    root["pastureBuildStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PastureBuildStoList, JsonOptions));
+            }
+
+            // Patch treeMoney and unlockPastureBuildDic (part of playerSto, may be edited standalone)
+            if ((_treeModified || _pastureModified) && CurrentSave.PlayerSto != null && root["playerSto"] is JsonObject playerObj2)
+            {
+                playerObj2["treeMoney"] = CurrentSave.PlayerSto.TreeMoney;
+                playerObj2["treeAllMoney"] = CurrentSave.PlayerSto.TreeAllMoney;
+                if (_pastureModified)
+                    playerObj2["unlockPastureBuildDic"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PlayerSto.UnlockPastureBuildDic, JsonOptions));
+            }
+
             var json = root.ToJsonString(JsonOptions);
             var jsonBytes = Encoding.UTF8.GetBytes(json);
             using var output = new FileStream(targetPath, FileMode.Create);
@@ -188,6 +224,8 @@ public class SaveFileService
             _originalJson = (JsonObject?)root;
             _packsModified = false;
             _npcsModified = false;
+            _treeModified = false;
+            _pastureModified = false;
 
             SaveDataChanged?.Invoke();
         }
@@ -217,19 +255,31 @@ public class SaveFileService
 
     /// <summary>
     /// 在默认存档目录中查找可用的存档文件。
+    /// 扫描 Save 下所有匹配 ^\d{2}$ 格式的目录（每个目录代表一个角色槽位），
+    /// 收集槽位目录下所有 .sav 文件。
     /// </summary>
     public List<string> FindSaveFiles(string? baseDir = null)
     {
-        var dir = baseDir ?? Path.Combine(
+        var saveRoot = baseDir ?? Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) + "Low",
-            "XiaMenLeiYun", "Zaohua", "Save", "01");
+            "XiaMenLeiYun", "Zaohua", "Save");
 
-        if (!Directory.Exists(dir))
+        if (!Directory.Exists(saveRoot))
             return [];
 
-        return Directory.GetFiles(dir, "*.sav")
-            .OrderByDescending(f => File.GetLastWriteTime(f))
-            .ToList();
+        var files = new List<string>();
+
+        // 扫描所有匹配 ^\d{2}$ 的子目录（角色槽位）
+        foreach (var subDir in Directory.GetDirectories(saveRoot))
+        {
+            var dirName = Path.GetFileName(subDir);
+            if (System.Text.RegularExpressions.Regex.IsMatch(dirName, @"^\d{2}$"))
+            {
+                files.AddRange(Directory.GetFiles(subDir, "*.sav"));
+            }
+        }
+
+        return files.OrderByDescending(f => File.GetLastWriteTime(f)).ToList();
     }
 
     // ---- Backup ----

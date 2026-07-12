@@ -25,7 +25,28 @@
             <TextBlock Text="游戏「造化仙缘」的存档编辑器"
                        FontSize="14"
                        Foreground="{DynamicResource TextFillColorSecondaryBrush}"
-                       HorizontalAlignment="Center" Margin="0,0,0,24"/>
+                       HorizontalAlignment="Center" Margin="0,0,0,16"/>
+
+            <!-- Version info -->
+            <Border Padding="16" CornerRadius="8" Margin="0,0,0,16"
+                    Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
+                <StackPanel>
+                    <TextBlock Text="版本信息" FontSize="13" FontWeight="Bold"
+                               Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                               HorizontalAlignment="Center" Margin="0,0,0,12"/>
+                    <TextBlock Text="{Binding CurrentVersion, Mode=OneWay}"
+                               FontSize="16" FontWeight="SemiBold"
+                               Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                               HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                    <ui:Button Content="检查更新" Icon="{ui:SymbolIcon ArrowSync24}"
+                               HorizontalAlignment="Center" Padding="16,6"
+                               Click="OnCheckUpdateClick"/>
+                    <TextBlock Text="{Binding StatusText, Mode=OneWay}"
+                               FontSize="12"
+                               Foreground="{DynamicResource TextFillColorTertiaryBrush}"
+                               HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
 
             <!-- Theme switcher -->
             <Border Padding="16" CornerRadius="8" Margin="0,0,0,16"

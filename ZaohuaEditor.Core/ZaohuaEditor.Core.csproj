@@ -21,6 +21,10 @@
     <EmbeddedResource Include="Data\TbAttribCfg.xml" />
     <EmbeddedResource Include="Data\TbAchieveCfg.xml" />
     <EmbeddedResource Include="Data\TbAchieveCfgLocal.xml" />
+    <EmbeddedResource Include="Data\TbTreeCfg.xml" />
+    <EmbeddedResource Include="Data\TbTreeCfgLocal.xml" />
+    <EmbeddedResource Include="Data\TbPastureBuildCfg.xml" />
+    <EmbeddedResource Include="Data\TbPastureBuildCfgLocal.xml" />
   </ItemGroup>
 
 </Project>

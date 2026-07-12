@@ -1,0 +1,71 @@
+<Window x:Class="ZaohuaEditor.GUI.Dialogs.UpdateDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+        Title="版本更新"
+        Width="560" Height="480"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Foreground="{DynamicResource TextFillColorPrimaryBrush}">
+    <Border CornerRadius="8" Background="{DynamicResource SolidBackgroundFillColorBaseBrush}"
+            BorderBrush="{DynamicResource SurfaceStrokeColorDefaultBrush}" BorderThickness="1">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Title -->
+            <TextBlock Grid.Row="0" Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}"
+                       FontSize="16" FontWeight="Bold" Margin="0,0,0,8"/>
+
+            <!-- Message -->
+            <TextBox Grid.Row="1" x:Name="TxtMessage"
+                     TextWrapping="Wrap" IsReadOnly="True" BorderThickness="0"
+                     VerticalScrollBarVisibility="Auto"
+                     Background="{DynamicResource CardBackgroundFillColorDefaultBrush}"
+                     Foreground="{DynamicResource TextFillColorPrimaryBrush}"
+                     FontSize="12" Margin="0,0,0,8"
+                     MaxHeight="160"/>
+
+            <!-- Assets -->
+            <GroupBox Grid.Row="2" Header="下载" Margin="0,0,0,12" Padding="8"
+                      Visibility="{Binding HasAssets, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource BoolToVisibilityConverter}}">
+                <DataGrid ItemsSource="{Binding Assets, RelativeSource={RelativeSource AncestorType=Window}}"
+                          AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True"
+                          FontSize="12" MaxHeight="140"
+                          EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="文件名" Binding="{Binding Name}" Width="*" MinWidth="120"/>
+                        <DataGridTextColumn Header="大小" Binding="{Binding SizeDisplay}" Width="Auto"/>
+                        <DataGridTextColumn Header="进度" Binding="{Binding ProgressDisplay}" Width="Auto" MinWidth="60"/>
+                        <DataGridTemplateColumn Header="操作" Width="Auto">
+                            <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                <ui:Button Content="下载" Padding="6,2" FontSize="11"
+                                           IsEnabled="{Binding IsIdle}"
+                                           Command="{Binding DataContext.DownloadCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}"
+                                           CommandParameter="{Binding}"/>
+                            </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </GroupBox>
+
+            <!-- Buttons -->
+            <StackPanel Grid.Row="3" HorizontalAlignment="Right" Orientation="Horizontal">
+                <ui:Button x:Name="BtnOk" Content="确定" Appearance="Primary"
+                           Click="OnOkClick" Padding="24,6"/>
+                <StackPanel x:Name="PanelYesNo" Orientation="Horizontal">
+                    <ui:Button Content="前往手动下载" Appearance="Primary"
+                               Click="OnGoClick" Padding="24,6" Margin="0,0,8,0"/>
+                    <ui:Button Content="取消" Click="OnCancelClick" Padding="24,6"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

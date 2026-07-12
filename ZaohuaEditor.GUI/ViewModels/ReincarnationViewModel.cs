@@ -45,7 +45,7 @@ public partial class ReincarnationViewModel : ViewModel
     {
         private readonly ItemEntry _entry = e;
         public int SedId => _entry.SedId; public string Name => _entry.Name; public string GradeName => _entry.GradeName;
-        public string Des => _entry.Des; public int TypeId => _entry.TypeId;
+        public string Des => _entry.Des; public string EffDes => _entry.EffDes; public int TypeId => _entry.TypeId;
         public string TypeName => _entry.TypeId switch {
             201=>"心法",202=>"武技",203=>"功法",204=>"功法",205=>"功法",206=>"功法",
             221=>"术法",222=>"术法",223=>"术法",224=>"术法",225=>"术法",226=>"术法",

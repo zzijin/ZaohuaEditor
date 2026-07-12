@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>灵田</Chinese>
+    <TraditionalChinese>靈田</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>矿脉</Chinese>
+    <TraditionalChinese>礦脈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_3</id>
+    <Chinese>灵池</Chinese>
+    <TraditionalChinese>靈池</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_4</id>
+    <Chinese>灵泉</Chinese>
+    <TraditionalChinese>靈泉</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_5</id>
+    <Chinese>灵枢台</Chinese>
+    <TraditionalChinese>靈樞臺</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_6</id>
+    <Chinese>火炼池</Chinese>
+    <TraditionalChinese>火煉池</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_7</id>
+    <Chinese>悟丹亭</Chinese>
+    <TraditionalChinese>悟丹亭</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_8</id>
+    <Chinese>傀儡小屋</Chinese>
+    <TraditionalChinese>傀儡小屋</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_9</id>
+    <Chinese>灵石洞</Chinese>
+    <TraditionalChinese>靈石洞</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_10</id>
+    <Chinese>聚灵台</Chinese>
+    <TraditionalChinese>聚靈臺</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_11</id>
+    <Chinese>洗灵台</Chinese>
+    <TraditionalChinese>洗靈臺</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_12</id>
+    <Chinese>炼金池</Chinese>
+    <TraditionalChinese>煉金池</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_13</id>
+    <Chinese>返草鼎</Chinese>
+    <TraditionalChinese>返草鼎</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>种植灵草</Chinese>
+    <TraditionalChinese>種植靈草</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>增殖矿石</Chinese>
+    <TraditionalChinese>增殖礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_3</id>
+    <Chinese>养殖灵鱼</Chinese>
+    <TraditionalChinese>養殖靈魚</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_4</id>
+    <Chinese>四周相邻灵草生长速度+1倍</Chinese>
+    <TraditionalChinese>四周相鄰靈草生長速度+1倍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_5</id>
+    <Chinese>四周相邻灵物产量+1</Chinese>
+    <TraditionalChinese>四周相鄰靈物產量+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_6</id>
+    <Chinese>四周相邻矿石生长速度+1倍</Chinese>
+    <TraditionalChinese>四周相鄰礦石生長速度+1倍</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_7</id>
+    <Chinese>放置丹药后，可领悟丹方</Chinese>
+    <TraditionalChinese>放置丹藥後，可領悟丹方</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_8</id>
+    <Chinese>会自动收集3*3范围的灵物</Chinese>
+    <TraditionalChinese>會自動收集3*3範圍的靈物</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_9</id>
+    <Chinese>会自动产生灵石</Chinese>
+    <TraditionalChinese>會自動產生靈石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_10</id>
+    <Chinese>每有1个修炼时增幅50%</Chinese>
+    <TraditionalChinese>每有1個修煉時增幅50%</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_11</id>
+    <Chinese>将10个灵草转化成更高阶的灵草</Chinese>
+    <TraditionalChinese>將10個靈草轉化成更高階的靈草</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_12</id>
+    <Chinese>将10个矿石转化成更高阶的矿石</Chinese>
+    <TraditionalChinese>將10個礦石轉化成更高階的礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_13</id>
+    <Chinese>投入丹药后，可获分解得部分灵草</Chinese>
+    <TraditionalChinese>投入丹藥後，可獲分解得部分靈草</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

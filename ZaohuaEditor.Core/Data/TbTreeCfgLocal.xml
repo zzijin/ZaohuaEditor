@@ -1,0 +1,1569 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTbLanguageCfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_1</id>
+    <Chinese>造化混沌珠</Chinese>
+    <TraditionalChinese>造化混沌珠</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_2</id>
+    <Chinese>储灵珠</Chinese>
+    <TraditionalChinese>儲靈珠</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_3</id>
+    <Chinese>混沌之眼</Chinese>
+    <TraditionalChinese>混沌之眼</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_4</id>
+    <Chinese>夺宝</Chinese>
+    <TraditionalChinese>奪寶</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_5</id>
+    <Chinese>汲木淬石</Chinese>
+    <TraditionalChinese>汲木淬石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_6</id>
+    <Chinese>定脉诀</Chinese>
+    <TraditionalChinese>定脈訣</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_7</id>
+    <Chinese>寻灵术</Chinese>
+    <TraditionalChinese>尋靈術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_8</id>
+    <Chinese>妙手空空</Chinese>
+    <TraditionalChinese>妙手空空</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_9</id>
+    <Chinese>天魈搜魂</Chinese>
+    <TraditionalChinese>天魈搜魂</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_10</id>
+    <Chinese>威压</Chinese>
+    <TraditionalChinese>威壓</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_11</id>
+    <Chinese>抢先一步</Chinese>
+    <TraditionalChinese>搶先一步</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_12</id>
+    <Chinese>众势天雷</Chinese>
+    <TraditionalChinese>眾勢天雷</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_13</id>
+    <Chinese>研术</Chinese>
+    <TraditionalChinese>研術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_14</id>
+    <Chinese>妖法</Chinese>
+    <TraditionalChinese>妖法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_15</id>
+    <Chinese>混沌空间</Chinese>
+    <TraditionalChinese>混沌空間</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_16</id>
+    <Chinese>悟功</Chinese>
+    <TraditionalChinese>悟功</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_17</id>
+    <Chinese>大五行神功</Chinese>
+    <TraditionalChinese>大五行神功</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_18</id>
+    <Chinese>玄术</Chinese>
+    <TraditionalChinese>玄術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_19</id>
+    <Chinese>巨力</Chinese>
+    <TraditionalChinese>巨力</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_20</id>
+    <Chinese>淬体</Chinese>
+    <TraditionalChinese>淬體</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_21</id>
+    <Chinese>御术</Chinese>
+    <TraditionalChinese>禦術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_22</id>
+    <Chinese>固甲</Chinese>
+    <TraditionalChinese>固甲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_23</id>
+    <Chinese>凝罩</Chinese>
+    <TraditionalChinese>凝罩</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_24</id>
+    <Chinese>强血</Chinese>
+    <TraditionalChinese>強血</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_25</id>
+    <Chinese>扩海</Chinese>
+    <TraditionalChinese>擴海</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_26</id>
+    <Chinese>延寿</Chinese>
+    <TraditionalChinese>延壽</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_27</id>
+    <Chinese>全解</Chinese>
+    <TraditionalChinese>全解</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_28</id>
+    <Chinese>壮魂</Chinese>
+    <TraditionalChinese>壯魂</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_29</id>
+    <Chinese>蓄精</Chinese>
+    <TraditionalChinese>蓄精</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_30</id>
+    <Chinese>造化神农鼎</Chinese>
+    <TraditionalChinese>造化神農鼎</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_31</id>
+    <Chinese>瑶池</Chinese>
+    <TraditionalChinese>瑤池</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_32</id>
+    <Chinese>扩灵</Chinese>
+    <TraditionalChinese>擴靈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_33</id>
+    <Chinese>甘露</Chinese>
+    <TraditionalChinese>甘露</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_34</id>
+    <Chinese>地火</Chinese>
+    <TraditionalChinese>地火</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_35</id>
+    <Chinese>混沌之眼</Chinese>
+    <TraditionalChinese>混沌之眼</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_36</id>
+    <Chinese>鲸吸</Chinese>
+    <TraditionalChinese>鯨吸</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_37</id>
+    <Chinese>聚灵台</Chinese>
+    <TraditionalChinese>聚靈臺</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_38</id>
+    <Chinese>傀儡</Chinese>
+    <TraditionalChinese>傀儡</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_39</id>
+    <Chinese>洗灵</Chinese>
+    <TraditionalChinese>洗靈</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_40</id>
+    <Chinese>炼金</Chinese>
+    <TraditionalChinese>煉金</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_41</id>
+    <Chinese>灵枢</Chinese>
+    <TraditionalChinese>靈樞</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_42</id>
+    <Chinese>研术</Chinese>
+    <TraditionalChinese>研術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_43</id>
+    <Chinese>威压</Chinese>
+    <TraditionalChinese>威壓</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_44</id>
+    <Chinese>混沌空间</Chinese>
+    <TraditionalChinese>混沌空間</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_45</id>
+    <Chinese>悟功</Chinese>
+    <TraditionalChinese>悟功</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_46</id>
+    <Chinese>悟丹</Chinese>
+    <TraditionalChinese>悟丹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_47</id>
+    <Chinese>玄术</Chinese>
+    <TraditionalChinese>玄術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_48</id>
+    <Chinese>巨力</Chinese>
+    <TraditionalChinese>巨力</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_49</id>
+    <Chinese>淬体</Chinese>
+    <TraditionalChinese>淬體</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_50</id>
+    <Chinese>御术</Chinese>
+    <TraditionalChinese>禦術</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_51</id>
+    <Chinese>固甲</Chinese>
+    <TraditionalChinese>固甲</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_52</id>
+    <Chinese>凝罩</Chinese>
+    <TraditionalChinese>凝罩</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_53</id>
+    <Chinese>强血</Chinese>
+    <TraditionalChinese>強血</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_54</id>
+    <Chinese>扩海</Chinese>
+    <TraditionalChinese>擴海</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_55</id>
+    <Chinese>延寿</Chinese>
+    <TraditionalChinese>延壽</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_56</id>
+    <Chinese>全解</Chinese>
+    <TraditionalChinese>全解</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_57</id>
+    <Chinese>壮魂</Chinese>
+    <TraditionalChinese>壯魂</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>1_58</id>
+    <Chinese>蓄精</Chinese>
+    <TraditionalChinese>蓄精</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_1</id>
+    <Chinese>击杀生物后吸收灵力，识别低阶宝物</Chinese>
+    <TraditionalChinese>擊殺生物後吸收靈力，識別低階寶物</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_2</id>
+    <Chinese>当修为无法提升时获得灵力被保存到储灵珠内</Chinese>
+    <TraditionalChinese>當修為無法提升時獲得靈力被保存到儲靈珠內</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_3</id>
+    <Chinese>辨别天下奇珍异宝，黑市、集市开启【识宝】功能</Chinese>
+    <TraditionalChinese>辨別天下奇珍異寶，黑市、集市開啟【識寶】功能</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_4</id>
+    <Chinese>战后可获得额外战利品+1</Chinese>
+    <TraditionalChinese>戰後可獲得額外戰利品+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_5</id>
+    <Chinese>吸收灵草、矿石精华，提升修为</Chinese>
+    <TraditionalChinese>吸收靈草、礦石精華，提升修為</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_6</id>
+    <Chinese>可在大地图寻找天地灵脉，找到适合修炼的地方</Chinese>
+    <TraditionalChinese>可在大地圖尋找天地靈脈，找到適合修煉的地方</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_7</id>
+    <Chinese>可以发现大量的灵草、矿石</Chinese>
+    <TraditionalChinese>可以發現大量的靈草、礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_8</id>
+    <Chinese>习得术法【妙手空空】：可以获取他人的装备</Chinese>
+    <TraditionalChinese>習得術法【妙手空空】：可以獲取他人的裝備</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_9</id>
+    <Chinese>习得术法【天魈搜魂术】：不同于普通搜魂术，通过搜魂学习他人功法、术法</Chinese>
+    <TraditionalChinese>習得術法【天魈搜魂術】：不同於普通搜魂術，通過搜魂學習他人功法、術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_10</id>
+    <Chinese>境界低于自身的小怪都可以免于战斗</Chinese>
+    <TraditionalChinese>境界低於自身的小怪都可以免於戰鬥</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_11</id>
+    <Chinese>战斗开始获得25%的进度条</Chinese>
+    <TraditionalChinese>戰鬥開始獲得25%的進度條</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_12</id>
+    <Chinese>习得术法【众势天雷】：敌人越多，战力越强。</Chinese>
+    <TraditionalChinese>習得術法【眾勢天雷】：敵人越多，戰力越強。</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_13</id>
+    <Chinese>融合术法，创立新术法</Chinese>
+    <TraditionalChinese>融合術法，創立新術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_14</id>
+    <Chinese>可修炼妖修功法、术法</Chinese>
+    <TraditionalChinese>可修煉妖修功法、術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_15</id>
+    <Chinese>可以升级术法</Chinese>
+    <TraditionalChinese>可以升級術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_16</id>
+    <Chinese>融合功法，创立新功法</Chinese>
+    <TraditionalChinese>融合功法，創立新功法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_17</id>
+    <Chinese>习得功法【大五行神功】：依次打出五行术法后，可爆发至强一击。</Chinese>
+    <TraditionalChinese>習得功法【大五行神功】：依次打出五行術法後，可爆發至強一擊。</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_18</id>
+    <Chinese>术攻+#GetGlobalDicValue,tree_sorAtt|GetPlayerAttr,2,50%#，添加瞬间术攻越大增加越多</Chinese>
+    <TraditionalChinese>術攻+#GetGlobalDicValue,tree_sorAtt|GetPlayerAttr,2,50%#，添加瞬間術攻越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_19</id>
+    <Chinese>物攻+#GetGlobalDicValue,tree_phyAtt|GetPlayerAttr,4,50%#，添加瞬间物攻越大增加越多</Chinese>
+    <TraditionalChinese>物攻+#GetGlobalDicValue,tree_phyAtt|GetPlayerAttr,4,50%#，添加瞬間物攻越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_20</id>
+    <Chinese>物防+#GetGlobalDicValue,tree_phyDef|GetPlayerAttr,5,50%#，添加瞬间物防越大增加越多</Chinese>
+    <TraditionalChinese>物防+#GetGlobalDicValue,tree_phyDef|GetPlayerAttr,5,50%#，添加瞬間物防越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_21</id>
+    <Chinese>术防+#GetGlobalDicValue,tree_sorDef|GetPlayerAttr,3,50%#，添加瞬间术防越大增加越多</Chinese>
+    <TraditionalChinese>術防+#GetGlobalDicValue,tree_sorDef|GetPlayerAttr,3,50%#，添加瞬間術防越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_22</id>
+    <Chinese>护甲+#GetGlobalDicValue,tree_armor|GetPlayerAttr,6,50%#，添加瞬间护甲越大增加越多</Chinese>
+    <TraditionalChinese>護甲+#GetGlobalDicValue,tree_armor|GetPlayerAttr,6,50%#，添加瞬間護甲越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_23</id>
+    <Chinese>护罩+#GetGlobalDicValue,tree_shield|GetPlayerAttr,7,100%#，添加瞬间护罩越大增加越多</Chinese>
+    <TraditionalChinese>護罩+#GetGlobalDicValue,tree_shield|GetPlayerAttr,7,100%#，添加瞬間護罩越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_24</id>
+    <Chinese>气血+#GetGlobalDicValue,tree_hp|GetPlayerAttr,1,50%#，添加瞬间气血越大增加越多</Chinese>
+    <TraditionalChinese>氣血+#GetGlobalDicValue,tree_hp|GetPlayerAttr,1,50%#，添加瞬間氣血越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_25</id>
+    <Chinese>丹田+#GetGlobalDicValue,tree_maxDantianCount|GetPlayerAttr,11,50%#，添加瞬间丹田越大增加越多，丹田上限286</Chinese>
+    <TraditionalChinese>丹田+#GetGlobalDicValue,tree_maxDantianCount|GetPlayerAttr,11,50%#，添加瞬間丹田越大增加越多，丹田上限286</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_26</id>
+    <Chinese>寿元+1000</Chinese>
+    <TraditionalChinese>壽元+1000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_27</id>
+    <Chinese>允许点亮所有科技树</Chinese>
+    <TraditionalChinese>允許點亮所有科技樹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_28</id>
+    <Chinese>神魂+10</Chinese>
+    <TraditionalChinese>神魂+10</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_29</id>
+    <Chinese>精力+2</Chinese>
+    <TraditionalChinese>精力+2</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_30</id>
+    <Chinese>开辟小世界，可以种植灵草、孕育矿石</Chinese>
+    <TraditionalChinese>開闢小世界，可以種植靈草、孕育礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_31</id>
+    <Chinese>解锁小世界建筑：灵池，可养育灵鱼</Chinese>
+    <TraditionalChinese>解鎖小世界建築：靈池，可養育靈魚</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_32</id>
+    <Chinese>增加5个灵地</Chinese>
+    <TraditionalChinese>增加5個靈地</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_33</id>
+    <Chinese>解锁小世界建筑：灵泉，可加快四周灵草生长</Chinese>
+    <TraditionalChinese>解鎖小世界建築：靈泉，可加快四周靈草生長</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_34</id>
+    <Chinese>解锁小世界建筑：火炼池，可加四周快矿石生成</Chinese>
+    <TraditionalChinese>解鎖小世界建築：火煉池，可加四周快礦石生成</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_35</id>
+    <Chinese>辨别天下奇珍异宝，黑市、集市开启【识宝】功能</Chinese>
+    <TraditionalChinese>辨別天下奇珍異寶，黑市、集市開啟【識寶】功能</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_36</id>
+    <Chinese>打坐修炼收灵力+100%</Chinese>
+    <TraditionalChinese>打坐修煉收靈力+100%</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_37</id>
+    <Chinese>解锁小世界建筑：聚灵台，每有1个修炼时增幅50%</Chinese>
+    <TraditionalChinese>解鎖小世界建築：聚靈臺，每有1個修煉時增幅50%</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_38</id>
+    <Chinese>小世界中自动收获灵物</Chinese>
+    <TraditionalChinese>小世界中自動收穫靈物</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_39</id>
+    <Chinese>解锁小世界建筑：洗灵台，可将灵草转化为同阶或更高阶的灵草</Chinese>
+    <TraditionalChinese>解鎖小世界建築：洗靈臺，可將靈草轉化為同階或更高階的靈草</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_40</id>
+    <Chinese>解锁小世界建筑：炼金池，可将矿石转化为同阶或更高阶的矿石</Chinese>
+    <TraditionalChinese>解鎖小世界建築：煉金池，可將礦石轉化為同階或更高階的礦石</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_41</id>
+    <Chinese>解锁小世界建筑：灵枢台，四周相邻灵物产量+1</Chinese>
+    <TraditionalChinese>解鎖小世界建築：靈樞臺，四周相鄰靈物產量+1</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_42</id>
+    <Chinese>融合术法，创立新术法</Chinese>
+    <TraditionalChinese>融合術法，創立新術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_43</id>
+    <Chinese>境界低于自身的小怪都可以免于战斗</Chinese>
+    <TraditionalChinese>境界低於自身的小怪都可以免於戰鬥</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_44</id>
+    <Chinese>可以升级术法</Chinese>
+    <TraditionalChinese>可以升級術法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_45</id>
+    <Chinese>融合功法，创立新功法</Chinese>
+    <TraditionalChinese>融合功法，創立新功法</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_46</id>
+    <Chinese>解锁小世界建筑：悟丹亭，放置丹药后可领悟配方</Chinese>
+    <TraditionalChinese>解鎖小世界建築：悟丹亭，放置丹藥後可領悟配方</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_47</id>
+    <Chinese>术攻+#GetGlobalDicValue,tree_sorAtt|GetPlayerAttr,2,50%#，添加瞬间术攻越大增加越多</Chinese>
+    <TraditionalChinese>術攻+#GetGlobalDicValue,tree_sorAtt|GetPlayerAttr,2,50%#，添加瞬間術攻越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_48</id>
+    <Chinese>物攻+#GetGlobalDicValue,tree_phyAtt|GetPlayerAttr,4,50%#，添加瞬间物攻越大增加越多</Chinese>
+    <TraditionalChinese>物攻+#GetGlobalDicValue,tree_phyAtt|GetPlayerAttr,4,50%#，添加瞬間物攻越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_49</id>
+    <Chinese>物防+#GetGlobalDicValue,tree_phyDef|GetPlayerAttr,5,50%#，添加瞬间物防越大增加越多</Chinese>
+    <TraditionalChinese>物防+#GetGlobalDicValue,tree_phyDef|GetPlayerAttr,5,50%#，添加瞬間物防越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_50</id>
+    <Chinese>术防+#GetGlobalDicValue,tree_sorDef|GetPlayerAttr,3,50%#，添加瞬间术防越大增加越多</Chinese>
+    <TraditionalChinese>術防+#GetGlobalDicValue,tree_sorDef|GetPlayerAttr,3,50%#，添加瞬間術防越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_51</id>
+    <Chinese>护甲+#GetGlobalDicValue,tree_armor|GetPlayerAttr,6,50%#，添加瞬间护甲越大增加越多</Chinese>
+    <TraditionalChinese>護甲+#GetGlobalDicValue,tree_armor|GetPlayerAttr,6,50%#，添加瞬間護甲越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_52</id>
+    <Chinese>护罩+#GetGlobalDicValue,tree_shield|GetPlayerAttr,7,100%#，添加瞬间护罩越大增加越多</Chinese>
+    <TraditionalChinese>護罩+#GetGlobalDicValue,tree_shield|GetPlayerAttr,7,100%#，添加瞬間護罩越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_53</id>
+    <Chinese>气血+#GetGlobalDicValue,tree_hp|GetPlayerAttr,1,50%#，添加瞬间气血越大增加越多</Chinese>
+    <TraditionalChinese>氣血+#GetGlobalDicValue,tree_hp|GetPlayerAttr,1,50%#，添加瞬間氣血越大增加越多</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_54</id>
+    <Chinese>丹田+#GetGlobalDicValue,tree_maxDantianCount|GetPlayerAttr,11,50%#，添加瞬间丹田越大增加越多，丹田上限286</Chinese>
+    <TraditionalChinese>丹田+#GetGlobalDicValue,tree_maxDantianCount|GetPlayerAttr,11,50%#，添加瞬間丹田越大增加越多，丹田上限286</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_55</id>
+    <Chinese>寿元+1000</Chinese>
+    <TraditionalChinese>壽元+1000</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_56</id>
+    <Chinese>允许点亮所有科技树</Chinese>
+    <TraditionalChinese>允許點亮所有科技樹</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_57</id>
+    <Chinese>神魂+10</Chinese>
+    <TraditionalChinese>神魂+10</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>2_58</id>
+    <Chinese>精力+2</Chinese>
+    <TraditionalChinese>精力+2</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_1</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_2</id>
+    <Chinese />
+    <TraditionalChinese>靈石10</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_3</id>
+    <Chinese />
+    <TraditionalChinese>靈石10</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_4</id>
+    <Chinese />
+    <TraditionalChinese>靈石20</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_5</id>
+    <Chinese />
+    <TraditionalChinese>靈石20</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_6</id>
+    <Chinese />
+    <TraditionalChinese>靈石30</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_7</id>
+    <Chinese />
+    <TraditionalChinese>靈石30</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_8</id>
+    <Chinese />
+    <TraditionalChinese>靈石40</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_9</id>
+    <Chinese />
+    <TraditionalChinese>靈石40</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_10</id>
+    <Chinese>解锁【储灵珠】或【混沌之眼】</Chinese>
+    <TraditionalChinese>解鎖【儲靈珠】或【混沌之眼】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_11</id>
+    <Chinese>解锁【储灵珠】或【混沌之眼】</Chinese>
+    <TraditionalChinese>解鎖【儲靈珠】或【混沌之眼】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_12</id>
+    <Chinese>解锁【夺宝】或【汲木淬石】</Chinese>
+    <TraditionalChinese>解鎖【奪寶】或【汲木淬石】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_13</id>
+    <Chinese>解锁【夺宝】或【汲木淬石】</Chinese>
+    <TraditionalChinese>解鎖【奪寶】或【汲木淬石】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_14</id>
+    <Chinese>解锁【定脉诀】或【寻灵术】</Chinese>
+    <TraditionalChinese>解鎖【定脈訣】或【尋靈術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_15</id>
+    <Chinese>解锁【定脉诀】或【寻灵术】</Chinese>
+    <TraditionalChinese>解鎖【定脈訣】或【尋靈術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_16</id>
+    <Chinese>解锁【妙手空空】或【天魈搜魂】</Chinese>
+    <TraditionalChinese>解鎖【妙手空空】或【天魈搜魂】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_17</id>
+    <Chinese>解锁【妙手空空】或【天魈搜魂】</Chinese>
+    <TraditionalChinese>解鎖【妙手空空】或【天魈搜魂】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_18</id>
+    <Chinese>解锁【威压】或【抢先一步】</Chinese>
+    <TraditionalChinese>解鎖【威壓】或【搶先一步】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_19</id>
+    <Chinese>解锁【威压】或【抢先一步】</Chinese>
+    <TraditionalChinese>解鎖【威壓】或【搶先一步】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_20</id>
+    <Chinese>解锁【众势天雷】或【研术】</Chinese>
+    <TraditionalChinese>解鎖【眾勢天雷】或【研術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_21</id>
+    <Chinese>解锁【众势天雷】或【研术】</Chinese>
+    <TraditionalChinese>解鎖【眾勢天雷】或【研術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_22</id>
+    <Chinese>解锁【妖法】或【混沌空间】</Chinese>
+    <TraditionalChinese>解鎖【妖法】或【混沌空間】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_23</id>
+    <Chinese>解锁【妖法】或【混沌空间】</Chinese>
+    <TraditionalChinese>解鎖【妖法】或【混沌空間】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_24</id>
+    <Chinese>解锁【悟功】或【大五行神功】</Chinese>
+    <TraditionalChinese>解鎖【悟功】或【大五行神功】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_25</id>
+    <Chinese>解锁【悟功】或【大五行神功】</Chinese>
+    <TraditionalChinese>解鎖【悟功】或【大五行神功】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_26</id>
+    <Chinese>解锁【玄术】或【巨力】；解锁【淬体】或【御术】</Chinese>
+    <TraditionalChinese>解鎖【玄術】或【巨力】；解鎖【淬體】或【禦術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_27</id>
+    <Chinese>解锁【淬体】或【御术】；解锁【固甲】或【凝罩】</Chinese>
+    <TraditionalChinese>解鎖【淬體】或【禦術】；解鎖【固甲】或【凝罩】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_28</id>
+    <Chinese>解锁【强血】或【扩海】；解锁【玄术】或【巨力】</Chinese>
+    <TraditionalChinese>解鎖【強血】或【擴海】；解鎖【玄術】或【巨力】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_29</id>
+    <Chinese>解锁【固甲】或【凝罩】；解锁【强血】或【扩海】</Chinese>
+    <TraditionalChinese>解鎖【固甲】或【凝罩】；解鎖【強血】或【擴海】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_30</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_31</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_32</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_33</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_34</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_35</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_36</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_37</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_38</id>
+    <Chinese />
+    <TraditionalChinese />
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_39</id>
+    <Chinese>解锁【瑶池】或【扩灵】</Chinese>
+    <TraditionalChinese>解鎖【瑤池】或【擴靈】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_40</id>
+    <Chinese>解锁【瑶池】或【扩灵】</Chinese>
+    <TraditionalChinese>解鎖【瑤池】或【擴靈】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_41</id>
+    <Chinese>解锁【甘露】或【地火】</Chinese>
+    <TraditionalChinese>解鎖【甘露】或【地火】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_42</id>
+    <Chinese>解锁【甘露】或【地火】</Chinese>
+    <TraditionalChinese>解鎖【甘露】或【地火】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_43</id>
+    <Chinese>解锁【鲸吸】或【混沌之眼】</Chinese>
+    <TraditionalChinese>解鎖【鯨吸】或【混沌之眼】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_44</id>
+    <Chinese>解锁【鲸吸】或【混沌之眼】</Chinese>
+    <TraditionalChinese>解鎖【鯨吸】或【混沌之眼】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_45</id>
+    <Chinese>解锁【修炼台】或【傀儡】</Chinese>
+    <TraditionalChinese>解鎖【修煉臺】或【傀儡】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_46</id>
+    <Chinese>解锁【修炼台】或【傀儡】</Chinese>
+    <TraditionalChinese>解鎖【修煉臺】或【傀儡】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_47</id>
+    <Chinese>解锁【洗灵】或【炼金】</Chinese>
+    <TraditionalChinese>解鎖【洗靈】或【煉金】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_48</id>
+    <Chinese>解锁【洗灵】或【炼金】</Chinese>
+    <TraditionalChinese>解鎖【洗靈】或【煉金】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_49</id>
+    <Chinese>解锁【灵枢】或【研术】</Chinese>
+    <TraditionalChinese>解鎖【靈樞】或【研術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_50</id>
+    <Chinese>解锁【灵枢】或【研术】</Chinese>
+    <TraditionalChinese>解鎖【靈樞】或【研術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_51</id>
+    <Chinese>解锁【威压】或【混沌空间】</Chinese>
+    <TraditionalChinese>解鎖【威壓】或【混沌空間】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_52</id>
+    <Chinese>解锁【威压】或【混沌空间】</Chinese>
+    <TraditionalChinese>解鎖【威壓】或【混沌空間】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_53</id>
+    <Chinese>解锁【悟功】或【悟丹】</Chinese>
+    <TraditionalChinese>解鎖【悟功】或【悟丹】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_54</id>
+    <Chinese>解锁【悟功】或【悟丹】</Chinese>
+    <TraditionalChinese>解鎖【悟功】或【悟丹】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_55</id>
+    <Chinese>解锁【玄术】或【巨力】；解锁【淬体】或【御术】</Chinese>
+    <TraditionalChinese>解鎖【玄術】或【巨力】；解鎖【淬體】或【禦術】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_56</id>
+    <Chinese>解锁【淬体】或【御术】；解锁【固甲】或【凝罩】</Chinese>
+    <TraditionalChinese>解鎖【淬體】或【禦術】；解鎖【固甲】或【凝罩】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_57</id>
+    <Chinese>解锁【强血】或【扩海】；解锁【玄术】或【巨力】</Chinese>
+    <TraditionalChinese>解鎖【強血】或【擴海】；解鎖【玄術】或【巨力】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+  <TbLanguageCfg>
+    <modifyFlag />
+    <id>3_58</id>
+    <Chinese>解锁【固甲】或【凝罩】；解锁【强血】或【扩海】</Chinese>
+    <TraditionalChinese>解鎖【固甲】或【凝罩】；解鎖【強血】或【擴海】</TraditionalChinese>
+    <English />
+    <Japanese />
+    <Korean />
+  </TbLanguageCfg>
+</ArrayOfTbLanguageCfg>

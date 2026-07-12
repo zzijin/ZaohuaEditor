@@ -24,6 +24,32 @@ public partial class MainWindowViewModel : ViewModel
         InitializeViewModel();
     }
 
+    /// <summary>
+    /// 更新底部导航栏"关于"项的显示文字（例如在检测到新版本时改为"关于（存在版本更新）"）。
+    /// 通过整体替换集合来保证 NavigationView 正确刷新。
+    /// </summary>
+    public void SetAboutFooterText(string text)
+    {
+        var newFooter = new ObservableCollection<object>();
+        foreach (var item in NavigationFooter)
+        {
+            if (item is NavigationViewItem navItem && navItem.TargetPageType == typeof(Views.AboutPage))
+            {
+                newFooter.Add(new NavigationViewItem
+                {
+                    Content = text,
+                    Icon = new SymbolIcon { Symbol = SymbolRegular.Info24 },
+                    TargetPageType = typeof(Views.AboutPage),
+                });
+            }
+            else
+            {
+                newFooter.Add(item);
+            }
+        }
+        NavigationFooter = newFooter;
+    }
+
     private void InitializeViewModel()
     {
         NavigationItems =
@@ -45,6 +71,12 @@ public partial class MainWindowViewModel : ViewModel
                 Content = "背包道具",
                 Icon = new SymbolIcon { Symbol = SymbolRegular.Box24 },
                 TargetPageType = typeof(Views.InventoryPage),
+            },
+            new NavigationViewItem
+            {
+                Content = "至宝管理",
+                Icon = new SymbolIcon { Symbol = SymbolRegular.Diamond24 },
+                TargetPageType = typeof(Views.TreasurePage),
             },
             new NavigationViewItemSeparator(),
             new NavigationViewItem { Content = "轮回管理", Icon = new SymbolIcon { Symbol = SymbolRegular.ArrowSyncCircle24 }, TargetPageType = typeof(Views.ReincarnationManagerPage) },

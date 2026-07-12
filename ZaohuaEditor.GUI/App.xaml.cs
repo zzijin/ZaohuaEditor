@@ -81,11 +81,14 @@ public partial class App : Application
         services.AddSingleton<ReincarnationPackPage>();
         services.AddSingleton<AchievementPage>();
         services.AddSingleton<AchievementViewModel>();
+        services.AddSingleton<TreasurePage>();
+        services.AddSingleton<TreasureViewModel>();
 
         // Services
         services.AddSingleton<SaveFileService>();
         services.AddSingleton(_ => ItemDatabase.LoadEmbedded());
         services.AddSingleton<ConfigLookupService>();
+        services.AddSingleton<UpdateService>();
     }
 
     protected override async void OnStartup(StartupEventArgs e)

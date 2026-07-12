@@ -1,0 +1,209 @@
+<Page x:Class="ZaohuaEditor.GUI.Views.TreasurePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      xmlns:vm="clr-namespace:ZaohuaEditor.GUI.ViewModels"
+      mc:Ignorable="d"
+      d:DataContext="{d:DesignInstance vm:TreasureViewModel}"
+      Title="至宝管理"
+      ScrollViewer.CanContentScroll="False"
+      Foreground="{DynamicResource TextFillColorPrimaryBrush}">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Row 0: Toolbar -->
+        <Border Grid.Row="0" Margin="0,0,0,8" Padding="12" CornerRadius="8"
+                Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Orientation="Horizontal">
+                    <ui:Button Content="从存档加载" Icon="{ui:SymbolIcon ArrowSync24}"
+                               Command="{Binding LoadFromSaveCommand}" Appearance="Primary"/>
+                    <ui:Button Content="应用更改" Icon="{ui:SymbolIcon Checkmark24}"
+                               Command="{Binding ApplyCommand}"/>
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="{Binding StatusText}" FontSize="12"
+                           VerticalAlignment="Center" HorizontalAlignment="Right"
+                           Foreground="{DynamicResource TextFillColorSecondaryBrush}"
+                           TextTrimming="CharacterEllipsis" Margin="12,0,0,0"/>
+            </Grid>
+        </Border>
+
+        <!-- Row 1: Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <!-- Treasure Info -->
+                <GroupBox Header="至宝信息" Margin="0,0,0,8" Padding="12">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding TreasureName}" FontSize="16" FontWeight="Bold"
+                                   VerticalAlignment="Center" Margin="0,0,16,0"/>
+                        <TextBlock Text="科技树货币: " VerticalAlignment="Center" Margin="0,0,6,0"/>
+                        <TextBlock Text="{Binding TreeMoneyDisplay}" VerticalAlignment="Center"
+                                   Foreground="{DynamicResource TextFillColorSecondaryBrush}" Margin="0,0,12,0"/>
+                        <TextBlock Text="累计: " VerticalAlignment="Center" Margin="0,0,6,0"/>
+                        <TextBlock Text="{Binding TreeAllMoneyDisplay}" VerticalAlignment="Center"
+                                   Foreground="{DynamicResource TextFillColorSecondaryBrush}"/>
+                    </StackPanel>
+                </GroupBox>
+
+                <!-- Skill Tree -->
+                <GroupBox Margin="0,0,0,8" Padding="12">
+                    <GroupBox.Header>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="技能树" FontWeight="Bold"/>
+                            <TextBlock Text=" — 仅天赋解锁/习得术法/习得功法/建筑解锁效果完整生效，属性类效果暂不支持"
+                                       FontSize="11" Foreground="{DynamicResource TextFillColorTertiaryBrush}"
+                                       TextWrapping="Wrap" Margin="8,0,0,0"/>
+                        </StackPanel>
+                    </GroupBox.Header>
+                    <DataGrid ItemsSource="{Binding TreeNodes}" AutoGenerateColumns="False"
+                              CanUserAddRows="False" FontSize="12"
+                              EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled"
+                              MaxHeight="400">
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Setter Property="ToolTip">
+                                    <Setter.Value>
+                                        <ToolTip MaxWidth="300">
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Eff}" TextWrapping="Wrap" FontSize="12"
+                                                           FontWeight="Bold" Margin="0,0,0,4"/>
+                                                <TextBlock Text="{Binding Des}" TextWrapping="Wrap" FontSize="12"/>
+                                            </StackPanel>
+                                        </ToolTip>
+                                    </Setter.Value>
+                                </Setter>
+                            </Style>
+                        </DataGrid.RowStyle>
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="层级" Binding="{Binding StoreyId}" IsReadOnly="True" Width="Auto"/>
+                            <DataGridTextColumn Header="组" Binding="{Binding GroupId}" IsReadOnly="True" Width="Auto"/>
+                        <DataGridTextColumn Header="名称" Binding="{Binding Name}" IsReadOnly="True" Width="Auto" MinWidth="60"/>
+                        <DataGridTextColumn Header="效果" Binding="{Binding Eff}" IsReadOnly="True" Width="*" MinWidth="120"/>
+                            <DataGridTextColumn Header="解锁条件" Binding="{Binding LimitDes}" IsReadOnly="True" Width="*"/>
+                            <DataGridTextColumn Header="效果状态" Binding="{Binding EffectStatus}" IsReadOnly="True" Width="Auto"/>
+                            <DataGridTemplateColumn Header="已研究" Width="Auto">
+                                <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                    <CheckBox IsChecked="{Binding IsStudy, UpdateSourceTrigger=PropertyChanged}"
+                                              HorizontalAlignment="Center"/>
+                                </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="可见" Width="Auto">
+                                <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                    <CheckBox IsChecked="{Binding IsNew, UpdateSourceTrigger=PropertyChanged}"
+                                              HorizontalAlignment="Center"/>
+                                </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </GroupBox>
+
+                <!-- Talents -->
+                <GroupBox Header="天赋解锁" Margin="0,0,0,8" Padding="12">
+                    <ItemsControl ItemsSource="{Binding Talents}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <CheckBox Content="{Binding Name}" IsChecked="{Binding Selected, Mode=TwoWay}"
+                                          Margin="0,0,12,4" ToolTip="{Binding Des}"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </GroupBox>
+
+                <!-- Pasture Section (ShenNong only) -->
+                <StackPanel Visibility="{Binding IsShenNong, Converter={StaticResource BoolToVisibilityConverter}}">
+                    <!-- Merged plots + buildings -->
+                    <GroupBox Header="灵地管理" Margin="0,0,0,8" Padding="12">
+                        <StackPanel>
+                        <DataGrid ItemsSource="{Binding PastureSlots}" AutoGenerateColumns="False"
+                                  CanUserAddRows="False" IsReadOnly="False" FontSize="12"
+                                  EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled"
+                                  MaxHeight="300">
+                            <DataGrid.Columns>
+                                <DataGridTemplateColumn Header="X" Width="Auto">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <TextBox Text="{Binding X, UpdateSourceTrigger=PropertyChanged}" Width="40" FontSize="12" Padding="2,0"/>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Y" Width="Auto">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <TextBox Text="{Binding Y, UpdateSourceTrigger=PropertyChanged}" Width="40" FontSize="12" Padding="2,0"/>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="建筑类型" Width="Auto" MinWidth="80">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <ComboBox ItemsSource="{Binding BuildOptions}" DisplayMemberPath="Name"
+                                                  SelectedValuePath="Id" SelectedValue="{Binding BuildId, UpdateSourceTrigger=PropertyChanged}"
+                                                  FontSize="12"/>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="物品(sedId)" Width="Auto">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <TextBox Text="{Binding ItemSedId, UpdateSourceTrigger=PropertyChanged}" Width="70"
+                                                 FontSize="12" Padding="2,0"
+                                                 IsEnabled="{Binding HasBuilding}"/>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="产量" Width="Auto">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <TextBox Text="{Binding Number, UpdateSourceTrigger=PropertyChanged}" Width="50"
+                                                 FontSize="12" Padding="2,0"
+                                                 IsEnabled="{Binding HasBuilding}"/>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="操作" Width="Auto">
+                                    <DataGridTemplateColumn.CellTemplate><DataTemplate>
+                                        <StackPanel Orientation="Horizontal">
+                                        <ui:Button Content="清空" Padding="6,2" FontSize="11" Margin="0,0,4,0"
+                                                   Command="{Binding DataContext.ClearPlotCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}"
+                                                   CommandParameter="{Binding}"/>
+                                        <ui:Button Content="删除" Appearance="Danger" Padding="6,2" FontSize="11"
+                                                   Command="{Binding DataContext.RemovePlotCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}"
+                                                   CommandParameter="{Binding}"/>
+                                        </StackPanel>
+                                    </DataTemplate></DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                            <TextBlock Text="{Binding PlotCapacity}" VerticalAlignment="Center"
+                                       FontWeight="SemiBold" Margin="0,0,12,0"/>
+                            <ui:Button Content="添加灵地" Icon="{ui:SymbolIcon Add24}"
+                                       Command="{Binding AddPlotCommand}" Padding="6,2" FontSize="11"/>
+                        </StackPanel>
+                        </StackPanel>
+                    </GroupBox>
+
+                    <!-- Unlock Buildings -->
+                    <GroupBox Header="已解锁建筑" Margin="0,0,0,8" Padding="12">
+                        <ItemsControl ItemsSource="{Binding UnlockBuilds}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <CheckBox Content="{Binding Name}" IsChecked="{Binding Selected, Mode=TwoWay}"
+                                              Margin="0,0,12,4" ToolTip="{Binding EffDes}"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </GroupBox>
+                </StackPanel>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

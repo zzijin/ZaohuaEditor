@@ -22,6 +22,9 @@ public class SaveData
     public List<DantianUpSto>? DantianUpStoList { get; set; }
     public List<NpcSto>? NpcStoList { get; set; }
     public List<PackSto>? PackStoList { get; set; }
+    public List<TreeSto>? TreeStoList { get; set; }
+    public List<PasturePlotSto>? PasturePlotStoList { get; set; }
+    public List<PastureBuildSto>? PastureBuildStoList { get; set; }
 
     /// <summary>
     /// 从 npcStoList 获取玩家 NPC 条目 (id=10000)。
@@ -51,6 +54,7 @@ public class FileSto
     public int CharacterId { get; set; }
     public DifficultySto? DifficultySto { get; set; }
     public JsonObject? Global_valDic { get; set; }
+    public Dictionary<string, int>? TalentDic { get; set; }
 }
 
 public class DifficultySto
@@ -80,6 +84,7 @@ public class PlayerSto
     public double ExpRatio { get; set; }
     public int TreeMoney { get; set; }
     public int TreeAllMoney { get; set; }
+    public Dictionary<string, int>? UnlockPastureBuildDic { get; set; }
     public int Fly { get; set; }
     public Pos? CellPosition { get; set; }
     public Pos? LastPosition { get; set; }

@@ -13,11 +13,15 @@ public class ConfigLookupService
     private readonly Dictionary<int, TalentConfig> _talents = [];
     private readonly Dictionary<int, EndRewardConfig> _endRewards = [];
     private readonly Dictionary<int, AchieveConfig> _achieves = [];
+    private readonly Dictionary<int, TreeConfig> _trees = [];
+    private readonly Dictionary<int, PastureBuildConfig> _pastureBuilds = [];
 
     public IReadOnlyDictionary<int, GemConfig> Gems => _gems;
     public IReadOnlyDictionary<int, TalentConfig> Talents => _talents;
     public IReadOnlyDictionary<int, EndRewardConfig> EndRewards => _endRewards;
     public IReadOnlyDictionary<int, AchieveConfig> Achieves => _achieves;
+    public IReadOnlyDictionary<int, TreeConfig> Trees => _trees;
+    public IReadOnlyDictionary<int, PastureBuildConfig> PastureBuilds => _pastureBuilds;
 
     public ConfigLookupService()
     {
@@ -26,6 +30,8 @@ public class ConfigLookupService
         _talents = LoadTalentCfg(assembly);
         _endRewards = LoadEndRewardCfg(assembly);
         _achieves = LoadAchieveCfg(assembly);
+        _trees = LoadTreeCfg(assembly);
+        _pastureBuilds = LoadPastureBuildCfg(assembly);
         GenerateAttribDescriptions(assembly);
     }
 
@@ -161,5 +167,50 @@ public class ConfigLookupService
         using var stream = assembly.GetManifestResourceStream(fullName);
         if (stream == null) return null;
         return XElement.Load(stream);
+    }
+
+    private static Dictionary<int, TreeConfig> LoadTreeCfg(Assembly assembly)
+    {
+        var result = new Dictionary<int, TreeConfig>();
+        var local = LoadLocalDict(assembly, "TbTreeCfgLocal.xml");
+        var xml = LoadXml(assembly, "TbTreeCfg.xml");
+        if (xml == null) return result;
+        foreach (var el in xml.Descendants("TbTreeCfg"))
+        {
+            var id = (int?)el.Element("id") ?? 0;
+            var nameKey = (string?)el.Element("name") ?? "";
+            var gemId = (int?)el.Element("gemId") ?? 0;
+            var groupId = (int?)el.Element("groupId") ?? 0;
+            var storeyId = (int?)el.Element("storeyId") ?? 0;
+            var index = (int?)el.Element("index") ?? 0;
+            var desKey = (string?)el.Element("des") ?? "";
+            var eff = (string?)el.Element("eff") ?? "";
+            var resetEff = (string?)el.Element("resetEff") ?? "";
+            var limitDesKey = (string?)el.Element("limitDes") ?? "";
+            local.TryGetValue(nameKey, out var name);
+            local.TryGetValue(desKey, out var des);
+            local.TryGetValue(limitDesKey, out var limitDes);
+            result[id] = new TreeConfig(id, name ?? nameKey, gemId, groupId, storeyId, index,
+                des ?? desKey, eff, resetEff, limitDes ?? limitDesKey);
+        }
+        return result;
+    }
+
+    private static Dictionary<int, PastureBuildConfig> LoadPastureBuildCfg(Assembly assembly)
+    {
+        var result = new Dictionary<int, PastureBuildConfig>();
+        var local = LoadLocalDict(assembly, "TbPastureBuildCfgLocal.xml");
+        var xml = LoadXml(assembly, "TbPastureBuildCfg.xml");
+        if (xml == null) return result;
+        foreach (var el in xml.Descendants("TbPastureBuildCfg"))
+        {
+            var id = (int?)el.Element("id") ?? 0;
+            var nameKey = (string?)el.Element("name") ?? "";
+            var effDesKey = (string?)el.Element("effDes") ?? "";
+            local.TryGetValue(nameKey, out var name);
+            local.TryGetValue(effDesKey, out var effDes);
+            result[id] = new PastureBuildConfig(id, name ?? nameKey, effDes ?? effDesKey);
+        }
+        return result;
     }
 }

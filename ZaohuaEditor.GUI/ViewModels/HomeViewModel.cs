@@ -26,6 +26,12 @@ public partial class HomeViewModel : ViewModel
     [ObservableProperty]
     private ObservableCollection<string> _saveFiles = [];
 
+    // Save file filters
+    [ObservableProperty] private bool _showAutoSave;
+    [ObservableProperty] private bool _showQuickSave = true;
+    [ObservableProperty] private bool _showManualSave = true;
+    private List<string> _allSaveFiles = [];
+
     // Save info display
     [ObservableProperty]
     private string _versionText = "";
@@ -52,9 +58,28 @@ public partial class HomeViewModel : ViewModel
     [RelayCommand]
     private void RefreshSaveFiles()
     {
-        var files = _saveFileService.FindSaveFiles();
-        SaveFiles = new ObservableCollection<string>(files);
-        StatusText = $"找到 {files.Count} 个存档文件";
+        _allSaveFiles = _saveFileService.FindSaveFiles();
+        ApplyFilter();
+    }
+
+    partial void OnShowAutoSaveChanged(bool value) => ApplyFilter();
+    partial void OnShowQuickSaveChanged(bool value) => ApplyFilter();
+    partial void OnShowManualSaveChanged(bool value) => ApplyFilter();
+
+    private void ApplyFilter()
+    {
+        var filtered = _allSaveFiles.Where(f =>
+        {
+            var name = Path.GetFileNameWithoutExtension(f);
+            if (name.Contains("auto_data") && !ShowAutoSave) return false;
+            if (name.Contains("quick_data") && !ShowQuickSave) return false;
+            if (name.Contains("manual_data") && !ShowManualSave) return false;
+            // 不匹配任何已知类型的文件，始终显示
+            return true;
+        }).ToList();
+
+        SaveFiles = new ObservableCollection<string>(filtered);
+        StatusText = $"找到 {filtered.Count} 个存档文件（共 {_allSaveFiles.Count} 个）";
     }
 
     [RelayCommand]
@@ -99,6 +124,15 @@ public partial class HomeViewModel : ViewModel
         var initialDir = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) + "Low",
             "XiaMenLeiYun", "Zaohua", "Save");
+
+        // Try to find the first available slot directory as initial folder
+        if (Directory.Exists(initialDir))
+        {
+            var firstSlot = Directory.GetDirectories(initialDir)
+                .FirstOrDefault(d => System.Text.RegularExpressions.Regex.IsMatch(Path.GetFileName(d), @"^\d{2}$"));
+            if (firstSlot != null)
+                initialDir = firstSlot;
+        }
 
         var dialog = new OpenFileDialog
         {
