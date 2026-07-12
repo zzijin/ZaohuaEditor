@@ -51,8 +51,36 @@ public class ItemDatabase
     /// <summary>
     /// 从 Core 程序集中的嵌入 CSV 资源加载道具数据库。
     /// </summary>
+    private static Dictionary<int, string>? _categoryMap;
+
+    private static Dictionary<int, string> GetCategoryMap()
+    {
+        var map = new Dictionary<int, string>();
+        try
+        {
+            var assembly = typeof(ItemDatabase).Assembly;
+            var resourceName = assembly.GetManifestResourceNames().FirstOrDefault(n => n.EndsWith("type_category.csv"));
+            if (resourceName == null) return map;
+            using var stream = assembly.GetManifestResourceStream(resourceName);
+            if (stream == null) return map;
+            using var reader = new StreamReader(stream, System.Text.Encoding.UTF8);
+            while (!reader.EndOfStream)
+            {
+                var line = reader.ReadLine();
+                if (string.IsNullOrEmpty(line)) continue;
+                var parts = line.Split(',', 2);
+                if (parts.Length == 2 && int.TryParse(parts[0], out var tid))
+                    map[tid] = parts[1];
+            }
+        }
+        catch { }
+        return map;
+    }
+
     public static ItemDatabase LoadEmbedded(ILogger<ItemDatabase>? logger = null)
     {
+        _categoryMap = GetCategoryMap();
+        ItemEntry.CategoryLookup = typeId => (_categoryMap?.TryGetValue(typeId, out var cat) ?? false) ? cat : "";
         var log = logger ?? NullLogger<ItemDatabase>.Instance;
         var assembly = typeof(ItemDatabase).Assembly;
         var resourceName = assembly.GetManifestResourceNames()
@@ -123,8 +151,9 @@ public class ItemDatabase
                 var des = parts.ElementAtOrDefault(6)?.Trim() ?? "";
                 var effDes = parts.ElementAtOrDefault(7)?.Trim() ?? "";
                 var attribute = parts.ElementAtOrDefault(8)?.Trim() ?? "无";
+                int.TryParse(parts.ElementAtOrDefault(9), out var blendEnum);
 
-                items[sedId] = new ItemEntry(sedId, name, typeId, gradeId, price, maxCount, des, effDes, attribute);
+                items[sedId] = new ItemEntry(sedId, name, typeId, gradeId, price, maxCount, des, effDes, attribute, blendEnum);
             }
             catch (Exception ex)
             {
@@ -173,4 +202,7 @@ public class ItemDatabase
     /// 数据库中的所有道具。
     /// </summary>
     public IEnumerable<ItemEntry> AllItems => _items.Values;
+
+    /// <summary>根据 typeId 返回类别名称（如 "法宝-飞剑"）。</summary>
+    public string GetCategoryName(int typeId) => (_categoryMap?.TryGetValue(typeId, out var cat) ?? false) ? cat : "";
 }

@@ -89,6 +89,7 @@
                     <DataGridTextColumn Header="类型" Binding="{Binding TypeName}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="品阶" Binding="{Binding GradeName}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="属性" Binding="{Binding Attribute}" IsReadOnly="True" Width="Auto"/>
+                    <DataGridTextColumn Header="类别" Binding="{Binding CategoryName}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="效果" Binding="{Binding EffDes}" IsReadOnly="True" Width="*"/>
                     <DataGridTextColumn Header="槽位" Binding="{Binding Flag}" IsReadOnly="True" Width="Auto"/>
                     <DataGridTextColumn Header="槽位名" Binding="{Binding FlagText}" IsReadOnly="True" Width="Auto"/>
@@ -192,6 +193,7 @@
                     <DataGridTextColumn Header="类型ID" Binding="{Binding TypeId}" Width="Auto"/>
                     <DataGridTextColumn Header="品阶" Binding="{Binding GradeName}" Width="Auto"/>
                     <DataGridTextColumn Header="属性" Binding="{Binding Attribute}" Width="Auto"/>
+                    <DataGridTextColumn Header="类别" Binding="{Binding CategoryName}" Width="Auto"/>
                     <DataGridTextColumn Header="效果" Binding="{Binding EffDes}" Width="*"/>
                     <DataGridTextColumn Header="价格" Binding="{Binding Price}" Width="Auto"/>
                     <DataGridTemplateColumn Header="数量" Width="Auto">

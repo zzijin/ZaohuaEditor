@@ -41,11 +41,12 @@ public partial class ReincarnationViewModel : ViewModel
     public List<EditableItem> TalentItems { get; } = [];
 
     // -- Unlockable items --
-    public class UnlockableItem(ItemEntry e) : ObservableObject
+    public class UnlockableItem(ItemEntry e, ItemDatabase itemDb) : ObservableObject
     {
         private readonly ItemEntry _entry = e;
         public int SedId => _entry.SedId; public string Name => _entry.Name; public string GradeName => _entry.GradeName;
         public string Des => _entry.Des; public string EffDes => _entry.EffDes; public string Attribute => _entry.Attribute; public int TypeId => _entry.TypeId;
+        public string CategoryName => itemDb.GetCategoryName(_entry.TypeId);
         public string TypeName => _entry.TypeId switch {
             201=>"心法",202=>"武技",203=>"功法",204=>"功法",205=>"功法",206=>"功法",
             221=>"术法",222=>"术法",223=>"术法",224=>"术法",225=>"术法",226=>"术法",
@@ -63,16 +64,25 @@ public partial class ReincarnationViewModel : ViewModel
         [ObservableProperty] private string _searchText = "";
         [ObservableProperty] private bool _showUnlockedOnly, _showEnabledOnly;
 
+        partial void OnSearchTextChanged(string value) => OnFiltersChanged();
+        partial void OnShowUnlockedOnlyChanged(bool value) => OnFiltersChanged();
+        partial void OnShowEnabledOnlyChanged(bool value) => OnFiltersChanged();
+
         public static readonly string[] ElemNames = ["无", "金", "木", "水", "火", "土", "冰", "风", "雷"];
         public List<ElemItem> ElemFilters { get; } = ElemNames.Select(n => new ElemItem(n)).ToList();
 
-        public List<CatItem> PackCatFilters { get; } = new()
-        {
-            new("装备", [101,102,103,104]), new("法宝", [151,152,161]),
-            new("丹药", [241,242,243,244,245,246]), new("灵草", [342]),
-            new("材料", [361,363,364]), new("符箓", [261,262,263,264]),
-            new("丹炉", [906]), new("其它", []),
-        };
+        public static readonly CatItem[] DefaultPackCatFilters =
+        [
+            new("防具", [101,102,103,104]),
+            new("法宝", [151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,200]),
+            new("丹药", [241,242,243,244,245,246,260]),
+            new("灵草", [341,342,343,360]),
+            new("材料", [361,362,363,364,380]),
+            new("符箓", [261,262,263,264,265,280]),
+            new("丹炉", [906]),
+        ];
+
+        public List<CatItem> PackCatFilters { get; } = DefaultPackCatFilters.Select(c => new CatItem(c.Name, c.TypeIds)).ToList();
 
         public FilterState()
         {
@@ -118,9 +128,11 @@ public partial class ReincarnationViewModel : ViewModel
             else if (er.Effect.StartsWith("attribId,")) GemItems.Add(item);
             else if (er.CreateItemId == 0) TalentItems.Add(item); // exclude item-reward entries (use createItemId)
         }
-        _allArts = itemDb.AllItems.Where(e => e.TypeId is >= 201 and <= 206).OrderBy(e => e.Name).Select(e => new UnlockableItem(e)).ToList();
-        _allMagics = itemDb.AllItems.Where(e => e.TypeId is >= 221 and <= 226).OrderBy(e => e.Name).Select(e => new UnlockableItem(e)).ToList();
-        _allPacks = itemDb.AllItems.Where(e => e.TypeId > 0 && e.TypeId is not (>=201 and <=206) and not (>=221 and <=226)).OrderBy(e => e.TypeId).ThenBy(e => e.Name).Select(e => new UnlockableItem(e)).ToList();
+        _allArts = itemDb.AllItems.Where(e => e.TypeId is >= 201 and <= 207).OrderBy(e => e.Name).Select(e => new UnlockableItem(e, itemDb)).ToList();
+        _allMagics = itemDb.AllItems.Where(e => e.TypeId is >= 221 and <= 227).OrderBy(e => e.Name).Select(e => new UnlockableItem(e, itemDb)).ToList();
+        // Packs: 仅包含分类筛选器已定义的类型，排除功法/术法
+        var packTypeIds = new HashSet<int>(FilterState.DefaultPackCatFilters.SelectMany(c => c.TypeIds));
+        _allPacks = itemDb.AllItems.Where(e => e.TypeId > 0 && e.TypeId is not (>=201 and <=207) and not (>=221 and <=227) && packTypeIds.Contains(e.TypeId)).OrderBy(e => e.TypeId).ThenBy(e => e.Name).Select(e => new UnlockableItem(e, itemDb)).ToList();
         FilteredArts = _allArts; FilteredMagics = _allMagics; FilteredPacks = _allPacks;
         ArtFilter.FiltersChanged += () => ApplySearch();
         MagicFilter.FiltersChanged += () => ApplySearch();
@@ -178,10 +190,8 @@ public partial class ReincarnationViewModel : ViewModel
         var selCats = f.PackCatFilters.Where(c => c.Selected).ToList();
         if (selCats.Count > 0 && selCats.Count < f.PackCatFilters.Count)
         {
-            var typeIds = new HashSet<int>(selCats.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds));
-            var allDefined = new HashSet<int>(f.PackCatFilters.Where(c => c.TypeIds.Length > 0).SelectMany(c => c.TypeIds));
-            var hasOther = selCats.Any(c => c.TypeIds.Length == 0);
-            q = q.Where(i => typeIds.Contains(i.TypeId) || (hasOther && !allDefined.Contains(i.TypeId)));
+            var typeIds = new HashSet<int>(selCats.SelectMany(c => c.TypeIds));
+            q = q.Where(i => typeIds.Contains(i.TypeId));
         }
 
         // 元素属性筛选

@@ -25,6 +25,7 @@
     <EmbeddedResource Include="Data\TbTreeCfgLocal.xml" />
     <EmbeddedResource Include="Data\TbPastureBuildCfg.xml" />
     <EmbeddedResource Include="Data\TbPastureBuildCfgLocal.xml" />
+    <EmbeddedResource Include="Data\type_category.csv" />
   </ItemGroup>
 
 </Project>

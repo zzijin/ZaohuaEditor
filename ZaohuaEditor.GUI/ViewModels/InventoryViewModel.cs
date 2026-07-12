@@ -38,17 +38,19 @@ public partial class InventoryViewModel : ViewModel
     }
     public static readonly TypeCategory[] TypeCategories =
     [
-        new(10, "装备", [101, 102, 103, 104]),
-        new(20, "法宝", [151, 152, 161]),
-        new(30, "丹药", [241, 242, 243, 244, 245, 246]),
-        new(40, "灵草", [342]),
-        new(50, "材料", [361, 363, 364]),
-        new(60, "功法", [201, 202, 203, 204, 205, 206]),
-        new(70, "术法", [221, 222, 223, 224, 225, 226]),
-        new(80, "符箓", [261, 262, 263, 264]),
+        new(10, "防具", [101, 102, 103, 104]),
+        new(20, "法宝", [151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,200]),
+        new(30, "丹药", [241, 242, 243, 244, 245, 246, 260]),
+        new(40, "灵草", [341, 342, 343, 360]),
+        new(50, "材料", [361, 362, 363, 364, 380]),
+        new(60, "功法", [201, 202, 203, 204, 205, 206, 207]),
+        new(70, "术法", [221, 222, 223, 224, 225, 226, 227]),
+        new(80, "符箓", [261, 262, 263, 264, 265, 280]),
+        new(85, "阵法", [281, 282, 283, 284, 300]),
+        new(88, "储物", [401, 402, 403, 404, 405]),
         new(90, "货币", [905]),
         new(100,"丹炉", [906]),
-        new(110,"其他", []), // 不匹配任何已定义类型的物品
+        new(110,"其他", []),
     ];
 
     [ObservableProperty]
@@ -98,6 +100,7 @@ public partial class InventoryViewModel : ViewModel
         public string Des => _entry.Des;
         public string EffDes => _entry.EffDes;
         public string Attribute => _entry.Attribute;
+        public string CategoryName => _entry.CategoryName;
         public int Price => _entry.Price;
         public int MaxCount => _entry.MaxCount;
 
@@ -153,6 +156,7 @@ public partial class InventoryViewModel : ViewModel
                 Des = entry?.Des ?? "",
                 EffDes = entry?.EffDes ?? "",
                 Attribute = entry?.Attribute ?? "无",
+                CategoryName = entry?.CategoryName ?? "",
                 MaxCount = entry?.MaxCount ?? 1,
                 Flag = item.Flag,
                 HaveCount = item.HaveCount,
@@ -315,6 +319,7 @@ public partial class InventoryViewModel : ViewModel
             Des = entry?.Des ?? "",
             EffDes = entry?.EffDes ?? "",
             Attribute = entry?.Attribute ?? "无",
+            CategoryName = entry?.CategoryName ?? "",
             MaxCount = maxCount,
             Flag = 0,
             HaveCount = quantity,
@@ -450,6 +455,7 @@ public partial class InventoryItem : ObservableObject
     public string Des { get; set; } = "";
     public string EffDes { get; set; } = "";
     public string Attribute { get; set; } = "无";
+    public string CategoryName { get; set; } = "";
     public int MaxCount { get; set; } = 1;
 
     private int _flag;

@@ -34,7 +34,7 @@
                 <DataGridTextColumn Header="名称" IsReadOnly="True" Binding="{Binding Name}" Width="Auto" MinWidth="100"/>
                 <DataGridTextColumn Header="品阶" IsReadOnly="True" Binding="{Binding GradeName}" Width="Auto"/>
                 <DataGridTextColumn Header="属性" IsReadOnly="True" Binding="{Binding Attribute}" Width="Auto"/>
-                <DataGridTextColumn Header="类别" IsReadOnly="True" Binding="{Binding TypeName}" Width="Auto"/>
+                <DataGridTextColumn Header="类别" IsReadOnly="True" Binding="{Binding CategoryName}" Width="Auto"/>
                 <DataGridTextColumn Header="效果" IsReadOnly="True" Binding="{Binding EffDes}" Width="*"/>
                 <DataGridTemplateColumn Header="解锁" Width="Auto"><DataGridTemplateColumn.CellTemplate><DataTemplate>
                     <CheckBox IsChecked="{Binding Unlocked, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center"/>
