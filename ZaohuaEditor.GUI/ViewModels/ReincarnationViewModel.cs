@@ -21,7 +21,7 @@ public partial class ReincarnationViewModel : ViewModel
         "XiaMenLeiYun", "Zaohua", "Save");
     private static readonly string FilePath = Path.Combine(GlobalDir, "endReward.sav");
     private static readonly JsonSerializerOptions JsonOpts = new() { PropertyNameCaseInsensitive = true, WriteIndented = false,
-        NumberHandling = JsonNumberHandling.AllowReadingFromString, Converters = { new SafeIntConverter() } };
+        NumberHandling = JsonNumberHandling.AllowReadingFromString, Converters = { new SafeIntConverter(), new SafeFloatConverter() } };
 
     private readonly ItemDatabase _itemDb;
     private Dictionary<string, JsonElement>? _rootDict;

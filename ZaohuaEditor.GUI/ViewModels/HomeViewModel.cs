@@ -87,7 +87,7 @@ public partial class HomeViewModel : ViewModel
     {
         if (string.IsNullOrEmpty(filePath)) return;
 
-        try
+        //try
         {
             SaveData = _saveFileService.Load(filePath);
             SelectedSavePath = filePath;
@@ -111,11 +111,11 @@ public partial class HomeViewModel : ViewModel
             RefreshBackups();
             _logger.LogInformation("Loaded save from {Path}", filePath);
         }
-        catch (Exception ex)
-        {
-            StatusText = $"加载失败: {ex.Message}";
-            _logger.LogError(ex, "Failed to load save");
-        }
+        //catch (Exception ex)
+        //{
+        //    StatusText = $"加载失败: {ex.Message}";
+        //    _logger.LogError(ex, "Failed to load save");
+        //}
     }
 
     [RelayCommand]

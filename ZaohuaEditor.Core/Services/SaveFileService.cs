@@ -29,7 +29,7 @@ public class SaveFileService
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
         NumberHandling = JsonNumberHandling.AllowReadingFromString,
         WriteIndented = false,
-        Converters = { new SafeIntConverter() }
+        Converters = { new SafeIntConverter(), new SafeFloatConverter() }
     };
 
     public string? CurrentSavePath { get; private set; }
@@ -71,13 +71,17 @@ public class SaveFileService
             var jsonBytes = output.ToArray();
             var json = Encoding.UTF8.GetString(jsonBytes);
 
-            // Store original JSON for precise patching on save
-            _originalJsonBytes = jsonBytes;
-            _originalJson = JsonNode.Parse(jsonBytes) as JsonObject;
+            // 预处理非标准 JSON 值 (Infinity, -Infinity, NaN)
+            var sanitizedJson = json
+                .Replace("Infinity", "1e308")
+                .Replace("-Infinity", "-1e308")
+                .Replace("NaN", "0");
+            _originalJsonBytes = Encoding.UTF8.GetBytes(sanitizedJson);
+            _originalJson = JsonNode.Parse(sanitizedJson) as JsonObject;
             _packsModified = false;
             _npcsModified = false;
 
-            var data = JsonSerializer.Deserialize<SaveData>(json, JsonOptions)
+            var data = JsonSerializer.Deserialize<SaveData>(sanitizedJson, JsonOptions)
                 ?? throw new InvalidOperationException("Failed to deserialize save file.");
 
             // Normalize dicAttrib keys to lowercase (game stores both "hp" and "Hp")
@@ -197,9 +201,9 @@ public class SaveFileService
             if (_pastureModified)
             {
                 if (CurrentSave.PasturePlotStoList != null)
-                    root["pasturePlotStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PasturePlotStoList, JsonOptions));
+                    root["pasturePlotStoList"] = ParseSanitized(JsonSerializer.Serialize(CurrentSave.PasturePlotStoList, JsonOptions));
                 if (CurrentSave.PastureBuildStoList != null)
-                    root["pastureBuildStoList"] = JsonNode.Parse(JsonSerializer.Serialize(CurrentSave.PastureBuildStoList, JsonOptions));
+                    root["pastureBuildStoList"] = ParseSanitized(JsonSerializer.Serialize(CurrentSave.PastureBuildStoList, JsonOptions));
             }
 
             // Patch treeMoney and unlockPastureBuildDic (part of playerSto, may be edited standalone)
@@ -308,6 +312,15 @@ public class SaveFileService
         var timestamp = DateTime.Now.ToString("yyyyMMdd_HHmmss");
         var backupPath = Path.Combine(backupDir, $"{baseName}_{timestamp}.sav");
         File.Copy(savePath, backupPath, overwrite: true);
+    }
+
+    private static JsonNode ParseSanitized(string json)
+    {
+        var sanitized = json
+            .Replace("Infinity", "1e308")
+            .Replace("-Infinity", "-1e308")
+            .Replace("NaN", "0");
+        return JsonNode.Parse(sanitized)!;
     }
 
     private static string ComputeFileHash(string path)

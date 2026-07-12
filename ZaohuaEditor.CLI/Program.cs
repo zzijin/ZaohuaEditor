@@ -92,7 +92,7 @@ try
         {
             PropertyNameCaseInsensitive = true,
             NumberHandling = System.Text.Json.Serialization.JsonNumberHandling.AllowReadingFromString,
-            Converters = { new SafeIntConverter() }
+            Converters = { new SafeIntConverter(), new SafeFloatConverter() }
         });
         if (newData == null)
         {
