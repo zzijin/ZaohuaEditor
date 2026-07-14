@@ -67,7 +67,7 @@
                 <Grid Visibility="{Binding SaveData, Converter={StaticResource NullToVisibilityConverter}}">
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
                     </Grid.ColumnDefinitions>
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
@@ -97,15 +97,22 @@
         </Grid>
 
         <!-- Row 2: Backup list with own scrollbar -->
-        <GroupBox Grid.Row="2" Header="存档备份" Padding="12" Margin="0,0,0,16" Width="Auto"
+        <GroupBox Grid.Row="2" Margin="0,0,0,16" Width="Auto"
                   Visibility="{Binding SaveData, Converter={StaticResource NullToVisibilityConverter}}">
-            <DataGrid ItemsSource="{Binding Backups}" VerticalAlignment="Top"
+            <GroupBox.Header>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="存档备份" FontWeight="Bold"/>
+                    <TextBlock Text=" — 保存时自动备份，SHA256 去重" FontSize="11"
+                               Foreground="{DynamicResource TextFillColorTertiaryBrush}" Margin="8,0,0,0"/>
+                </StackPanel>
+            </GroupBox.Header>
+            <DataGrid GridLinesVisibility="Horizontal" SelectionMode="Single" SelectionUnit="FullRow" ItemsSource="{Binding Backups}" VerticalAlignment="Top"
                       AutoGenerateColumns="False" CanUserAddRows="False"
                       CanUserDeleteRows="False" IsReadOnly="True"
                       FontSize="12" MaxHeight="180" VerticalScrollBarVisibility="Auto"
                       EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled">
                 <DataGrid.Columns>
-                    <DataGridTextColumn Header="名称" Binding="{Binding FileName}" Width="*"/>
+                    <DataGridTextColumn Header="名称" Binding="{Binding FileName}" Width="Auto"/>
                     <DataGridTextColumn Header="时间" Binding="{Binding BackupTime, StringFormat='{}{0:yyyy-MM-dd HH:mm:ss}'}" Width="Auto"/>
                     <DataGridTemplateColumn Header="操作" Width="Auto">
                         <DataGridTemplateColumn.CellTemplate>

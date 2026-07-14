@@ -23,7 +23,7 @@
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto"/>
-                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
                 </Grid.ColumnDefinitions>
                 <StackPanel Orientation="Horizontal">
                     <ui:Button Content="从存档加载" Icon="{ui:SymbolIcon ArrowSync24}"
@@ -43,7 +43,14 @@
             <StackPanel>
 
                 <!-- Treasure Info -->
-                <GroupBox Header="至宝信息" Margin="0,0,0,8" Padding="12">
+                <GroupBox Margin="0,0,0,8" Padding="12">
+                    <GroupBox.Header>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="至宝信息" FontWeight="Bold"/>
+                            <TextBlock Text=" — 科技树货币即下品灵石数，此处仅展示计算值" FontSize="11"
+                                       Foreground="{DynamicResource TextFillColorTertiaryBrush}" Margin="8,0,0,0"/>
+                        </StackPanel>
+                    </GroupBox.Header>
                     <StackPanel Orientation="Horizontal">
                         <TextBlock Text="{Binding TreasureName}" FontSize="16" FontWeight="Bold"
                                    VerticalAlignment="Center" Margin="0,0,16,0"/>
@@ -66,7 +73,7 @@
                                        TextWrapping="Wrap" Margin="8,0,0,0"/>
                         </StackPanel>
                     </GroupBox.Header>
-                    <DataGrid ItemsSource="{Binding TreeNodes}" AutoGenerateColumns="False"
+                    <DataGrid GridLinesVisibility="Horizontal" SelectionMode="Single" SelectionUnit="FullRow" ItemsSource="{Binding TreeNodes}" AutoGenerateColumns="False"
                               CanUserAddRows="False" FontSize="12"
                               EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled"
                               MaxHeight="400">
@@ -89,8 +96,7 @@
                             <DataGridTextColumn Header="层级" Binding="{Binding StoreyId}" IsReadOnly="True" Width="Auto"/>
                             <DataGridTextColumn Header="组" Binding="{Binding GroupId}" IsReadOnly="True" Width="Auto"/>
                         <DataGridTextColumn Header="名称" Binding="{Binding Name}" IsReadOnly="True" Width="Auto" MinWidth="60"/>
-                        <DataGridTextColumn Header="效果" Binding="{Binding Eff}" IsReadOnly="True" Width="*" MinWidth="120"/>
-                            <DataGridTextColumn Header="解锁条件" Binding="{Binding LimitDes}" IsReadOnly="True" Width="*"/>
+                            <DataGridTextColumn Header="解锁条件" Binding="{Binding LimitDes}" IsReadOnly="True" Width="Auto"/>
                             <DataGridTextColumn Header="效果状态" Binding="{Binding EffectStatus}" IsReadOnly="True" Width="Auto"/>
                             <DataGridTemplateColumn Header="已研究" Width="Auto">
                                 <DataGridTemplateColumn.CellTemplate><DataTemplate>
@@ -104,12 +110,20 @@
                                               HorizontalAlignment="Center"/>
                                 </DataTemplate></DataGridTemplateColumn.CellTemplate>
                             </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="效果" Binding="{Binding Eff}" IsReadOnly="True" Width="*" MinWidth="120"/>
                         </DataGrid.Columns>
                     </DataGrid>
                 </GroupBox>
 
                 <!-- Talents -->
-                <GroupBox Header="天赋解锁" Margin="0,0,0,8" Padding="12">
+                <GroupBox Margin="0,0,0,8" Padding="12">
+                    <GroupBox.Header>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="天赋解锁" FontWeight="Bold"/>
+                            <TextBlock Text=" — 技能树节点研究后自动同步，也可手动编辑" FontSize="11"
+                                       Foreground="{DynamicResource TextFillColorTertiaryBrush}" Margin="8,0,0,0"/>
+                        </StackPanel>
+                    </GroupBox.Header>
                     <ItemsControl ItemsSource="{Binding Talents}">
                         <ItemsControl.ItemsPanel>
                             <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
@@ -126,9 +140,16 @@
                 <!-- Pasture Section (ShenNong only) -->
                 <StackPanel Visibility="{Binding IsShenNong, Converter={StaticResource BoolToVisibilityConverter}}">
                     <!-- Merged plots + buildings -->
-                    <GroupBox Header="灵地管理" Margin="0,0,0,8" Padding="12">
+                    <GroupBox Margin="0,0,0,8" Padding="12">
+                        <GroupBox.Header>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="灵地管理" FontWeight="Bold"/>
+                                <TextBlock Text=" — 容量为计算值，可使用添加功能添加。超过容量游戏中显示负值，但不影响使用" FontSize="11"
+                                           Foreground="{DynamicResource TextFillColorTertiaryBrush}" Margin="8,0,0,0" TextWrapping="Wrap"/>
+                            </StackPanel>
+                        </GroupBox.Header>
                         <StackPanel>
-                        <DataGrid ItemsSource="{Binding PastureSlots}" AutoGenerateColumns="False"
+                        <DataGrid GridLinesVisibility="Horizontal" SelectionMode="Single" SelectionUnit="FullRow" ItemsSource="{Binding PastureSlots}" AutoGenerateColumns="False"
                                   CanUserAddRows="False" IsReadOnly="False" FontSize="12"
                                   EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled"
                                   MaxHeight="300">
@@ -188,7 +209,14 @@
                     </GroupBox>
 
                     <!-- Unlock Buildings -->
-                    <GroupBox Header="已解锁建筑" Margin="0,0,0,8" Padding="12">
+                    <GroupBox Margin="0,0,0,8" Padding="12">
+                        <GroupBox.Header>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="已解锁建筑" FontWeight="Bold"/>
+                                <TextBlock Text=" — 技能树节点研究后自动同步，也可手动编辑" FontSize="11"
+                                           Foreground="{DynamicResource TextFillColorTertiaryBrush}" Margin="8,0,0,0"/>
+                            </StackPanel>
+                        </GroupBox.Header>
                         <ItemsControl ItemsSource="{Binding UnlockBuilds}">
                             <ItemsControl.ItemsPanel>
                                 <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>

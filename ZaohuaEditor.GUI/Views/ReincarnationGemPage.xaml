@@ -5,7 +5,7 @@
     <Grid Margin="24">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
         <Border Grid.Row="0" Margin="0,0,0,12" Padding="12" CornerRadius="8" Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
-            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                 <StackPanel Orientation="Horizontal">
                     <ui:Button Content="从存档加载" Icon="{ui:SymbolIcon ArrowSync24}" Command="{Binding LoadCommand}" Appearance="Primary"/>
                     <ui:Button Content="应用更改" Icon="{ui:SymbolIcon Checkmark24}" Command="{Binding ApplyCommand}"/>
@@ -14,15 +14,15 @@
                            Foreground="{DynamicResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis" Margin="12,0,0,0"/>
             </Grid>
         </Border>
-        <DataGrid Grid.Row="1" ItemsSource="{Binding GemItems}" AutoGenerateColumns="False" FontSize="12"
+        <DataGrid GridLinesVisibility="Horizontal" SelectionMode="Single" SelectionUnit="FullRow" Grid.Row="1" ItemsSource="{Binding GemItems}" AutoGenerateColumns="False" FontSize="12"
                   EnableRowVirtualization="True" HorizontalScrollBarVisibility="Disabled" CanUserAddRows="False">
             <DataGrid.RowStyle><Style TargetType="DataGridRow"><Setter Property="ToolTip"><Setter.Value><ToolTip MaxWidth="300"><TextBlock Text="{Binding Config.Description}" TextWrapping="Wrap" FontSize="12"/></ToolTip></Setter.Value></Setter></Style></DataGrid.RowStyle>
             <DataGrid.Columns>
                 <DataGridTextColumn Header="名称" IsReadOnly="True" Binding="{Binding Name}" Width="Auto" MinWidth="100"/>
-                <DataGridTextColumn Header="效果" IsReadOnly="True" Binding="{Binding Config.Description}" Width="*"/>
                 <DataGridTemplateColumn Header="选中" Width="Auto"><DataGridTemplateColumn.CellTemplate><DataTemplate>
                     <CheckBox IsChecked="{Binding Selected, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center"/>
                 </DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn>
+                <DataGridTextColumn Header="效果" IsReadOnly="True" Binding="{Binding Config.Description}" Width="*"/>
             </DataGrid.Columns>
         </DataGrid>
     </Grid>

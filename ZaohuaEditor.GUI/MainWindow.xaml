@@ -36,6 +36,7 @@
             FooterMenuItemsSource="{Binding ViewModel.NavigationFooter, Mode=OneWay}"
             IsPaneOpen="True"
             MenuItemsSource="{Binding ViewModel.NavigationItems, Mode=OneWay}"
+            OpenPaneLength="200"
             >
             <ui:NavigationView.Header>
                 <ui:BreadcrumbBar Margin="42,32,0,0" FontSize="28" FontWeight="DemiBold" />
